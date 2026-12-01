@@ -1,0 +1,348 @@
+<div class="landing-page">
+  <!-- AUTHORIZATION ERROR NOTICE (E.g. non-admin attempting /admin) -->
+  @if (authErrorMessage()) {
+    <div class="auth-error-banner">
+      <div class="banner-content">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="banner-icon">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="12" y1="8" x2="12" y2="12"></line>
+          <line x1="12" y1="16" x2="12.01" y2="16"></line>
+        </svg>
+        <span>{{ authErrorMessage() }}</span>
+      </div>
+      <button class="banner-dismiss" (click)="dismissAuthError()" title="Dismiss">&times;</button>
+    </div>
+  }
+
+  <!-- AUTHENTICATED USER BANNER -->
+  @if (auth.isAuthenticated()) {
+    <div class="user-status-strip">
+      <div class="status-strip-container">
+        <div class="user-badge-wrap">
+          <div class="user-avatar-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </div>
+          <div>
+            <div class="user-greeting">Signed in as <strong>{{ auth.currentUser()?.fullName }}</strong></div>
+            <div class="user-role-label">{{ auth.currentUser()?.role === 'ROLE_ADMIN' ? 'Regulatory Administrator' : 'Verified Consumer / Clinician' }} &bull; {{ auth.currentUser()?.email }}</div>
+          </div>
+        </div>
+        <div class="strip-actions">
+          @if (auth.isAdmin()) {
+            <a routerLink="/admin" class="btn btn-outline btn-sm">
+              <svg class="cta-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <rect x="3" y="3" width="7" height="7"></rect>
+                <rect x="14" y="3" width="7" height="7"></rect>
+                <rect x="14" y="14" width="7" height="7"></rect>
+                <rect x="3" y="14" width="7" height="7"></rect>
+              </svg>
+              Admin Portal
+            </a>
+          }
+        </div>
+      </div>
+    </div>
+  }
+
+  <!-- HERO SECTION WITH HEALTHCARE GRAPHIC -->
+  <section class="hero-section">
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-pulsing-dot"></span>
+          <span>MEDICINE SCREENING &amp; VERIFICATION SUPPORT</span>
+        </div>
+
+        <h1 class="hero-title">
+          A Smarter Way to <span class="text-gradient">Review Medicine Information</span>
+        </h1>
+
+        <p class="hero-lead">
+          PharmaVerify helps users review medicine packaging details, check batch numbers and expiry dates, and compare available information with reference records to support preliminary medicine screening.
+        </p>
+
+        <div class="hero-cta-group">
+          <button (click)="onVerifyClick()" class="btn btn-primary btn-lg">
+            <svg class="cta-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+              <polyline points="9 12 11 14 15 10"></polyline>
+            </svg>
+            Verify a Medicine Now &rarr;
+          </button>
+          @if (auth.isAuthenticated()) {
+            <button (click)="onHistoryClick()" class="btn btn-secondary btn-lg">
+              My Scan History
+            </button>
+          } @else {
+            <a href="#how-it-works" (click)="scrollToHowItWorks($event)" class="btn btn-secondary btn-lg">
+              Explore How It Works
+            </a>
+          }
+        </div>
+
+        <!-- Metrics Strip (Realistic clinical screening terminology) -->
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <span class="metric-val">Batch Ref</span>
+            <span class="metric-lbl">Multi-Dataset Cross-Check</span>
+          </div>
+          <div class="metric-sep"></div>
+          <div class="metric-item">
+            <span class="metric-val">&lt; 1.2s</span>
+            <span class="metric-lbl">Packaging Inspection Time</span>
+          </div>
+          <div class="metric-sep"></div>
+          <div class="metric-item">
+            <span class="metric-val">5-Tier</span>
+            <span class="metric-lbl">Safety Classification</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Visual: Interactive Packaging Carousel & Scanner Simulator -->
+      <div class="hero-visual">
+        <div class="scanner-card">
+          <div class="scanner-card-header">
+            <div class="carousel-indicators">
+              @for (slide of slides; track $index) {
+                <span 
+                  class="carousel-dot" 
+                  [class.active]="activeSlide() === $index" 
+                  (click)="setSlide($index)"
+                  [title]="slide.title"
+                ></span>
+              }
+            </div>
+            <span class="scanner-mode-label">REAL-TIME INSPECTION PREVIEW</span>
+            <span class="scanner-live-badge">{{ slides[activeSlide()].badge }}</span>
+          </div>
+
+          <!-- Carousel Slide Visual -->
+          <div class="package-mockup">
+            <div class="mockup-laser-beam"></div>
+            
+            <div class="mockup-brand-bar">
+              <span class="mockup-rx">Rx Only</span>
+              <span class="mockup-lab">AUTHORIZED MEDICINE PACK</span>
+            </div>
+
+            <div class="mockup-title">
+              <h3>{{ slides[activeSlide()].title }}</h3>
+              <span class="mockup-sub">{{ slides[activeSlide()].subtitle }}</span>
+            </div>
+
+            <div class="mockup-data-grid">
+              <div class="mockup-field active-field">
+                <span class="mockup-field-lbl">{{ slides[activeSlide()].detail1Label }}</span>
+                <span class="mockup-field-val font-mono">{{ slides[activeSlide()].detail1Val }}</span>
+                <span class="ocr-tag">MATCHED</span>
+              </div>
+              <div class="mockup-field">
+                <span class="mockup-field-lbl">{{ slides[activeSlide()].detail2Label }}</span>
+                <span class="mockup-field-val font-mono">{{ slides[activeSlide()].detail2Val }}</span>
+                <span class="ocr-tag">INSPECTED</span>
+              </div>
+            </div>
+
+            <div class="carousel-controls">
+              <button class="btn-carousel-nav" (click)="prevSlide()" aria-label="Previous slide">&larr; Prev</button>
+              <span class="carousel-counter">{{ activeSlide() + 1 }} of {{ slides.length }}</span>
+              <button class="btn-carousel-nav" (click)="nextSlide()" aria-label="Next slide">Next &rarr;</button>
+            </div>
+          </div>
+
+          <!-- Live Result Badge -->
+          <div class="scanner-result-overlay" [ngClass]="slides[activeSlide()].statusClass">
+            <div class="result-icon-shield">
+              <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <polyline points="9 12 11 14 15 10"></polyline>
+              </svg>
+            </div>
+            <div class="result-info">
+              <span class="result-status-text">{{ slides[activeSlide()].statusText }}</span>
+              <span class="result-sub-text">{{ slides[activeSlide()].statusSub }}</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4-STEP VERIFICATION WORKFLOW (USER-CENTRIC & REALISTIC) -->
+  <section class="section workflow-section" id="how-it-works">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <span class="section-tag">Screening Workflow</span>
+        <h2>How PharmaVerify Works in 4 Steps</h2>
+        <p>An AI-assisted preliminary screening workflow assisting clinicians, retail pharmacies, and consumers.</p>
+      </div>
+
+      <div class="workflow-steps-grid">
+        <div class="step-card">
+          <div class="step-header">
+            <span class="step-number">01</span>
+            <div class="step-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                <circle cx="12" cy="13" r="4"></circle>
+              </svg>
+            </div>
+          </div>
+          <h3>Capture Packaging or Barcode</h3>
+          <p>Photograph the medicine box carton or foil blister strip, or scan the packaging barcode using your device camera.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-header">
+            <span class="step-number">02</span>
+            <div class="step-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                <polyline points="14 2 14 8 20 8"></polyline>
+                <line x1="16" y1="13" x2="8" y2="13"></line>
+                <line x1="16" y1="17" x2="8" y2="17"></line>
+                <polyline points="10 9 9 9 8 9"></polyline>
+              </svg>
+            </div>
+          </div>
+          <h3>Automated Optical Recognition</h3>
+          <p>Automated optical text analysis extracts printed batch identifiers, manufacturing dates, and expiration dates with editable review fields.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-header">
+            <span class="step-number">03</span>
+            <div class="step-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+              </svg>
+            </div>
+          </div>
+          <h3>Reference Database Cross-Check</h3>
+          <p>Cross-references recognized batch data against registered reference records, known recall advisories, and expiration calendars.</p>
+        </div>
+
+        <div class="step-card">
+          <div class="step-header">
+            <span class="step-number">04</span>
+            <div class="step-icon-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="M9 12l2 2 4-4"></path>
+              </svg>
+            </div>
+          </div>
+          <h3>Preliminary Safety Triage Report</h3>
+          <p>Provides an immediate preliminary safety assessment (Verified Match, Expired, Recalled, Mismatched, or Unregistered) to assist physical inspection.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCREENING & VERIFICATION CAPABILITIES GRID -->
+  <section class="section features-section">
+    <div class="section-container">
+      <div class="section-header text-center">
+        <span class="section-tag">Platform Features</span>
+        <h2>Preliminary Screening &amp; Safety Capabilities</h2>
+        <p>Combining optical text recognition, reference database checks, and safety advisory reporting.</p>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature-box">
+          <div class="feature-icon-wrapper danger-accent">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <line x1="4.93" y1="4.93" x2="19.07" y2="19.07"></line>
+            </svg>
+          </div>
+          <h3>Known Recall Advisory Alerts</h3>
+          <p>Flags medicines associated with documented batch recall notices or quality alerts recorded in the reference database.</p>
+        </div>
+
+        <div class="feature-box">
+          <div class="feature-icon-wrapper warning-accent">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="12" cy="12" r="10"></circle>
+              <polyline points="12 6 12 12 16 14"></polyline>
+            </svg>
+          </div>
+          <h3>Automated Shelf-Life Validation</h3>
+          <p>Calculates expiration against current calendar dates to warn against dispensing or consuming expired pharmaceuticals.</p>
+        </div>
+
+        <div class="feature-box">
+          <div class="feature-icon-wrapper primary-accent">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+              <line x1="12" y1="9" x2="12" y2="13"></line>
+              <line x1="12" y1="17" x2="12.01" y2="17"></line>
+            </svg>
+          </div>
+          <h3>Packaging &amp; Batch Discrepancy Detection</h3>
+          <p>Helps identify suspicious packaging when printed batch numbers do not match reference medicine records or formats.</p>
+        </div>
+
+        <div class="feature-box">
+          <div class="feature-icon-wrapper success-accent">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+              <polyline points="17 21 17 13 7 13 7 21"></polyline>
+              <polyline points="7 3 7 8 15 8"></polyline>
+            </svg>
+          </div>
+          <h3>Personal Scan History &amp; Audit Log</h3>
+          <p>Inspected medicines generate a chronological audit log saved to your authenticated account for personal records.</p>
+        </div>
+
+        <div class="feature-box">
+          <div class="feature-icon-wrapper info-accent">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+          </div>
+          <h3>Suspect Medicine Reporting</h3>
+          <p>Enables registered users to log suspect medicine packaging and purchase details for administrative review.</p>
+        </div>
+
+        <div class="feature-box">
+          <div class="feature-icon-wrapper teal-accent">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+              <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+            </svg>
+          </div>
+          <h3>Secure Role-Based Access</h3>
+          <p>Protected by salted cryptographic password hashing, role-based account controls, and secure session management.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RESPONSIBLE USE & ADVISORY NOTICE -->
+  <section class="disclaimer-section">
+    <div class="section-container">
+      <div class="disclaimer-card">
+        <div class="disclaimer-icon-circle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="12"></line>
+            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+          </svg>
+        </div>
+        <div class="disclaimer-content">
+          <h4>Preliminary Screening &amp; Advisory Notice</h4>
+          <p>
+            PharmaVerify is an AI-powered preliminary medicine screening and verification-support platform, not an officially authorized pharmaceutical authentication or regulatory enforcement system. Verification results are advisory and depend on the quality of scanned packaging and available reference database records. This tool does not replace certified laboratory testing or physical inspection by licensed pharmacists. Always inspect tamper-evident seals, packaging integrity, and consult a healthcare professional before administering medication.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>

@@ -1,0 +1,174 @@
+<div class="history-page">
+  <div class="history-container">
+    <header class="history-header">
+      <div class="header-badge">
+        <span>Verification Audit Trail</span>
+      </div>
+      <h1>Medicine Scan History &amp; Safety Logs</h1>
+      <p class="subtitle">
+        Review chronological inspection records, batch timestamps, and safety classification verdicts.
+      </p>
+    </header>
+
+    <!-- Top Action & Filter Controls -->
+    <div class="controls-card">
+      <div class="search-box">
+        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input 
+          type="text" 
+          [ngModel]="searchFilter()" 
+          (ngModelChange)="searchFilter.set($event)" 
+          placeholder="Search by medicine title, lot number, or manufacturer..." 
+          class="search-input"
+        />
+      </div>
+
+      <div class="filter-pills">
+        <button [class.active]="activeStatusFilter() === 'ALL'" (click)="setStatusFilter('ALL')">All ({{ scans().length }})</button>
+        <button [class.active]="activeStatusFilter() === 'GENUINE_VALID'" (click)="setStatusFilter('GENUINE_VALID')">Genuine</button>
+        <button [class.active]="activeStatusFilter() === 'EXPIRED'" (click)="setStatusFilter('EXPIRED')">Expired</button>
+        <button [class.active]="activeStatusFilter() === 'RECALLED'" (click)="setStatusFilter('RECALLED')">Recalled</button>
+        <button [class.active]="activeStatusFilter() === 'MISMATCH_SUSPECT'" (click)="setStatusFilter('MISMATCH_SUSPECT')">Suspect</button>
+        <button [class.active]="activeStatusFilter() === 'UNKNOWN_UNREGISTERED'" (click)="setStatusFilter('UNKNOWN_UNREGISTERED')">Unregistered</button>
+      </div>
+
+      <div class="extra-actions">
+        <a routerLink="/verify" class="btn btn-primary btn-sm">
+          + Verify New Medicine
+        </a>
+        <button class="btn btn-secondary btn-sm" (click)="clearSessionHistory()" title="Clear local session history">
+          Clear Session
+        </button>
+      </div>
+    </div>
+
+    <!-- History Table / Card Grid -->
+    <main class="table-card">
+      @if (loading()) {
+        <div class="empty-state">
+          <span class="spinner"></span> Loading verification records...
+        </div>
+      } @else if (filteredScans.length === 0) {
+        <div class="empty-state">
+          <div class="empty-icon-circle">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+              <polyline points="14 2 14 8 20 8"></polyline>
+              <line x1="16" y1="13" x2="8" y2="13"></line>
+              <line x1="16" y1="17" x2="8" y2="17"></line>
+            </svg>
+          </div>
+          <h3>No verification records found</h3>
+          <p>You haven't scanned or verified any medicines yet in this session.</p>
+          <a routerLink="/verify" class="btn btn-primary">
+            Start Your First Verification
+          </a>
+        </div>
+      } @else {
+        <div class="table-responsive">
+          <table class="data-table">
+            <thead>
+              <tr>
+                <th>Status</th>
+                <th>Medicine Title</th>
+                <th>Batch / Lot</th>
+                <th>Manufacturer</th>
+                <th>Verification Verdict</th>
+                <th>Inspected At</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody>
+              @for (scan of filteredScans; track scan.id) {
+                <tr [class.row-danger]="!scan.authentic">
+                  <td>
+                    <span class="status-badge status-{{ scan.status.toLowerCase() }}">
+                      {{ scan.status.replace('_', ' ') }}
+                    </span>
+                  </td>
+                  <td><strong>{{ scan.medicineName }}</strong></td>
+                  <td><code class="batch-code">{{ scan.batchNumber }}</code></td>
+                  <td>{{ scan.manufacturer || 'Unspecified' }}</td>
+                  <td>
+                    <span class="verdict-headline">{{ scan.headline }}</span>
+                  </td>
+                  <td class="date-col">{{ scan.scannedAt | date:'medium' }}</td>
+                  <td>
+                    <button class="btn btn-secondary btn-sm" (click)="viewDetail(scan)">
+                      Audit Details
+                    </button>
+                  </td>
+                </tr>
+              }
+            </tbody>
+          </table>
+        </div>
+      }
+    </main>
+
+    <!-- Detail Modal -->
+    @if (selectedDetail()) {
+      <div class="modal-backdrop" (click)="closeDetail()">
+        <div class="modal-card" (click)="$event.stopPropagation()">
+          <div class="modal-header">
+            <h3>Verification Record Audit #{{ selectedDetail()?.id }}</h3>
+            <button class="btn-close" (click)="closeDetail()">&times;</button>
+          </div>
+          <div class="modal-body">
+            <div class="detail-banner status-{{ selectedDetail()?.status?.toLowerCase() }}">
+              <h4>{{ selectedDetail()?.headline }}</h4>
+              <p>{{ selectedDetail()?.details }}</p>
+            </div>
+
+            @if (selectedDetail()?.warning) {
+              <div class="alert alert-warning mt-3">
+                <strong>Safety Notice:</strong> {{ selectedDetail()?.warning }}
+              </div>
+            }
+
+            <div class="detail-grid">
+              <div class="detail-item">
+                <span class="lbl">Medicine</span>
+                <span class="val">{{ selectedDetail()?.medicineName }}</span>
+              </div>
+              <div class="detail-item">
+                <span class="lbl">Batch Number</span>
+                <span class="val font-mono">{{ selectedDetail()?.batchNumber }}</span>
+              </div>
+              <div class="detail-item">
+                <span class="lbl">Manufacturer</span>
+                <span class="val">{{ selectedDetail()?.manufacturer || 'N/A' }}</span>
+              </div>
+              <div class="detail-item">
+                <span class="lbl">Manufacturing Date</span>
+                <span class="val">{{ selectedDetail()?.mfgDate || 'N/A' }}</span>
+              </div>
+              <div class="detail-item">
+                <span class="lbl">Expiry Date</span>
+                <span class="val">{{ selectedDetail()?.expiryDate || 'N/A' }}</span>
+              </div>
+              <div class="detail-item">
+                <span class="lbl">Inspected Timestamp</span>
+                <span class="val">{{ selectedDetail()?.scannedAt | date:'medium' }}</span>
+              </div>
+            </div>
+
+            @if (selectedDetail()?.rawOcrText) {
+              <div class="ocr-raw-box">
+                <span class="lbl">Optical Packaging Text Detected:</span>
+                <pre>{{ selectedDetail()?.rawOcrText }}</pre>
+              </div>
+            }
+
+            <div class="modal-footer">
+              <button class="btn btn-secondary" (click)="closeDetail()">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>

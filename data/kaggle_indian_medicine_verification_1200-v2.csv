@@ -1,0 +1,1201 @@
+medicine,manufacturer,batch_number,manufacturing_date,expiry_date,status
+O2,Medley Pharmaceuticals Ltd,E41488,2024-10-01,2028-09-30,Reference Match / Active
+Cystone,Himalaya Wellness Company,M13278,2024-07-17,2026-07-16,Expired
+Hifenac-P,Intas Pharmaceuticals Ltd,H23434,2026-10-17,2030-10-15,Reference Match / Active
+Omez,Dr Reddy's Laboratories Ltd,L14165,2023-03-03,2025-03-01,Expired
+Zerodol-SP,Ipca Laboratories Ltd,Z76237,2026-05-17,2028-05-15,Reference Match / Active
+Gokshura,Himalaya Wellness Company,L38893,2025-07-08,2029-07-06,Reference Match / Active
+Dolo 650,Micro Labs Ltd,K65392,2024-11-27,2027-11-26,Reference Match / Active
+Yashtimadhu,Himalaya Wellness Company,R23396,2023-07-09,2026-07-07,Expired
+Gelusil MPS,Pfizer Ltd,S55082,2026-05-21,2029-05-19,Reference Match / Active
+Meshashringi,Himalaya Wellness Company,N80284,2023-09-13,2026-09-11,Expired
+Pantocid DSR,Sun Pharmaceutical Industries Ltd,P92397,2026-06-20,2029-06-18,Reference Match / Active
+Triphala,Himalaya Wellness Company,DX16006,2026-09-16,2028-09-14,Reference Match / Active
+Pantocid DSR,Sun Pharmaceutical Industries Ltd,Z23238,2025-02-17,2028-02-16,Reference Match / Active
+Doxy-1 L-DR Forte,USV Ltd,K58520,2024-12-28,2026-12-27,Reference Match / Active
+Tulsi,Himalaya Wellness Company,DX89840,2026-07-24,2028-07-22,Reference Match / Active
+Cyclopam,Indoco Remedies Ltd,K70589,2025-02-16,2028-02-15,Reference Match / Active
+Cystone,Himalaya Wellness Company,Z99733,2024-10-26,2026-10-25,Expired
+Combiflam,Sanofi India Ltd,B51347,2025-04-01,2028-03-30,Reference Match / Active
+Bandystar,Mankind Pharma Ltd,R37869,2026-09-04,2029-09-02,Reference Match / Active
+Septilin,Himalaya Wellness Company,N28726,2024-06-26,2026-06-25,Expired
+Drotin-M,Walter Bushnell,A86622,2025-05-27,2029-05-25,Reference Match / Active
+Zerodol-P,Ipca Laboratories Ltd,H76784,2025-10-07,2027-10-06,Reference Match / Active
+Udapa 10,Abbott,H92240,2023-11-24,2027-11-22,Reference Match / Active
+Taxim-O 200,Alkem Laboratories Ltd,G60019,2026-05-05,2029-05-03,Reference Match / Active
+Terbinaforce,Mankind Pharma Ltd,E99166,2023-08-23,2027-08-21,Reference Match / Active
+Kapikachhu,Himalaya Wellness Company,A94012,2024-11-27,2026-11-26,Expired
+Pregabalin M 75,Torrent Pharmaceuticals Ltd,L30730,2025-07-18,2027-07-17,Reference Match / Active
+Arjuna,Himalaya Wellness Company,A75612,2024-01-01,2027-12-30,Reference Match / Active
+Folvite 5mg,Pfizer Ltd,P93748,2025-11-05,2029-11-03,Reference Match / Active
+Cepodem 200,Sun Pharmaceutical Industries Ltd,K80697,2025-12-22,2027-12-21,Reference Match / Active
+Quadriderm RF,Fulford India Ltd,E24662,2025-01-13,2028-01-12,Reference Match / Active
+Meftal-Spas,Blue Cross Laboratories Ltd,DX21226,2025-09-22,2027-09-21,Reference Match / Active
+Luliconazole,Sun Pharmaceutical Industries Ltd,H26828,2026-09-13,2029-09-11,Reference Match / Active
+Janumet 50mg/500mg,MSD Pharmaceuticals Pvt Ltd,A79163,2026-05-27,2029-05-25,Reference Match / Active
+Candiforce 200,Mankind Pharma Ltd,T50857,2025-03-28,2029-03-26,Reference Match / Active
+Losar 50,Unichem Laboratories Ltd,N25860,2024-05-22,2026-05-21,Expired
+Taxim-O 200,Alkem Laboratories Ltd,R12757,2026-04-19,2030-04-17,Reference Match / Active
+Zerodol-P,Ipca Laboratories Ltd,E19305,2026-07-16,2028-07-14,Reference Match / Active
+Montair LC,Cipla Ltd,R19287,2025-11-18,2027-11-17,Reference Match / Active
+Candid-B,Glenmark Pharmaceuticals Ltd,T80678,2023-09-28,2027-09-26,Reference Match / Active
+Zentel,GlaxoSmithKline Pharmaceuticals Ltd,V41850,2025-08-26,2028-08-24,Reference Match / Active
+Gelusil MPS,Pfizer Ltd,L56438,2025-05-17,2028-05-15,Reference Match / Active
+Meshashringi,Himalaya Wellness Company,B98259,2026-08-31,2030-08-29,Reference Match / Active
+Lasix,Sanofi India Ltd,R24322,2024-05-24,2026-05-23,Expired
+Amaryl 2mg,Sanofi India Ltd,N28373,2025-05-14,2027-05-13,Reference Match / Active
+Drotin-M,Walter Bushnell,DX68082,2026-02-01,2028-01-31,Reference Match / Active
+Candiforce 200,Mankind Pharma Ltd,E22224,2024-04-29,2026-04-28,Expired
+Dytor 10,Cipla Ltd,V73092,2024-03-13,2027-03-12,Reference Match / Active
+Janumet 50mg/500mg,MSD Pharmaceuticals Pvt Ltd,G10282,2025-03-10,2028-03-08,Reference Match / Active
+Pippali,Himalaya Wellness Company,N47388,2025-05-16,2029-05-14,Reference Match / Active
+Pippali,Himalaya Wellness Company,V30289,2024-01-24,2027-01-22,Reference Match / Active
+Becosules,Pfizer Ltd,B51104,2023-04-28,2025-04-26,Expired
+Celin 500,GlaxoSmithKline Pharmaceuticals Ltd,V75909,2025-12-23,2027-12-22,Reference Match / Active
+Mupimet,Sun Pharmaceutical Industries Ltd,DX34356,2023-05-21,2027-05-19,Reference Match / Active
+Voveran SR 100,Novartis India Ltd,G25713,2026-03-12,2028-03-10,Reference Match / Active
+Calpol 500,GlaxoSmithKline Pharmaceuticals Ltd,DX64948,2026-09-08,2030-09-06,Reference Match / Active
+Avil 25,Sanofi India Ltd,A36772,2026-10-03,2030-10-01,Reference Match / Active
+Ondem 4,Alkem Laboratories Ltd,G27154,2026-10-07,2030-10-05,Reference Match / Active
+Avil 25,Sanofi India Ltd,DX11220,2025-07-27,2029-07-25,Reference Match / Active
+Digene,Abbott,DX80468,2024-03-12,2028-03-10,Reference Match / Active
+Foracort 200,Cipla Ltd,DX42018,2025-01-26,2028-01-25,Reference Match / Active
+Zocon 150,FDC Ltd,P90173,2026-09-01,2030-08-30,Recalled / Flagged
+Terbinaforce,Mankind Pharma Ltd,P96951,2023-08-01,2025-07-30,Expired
+Ondem 4,Alkem Laboratories Ltd,M24029,2026-02-07,2028-02-06,Reference Match / Active
+Evion 400,Procter & Gamble Health Ltd,T54942,2024-02-21,2028-02-19,Reference Match / Active
+Ondem 4,Alkem Laboratories Ltd,V42914,2023-04-15,2025-04-13,Expired
+Liv.52,Himalaya Wellness Company,L46265,2023-04-01,2025-03-30,Expired
+Grilinctus,Franco-Indian Pharmaceuticals Pvt Ltd,H93507,2024-06-20,2026-06-19,Expired
+Tagara,Himalaya Wellness Company,N82309,2025-05-25,2029-05-23,Recalled / Flagged
+Pan 40,Alkem Laboratories Ltd,H81511,2023-03-15,2026-03-13,Expired
+Celin 500,GlaxoSmithKline Pharmaceuticals Ltd,H66333,2023-09-19,2025-09-17,Expired
+Restyl 0.25,Cipla Ltd,S15229,2025-01-02,2027-01-01,Reference Match / Active
+Menosan,Himalaya Wellness Company,M56357,2026-02-20,2029-02-18,Reference Match / Active
+Shatavari,Himalaya Wellness Company,H41029,2023-11-29,2025-11-27,Expired
+Arkamin,Unichem Laboratories Ltd,E33509,2024-11-11,2027-11-10,Reference Match / Active
+Shigru,Himalaya Wellness Company,Z44970,2023-11-23,2027-11-21,Reference Match / Active
+Allegra 120mg,Sanofi India Ltd,V39154,2024-02-13,2027-02-11,Reference Match / Active
+Combiflam,Sanofi India Ltd,Z13101,2026-09-13,2028-09-11,Reference Match / Active
+Betavert 16,Sun Pharmaceutical Industries Ltd,DX46585,2024-12-20,2028-12-18,Reference Match / Active
+Himcolin,Himalaya Wellness Company,R13617,2023-08-25,2026-08-23,Expired
+Lantus,Sanofi India Ltd,A15014,2023-08-11,2027-08-09,Reference Match / Active
+Meshashringi,Himalaya Wellness Company,R67199,2026-05-26,2030-05-24,Reference Match / Active
+Albendazole 400,Cipla Ltd,T43386,2023-04-01,2027-03-30,Reference Match / Active
+Moov,Reckitt Benckiser,T57739,2025-06-02,2027-06-01,Reference Match / Active
+Ascoril LS,Glenmark Pharmaceuticals Ltd,R96951,2023-09-13,2027-09-11,Reference Match / Active
+T-Bact,GlaxoSmithKline Pharmaceuticals Ltd,P97410,2025-04-16,2028-04-14,Reference Match / Active
+Pregabalin M 75,Torrent Pharmaceuticals Ltd,H35144,2025-05-11,2029-05-09,Reference Match / Active
+Himcolin,Himalaya Wellness Company,K90676,2026-03-11,2029-03-09,Reference Match / Active
+O2,Medley Pharmaceuticals Ltd,P47606,2024-03-06,2027-03-05,Reference Match / Active
+Uprise-D3 60K,Alkem Laboratories Ltd,R70946,2025-06-23,2028-06-21,Reference Match / Active
+Mupimet,Sun Pharmaceutical Industries Ltd,V32241,2026-09-11,2028-09-09,Reference Match / Active
+Lukol,Himalaya Wellness Company,R22240,2024-04-26,2028-04-24,Reference Match / Active
+Norflox TZ,Cipla Ltd,H13201,2023-04-05,2025-04-03,Expired
+Finpecia,Cipla Ltd,DX69692,2025-04-28,2029-04-26,Reference Match / Active
+Gokshura,Himalaya Wellness Company,G74799,2025-03-29,2027-03-28,Reference Match / Active
+Ashvagandha,Himalaya Wellness Company,E23970,2025-05-20,2027-05-19,Reference Match / Active
+Neem,Himalaya Wellness Company,N16582,2026-02-15,2028-02-14,Reference Match / Active
+Metolar XR 50,Cipla Ltd,N27477,2025-08-09,2029-08-07,Reference Match / Active
+Valcivir 500,Cipla Ltd,R68008,2026-06-08,2030-06-06,Reference Match / Active
+Nebicard 5,Torrent Pharmaceuticals Ltd,N30861,2025-08-30,2028-08-28,Reference Match / Active
+Drotin-M,Walter Bushnell,A78327,2025-09-19,2029-09-17,Reference Match / Active
+Losar 50,Unichem Laboratories Ltd,DX47450,2024-04-25,2027-04-24,Reference Match / Active
+Candiforce 200,Mankind Pharma Ltd,DX28136,2023-11-05,2025-11-03,Expired
+Ceftum 500,GlaxoSmithKline Pharmaceuticals Ltd,H38043,2023-05-12,2026-05-10,Expired
+Dytor 10,Cipla Ltd,R81121,2025-08-12,2028-08-10,Reference Match / Active
+Sorbitrate 5,Abbott,G86556,2023-02-10,2027-02-08,Reference Match / Active
+Dolo 650,Micro Labs Ltd,S49139,2025-03-09,2028-03-07,Reference Match / Active
+Shigru,Himalaya Wellness Company,Z73993,2024-03-25,2027-03-24,Reference Match / Active
+Ecosprin 75,USV Ltd,G54057,2026-10-01,2030-09-29,Reference Match / Active
+Lasuna,Himalaya Wellness Company,K71261,2023-09-19,2027-09-17,Reference Match / Active
+Flagyl 400,Abbott,E21003,2026-08-09,2029-08-07,Reference Match / Active
+Veltam 0.4,Intas Pharmaceuticals Ltd,K16590,2024-06-16,2027-06-15,Reference Match / Active
+Febustat 40,Abbott,R54236,2025-02-15,2028-02-14,Reference Match / Active
+Sorbitrate 5,Abbott,A20735,2025-08-21,2027-08-20,Reference Match / Active
+Neurobion Forte,Procter & Gamble Health Ltd,S39389,2026-08-24,2028-08-22,Reference Match / Active
+Pilex,Himalaya Wellness Company,B14067,2024-05-21,2026-05-20,Expired
+Telma 40,Glenmark Pharmaceuticals Ltd,H41266,2023-09-16,2026-09-14,Expired
+Bresol,Himalaya Wellness Company,M83920,2024-03-22,2027-03-21,Reference Match / Active
+Haridra,Himalaya Wellness Company,S31992,2026-05-25,2030-05-23,Reference Match / Active
+Gokshura,Himalaya Wellness Company,M31465,2024-09-29,2026-09-28,Expired
+Limcee,Abbott,E50888,2026-03-25,2030-03-23,Reference Match / Active
+Mahacef 200,Mankind Pharma Ltd,G35995,2023-06-05,2027-06-03,Reference Match / Active
+Folvite 5mg,Pfizer Ltd,Z23356,2024-09-09,2028-09-07,Reference Match / Active
+Eltroxin 50mcg,GlaxoSmithKline Pharmaceuticals Ltd,B55508,2025-12-27,2028-12-25,Reference Match / Active
+Moxikind-CV 625,Mankind Pharma Ltd,R11658,2025-05-10,2028-05-08,Reference Match / Active
+Deriphyllin Retard 150,Zydus Cadila,N30052,2025-06-10,2027-06-09,Reference Match / Active
+Pilex,Himalaya Wellness Company,A90728,2026-01-07,2029-01-05,Reference Match / Active
+Karela,Himalaya Wellness Company,A52245,2024-05-17,2026-05-16,Expired
+Betavert 16,Sun Pharmaceutical Industries Ltd,N41963,2025-08-09,2029-08-07,Reference Match / Active
+Cefakind 500,Mankind Pharma Ltd,R13761,2025-10-09,2028-10-07,Reference Match / Active
+Defcort 6,Macleods Pharmaceuticals Pvt Ltd,S43862,2024-11-28,2027-11-27,Reference Match / Active
+Tulsi,Himalaya Wellness Company,A82848,2023-01-21,2027-01-19,Reference Match / Active
+Razo-D,Dr Reddy's Laboratories Ltd,Z63271,2025-09-27,2029-09-25,Reference Match / Active
+Ashvagandha,Himalaya Wellness Company,V94659,2025-10-02,2028-09-30,Reference Match / Active
+Aciloc 150,Cadila Pharmaceuticals Ltd,P39045,2025-04-08,2029-04-06,Reference Match / Active
+Lukol,Himalaya Wellness Company,S72031,2026-02-07,2030-02-05,Reference Match / Active
+Vrikshamla,Himalaya Wellness Company,R56112,2025-07-18,2028-07-16,Reference Match / Active
+Brufen 400,Abbott,M35242,2024-10-08,2026-10-07,Expired
+Vrikshamla,Himalaya Wellness Company,K35105,2024-03-19,2028-03-17,Reference Match / Active
+Lasuna,Himalaya Wellness Company,P23176,2024-02-02,2027-01-31,Reference Match / Active
+Lantus,Sanofi India Ltd,P11854,2025-12-29,2027-12-28,Reference Match / Active
+Neurobion Forte,Procter & Gamble Health Ltd,P26551,2026-07-30,2029-07-28,Reference Match / Active
+Pan-D,Alkem Laboratories Ltd,P71524,2025-09-07,2028-09-05,Reference Match / Active
+Neurobion Forte,Procter & Gamble Health Ltd,A72616,2023-08-22,2025-08-20,Expired
+Aldactone 25,RPG Life Sciences Ltd,V19710,2026-03-27,2030-03-25,Reference Match / Active
+Rozavel 10,Sun Pharmaceutical Industries Ltd,H83772,2024-09-14,2026-09-13,Expired
+Drotin-M,Walter Bushnell,M83147,2025-05-02,2029-04-30,Reference Match / Active
+Orofer XT,Emcure Pharmaceuticals Ltd,Z78494,2025-02-18,2028-02-17,Reference Match / Active
+Nexito Plus,Sun Pharmaceutical Industries Ltd,L50026,2026-03-10,2030-03-08,Reference Match / Active
+Tagara,Himalaya Wellness Company,M37235,2026-07-05,2028-07-03,Reference Match / Active
+Pantocid DSR,Sun Pharmaceutical Industries Ltd,K41439,2023-12-22,2027-12-20,Reference Match / Active
+O2,Medley Pharmaceuticals Ltd,L69048,2026-05-01,2029-04-29,Reference Match / Active
+Brufen 400,Abbott,P47056,2025-07-18,2027-07-17,Reference Match / Active
+Ondem 4,Alkem Laboratories Ltd,T65723,2023-08-24,2027-08-22,Reference Match / Active
+Rozavel 10,Sun Pharmaceutical Industries Ltd,A28643,2023-05-27,2025-05-25,Expired
+Janumet 50mg/500mg,MSD Pharmaceuticals Pvt Ltd,P87993,2026-03-11,2029-03-09,Reference Match / Active
+Silodal 8,Sun Pharmaceutical Industries Ltd,P62757,2024-07-11,2028-07-09,Reference Match / Active
+Losar 50,Unichem Laboratories Ltd,DX88385,2023-03-23,2026-03-21,Expired
+Shigru,Himalaya Wellness Company,R89129,2024-05-27,2026-05-26,Expired
+Aciloc 150,Cadila Pharmaceuticals Ltd,Z98381,2026-03-24,2030-03-22,Reference Match / Active
+Yashtimadhu,Himalaya Wellness Company,A85529,2023-03-24,2025-03-22,Expired
+Dutagen,Dr Reddy's Laboratories Ltd,N46458,2024-01-07,2028-01-05,Reference Match / Active
+Quadriderm RF,Fulford India Ltd,DX71605,2024-12-13,2027-12-12,Reference Match / Active
+Bresol,Himalaya Wellness Company,M31079,2024-11-06,2027-11-05,Reference Match / Active
+Encorate Chrono 300,Sun Pharmaceutical Industries Ltd,G82102,2023-03-17,2026-03-15,Expired
+Omez,Dr Reddy's Laboratories Ltd,R43082,2024-10-24,2026-10-23,Expired
+Bael,Himalaya Wellness Company,G77449,2023-01-03,2027-01-01,Reference Match / Active
+Veltam 0.4,Intas Pharmaceuticals Ltd,L17104,2024-01-20,2028-01-18,Reference Match / Active
+Punarnava,Himalaya Wellness Company,V91973,2025-06-24,2027-06-23,Reference Match / Active
+Forcan 150,Cipla Ltd,H47752,2025-06-16,2029-06-14,Reference Match / Active
+Ecosprin 75,USV Ltd,Z30758,2024-09-28,2028-09-26,Recalled / Flagged
+Dytor 10,Cipla Ltd,DX39451,2023-08-21,2026-08-19,Expired
+Eltroxin 50mcg,GlaxoSmithKline Pharmaceuticals Ltd,H75323,2024-08-20,2028-08-18,Reference Match / Active
+Nikoran 5,Torrent Pharmaceuticals Ltd,V71894,2024-05-14,2027-05-13,Reference Match / Active
+Ceftum 500,GlaxoSmithKline Pharmaceuticals Ltd,T88561,2025-11-06,2029-11-04,Reference Match / Active
+Moxikind-CV 625,Mankind Pharma Ltd,A64387,2024-11-27,2028-11-25,Reference Match / Active
+O2,Medley Pharmaceuticals Ltd,P49132,2026-04-17,2030-04-15,Reference Match / Active
+Quadriderm RF,Fulford India Ltd,H68529,2026-01-08,2029-01-06,Reference Match / Active
+Terbinaforce,Mankind Pharma Ltd,G69682,2024-10-21,2026-10-20,Expired
+Neem,Himalaya Wellness Company,Z84946,2025-02-23,2027-02-22,Reference Match / Active
+Arkamin,Unichem Laboratories Ltd,B51704,2025-08-26,2029-08-24,Reference Match / Active
+Cefakind 500,Mankind Pharma Ltd,G96991,2026-08-28,2028-08-26,Reference Match / Active
+Allegra 120mg,Sanofi India Ltd,H75836,2026-04-23,2029-04-21,Reference Match / Active
+Losar 50,Unichem Laboratories Ltd,M78937,2025-07-24,2027-07-23,Reference Match / Active
+Dytor 10,Cipla Ltd,H19807,2025-08-19,2028-08-17,Reference Match / Active
+Brahmi,Himalaya Wellness Company,G95175,2023-06-14,2026-06-12,Expired
+Koflet,Himalaya Wellness Company,G51505,2026-07-07,2030-07-05,Reference Match / Active
+Candid-B,Glenmark Pharmaceuticals Ltd,B90931,2023-05-21,2025-05-19,Expired
+Dexorange,Franco-Indian Pharmaceuticals Pvt Ltd,P39817,2023-07-05,2026-07-03,Expired
+Digene,Abbott,M68153,2023-12-07,2027-12-05,Reference Match / Active
+Ecosprin 75,USV Ltd,B52516,2023-04-25,2026-04-23,Expired
+Seroflo 250,Cipla Ltd,S66450,2023-10-26,2025-10-24,Expired
+Ring Guard,Reckitt Benckiser,L84177,2026-10-28,2028-10-26,Reference Match / Active
+Pantocid DSR,Sun Pharmaceutical Industries Ltd,G91226,2026-10-31,2028-10-29,Reference Match / Active
+Celin 500,GlaxoSmithKline Pharmaceuticals Ltd,H40433,2025-08-02,2029-07-31,Reference Match / Active
+Vomikind-MD 4,Mankind Pharma Ltd,E70981,2024-08-12,2028-08-10,Reference Match / Active
+Clavam 625,Alkem Laboratories Ltd,N55293,2026-04-18,2029-04-16,Reference Match / Active
+Concor 5,Merck Ltd,A69878,2024-09-10,2026-09-09,Expired
+Ceftum 500,GlaxoSmithKline Pharmaceuticals Ltd,V23979,2024-04-30,2027-04-29,Reference Match / Active
+Albendazole 400,Cipla Ltd,P48696,2023-02-14,2027-02-12,Reference Match / Active
+Augmentin 625 Duo,GlaxoSmithKline Pharmaceuticals Ltd,B89482,2025-10-14,2028-10-12,Reference Match / Active
+Combiflam XR,Sanofi India Ltd,Z93442,2024-01-25,2028-01-23,Reference Match / Active
+Punarnava,Himalaya Wellness Company,H92345,2023-07-18,2027-07-16,Reference Match / Active
+Atarax 25mg,Dr Reddy's Laboratories Ltd,B85965,2025-01-17,2029-01-15,Reference Match / Active
+Pregabalin M 75 Kid,Torrent Pharmaceuticals Ltd,K36318,2023-09-28,2027-09-26,Reference Match / Active
+Doxy-1 L-DR Forte Plus,USV Ltd,K43681,2025-09-13,2028-09-11,Reference Match / Active
+Benadryl,Johnson & Johnson Ltd,N19869,2023-10-16,2025-10-14,Expired
+Himcolin,Himalaya Wellness Company,G83048,2025-01-19,2027-01-18,Reference Match / Active
+Pan-D 50mg,Alkem Laboratories Ltd,N58311,2026-10-09,2030-10-07,Reference Match / Active
+Celin 500 XR,GlaxoSmithKline Pharmaceuticals Ltd,M98452,2024-04-23,2027-04-22,Recalled / Flagged
+Valcivir 500 Forte,Cipla Ltd,DX93283,2025-08-08,2029-08-06,Reference Match / Active
+Dytor 10 10mg,Cipla Ltd,B49893,2025-10-05,2027-10-04,Reference Match / Active
+Itracap 100 Syrup,Glenmark Pharmaceuticals Ltd,S97881,2026-01-11,2029-01-09,Reference Match / Active
+Meshashringi Kid,Himalaya Wellness Company,M74139,2026-06-14,2029-06-12,Reference Match / Active
+Betavert 16 XR,Sun Pharmaceutical Industries Ltd,T68115,2025-06-29,2027-06-28,Reference Match / Active
+Digene,Abbott,S81364,2026-08-13,2029-08-11,Reference Match / Active
+Vertin 16 50mg,Abbott,N22015,2026-09-19,2028-09-17,Reference Match / Active
+A to Z NS,Alkem Laboratories Ltd,B53713,2024-05-13,2026-05-12,Expired
+Ivermectin 12 500mg,Sun Pharmaceutical Industries Ltd,T40539,2024-11-03,2026-11-02,Expired
+A to Z NS 100mg,Alkem Laboratories Ltd,H80807,2024-05-28,2026-05-27,Expired
+Udapa 10,Abbott,E27275,2023-01-31,2026-01-29,Expired
+Voveran SR 100,Novartis India Ltd,K44782,2023-04-18,2025-04-16,Expired
+Tagara 50mg,Himalaya Wellness Company,DX72422,2025-07-07,2028-07-05,Reference Match / Active
+Duphalac Forte,Abbott,B96363,2025-12-03,2028-12-01,Reference Match / Active
+Ecosprin 75 Gel,USV Ltd,G65872,2023-08-10,2026-08-08,Expired
+Guduchi,Himalaya Wellness Company,DX20589,2024-10-21,2028-10-19,Reference Match / Active
+Stamlo 5 SR,Dr Reddy's Laboratories Ltd,G88301,2025-12-22,2028-12-20,Reference Match / Active
+Evion 400 50mg,Procter & Gamble Health Ltd,T66370,2025-07-13,2027-07-12,Reference Match / Active
+Febustat 40 50mg,Abbott,R65936,2024-10-02,2028-09-30,Reference Match / Active
+Clopitab-A 75,Lupin Ltd,V18799,2023-07-06,2025-07-04,Expired
+Aciloc 150 XR,Cadila Pharmaceuticals Ltd,H82924,2023-05-03,2027-05-01,Reference Match / Active
+Valcivir 500 50mg,Cipla Ltd,L56346,2026-09-24,2029-09-22,Reference Match / Active
+Arjuna DS,Himalaya Wellness Company,P56090,2023-08-01,2027-07-30,Reference Match / Active
+Clopitab-A 75,Lupin Ltd,Z24184,2024-12-18,2028-12-16,Reference Match / Active
+Yashtimadhu Forte,Himalaya Wellness Company,L83526,2026-06-27,2030-06-25,Reference Match / Active
+Acyclovir 400 Plus,Cipla Ltd,E33647,2024-07-13,2028-07-11,Reference Match / Active
+Benadryl 250mg,Johnson & Johnson Ltd,H84228,2026-09-08,2029-09-06,Reference Match / Active
+Tagara,Himalaya Wellness Company,DX79531,2024-03-16,2027-03-15,Reference Match / Active
+Alex DS,Glenmark Pharmaceuticals Ltd,R84395,2026-05-06,2028-05-04,Reference Match / Active
+Clopitab-A 75 10mg,Lupin Ltd,DX45665,2025-06-26,2029-06-24,Reference Match / Active
+Uprise-D3 60K Plus,Alkem Laboratories Ltd,T77154,2023-08-22,2026-08-20,Expired
+Telvas 40 Gel,Aristo Pharmaceuticals Pvt Ltd,P15952,2024-03-27,2027-03-26,Reference Match / Active
+Becosules DS,Pfizer Ltd,T27987,2024-06-07,2027-06-06,Reference Match / Active
+Dolo 650 Kid,Micro Labs Ltd,K26932,2025-02-17,2029-02-15,Reference Match / Active
+Soframycin XR,Sanofi India Ltd,DX62044,2023-03-28,2026-03-26,Expired
+Azithral 500 20mg,Alembic Pharmaceuticals Ltd,R85465,2025-05-29,2029-05-27,Reference Match / Active
+Cystone 50mg,Himalaya Wellness Company,G12733,2024-10-27,2026-10-26,Expired
+Orofer XT XR,Emcure Pharmaceuticals Ltd,DX67240,2023-08-05,2025-08-03,Expired
+Olmezest 20 Drops,Sun Pharmaceutical Industries Ltd,DX61873,2024-09-27,2028-09-25,Reference Match / Active
+Grilinctus,Franco-Indian Pharmaceuticals Pvt Ltd,DX76910,2026-07-20,2028-07-18,Reference Match / Active
+Ciplox 500,Cipla Ltd,S56019,2026-08-14,2028-08-12,Reference Match / Active
+Rosuvas 10 250mg,Sun Pharmaceutical Industries Ltd,H95918,2023-06-04,2025-06-02,Expired
+Bael Syrup,Himalaya Wellness Company,N99277,2026-03-02,2030-02-28,Reference Match / Active
+Autrin SR,Pfizer Ltd,H67640,2023-05-20,2026-05-18,Expired
+Repace 50 Plus,Sun Pharmaceutical Industries Ltd,B56129,2025-11-05,2027-11-04,Reference Match / Active
+Zyloric 100 XR,GlaxoSmithKline Pharmaceuticals Ltd,P20057,2026-08-13,2028-08-11,Reference Match / Active
+T-Bact 10mg,GlaxoSmithKline Pharmaceuticals Ltd,N84928,2026-08-27,2028-08-25,Reference Match / Active
+Finpecia 10mg,Cipla Ltd,N23566,2024-12-04,2028-12-02,Reference Match / Active
+Gasex Forte,Himalaya Wellness Company,N67595,2025-12-09,2029-12-07,Reference Match / Active
+Doxy-1 L-DR Forte DS,USV Ltd,G63578,2024-11-23,2028-11-21,Reference Match / Active
+Dexorange 20mg,Franco-Indian Pharmaceuticals Pvt Ltd,R22387,2026-02-16,2030-02-14,Reference Match / Active
+Buscogast,Sanofi India Ltd,H53694,2023-06-16,2027-06-14,Reference Match / Active
+Foracort 200 MD,Cipla Ltd,H87993,2023-06-23,2026-06-21,Expired
+Valcivir 500 SR,Cipla Ltd,H97833,2025-12-14,2027-12-13,Reference Match / Active
+Concor 5,Merck Ltd,S50483,2024-01-05,2026-01-03,Expired
+Alex,Glenmark Pharmaceuticals Ltd,V35166,2024-04-08,2026-04-07,Expired
+Clopitab-A 75 50mg,Lupin Ltd,B96760,2024-11-20,2028-11-18,Reference Match / Active
+Mahacef 200 250mg,Mankind Pharma Ltd,K67366,2023-03-31,2026-03-29,Expired
+Doxy-1 L-DR Forte,USV Ltd,Z68222,2026-06-04,2029-06-02,Reference Match / Active
+Pippali Forte,Himalaya Wellness Company,P71474,2024-02-02,2027-01-31,Reference Match / Active
+Zentel,GlaxoSmithKline Pharmaceuticals Ltd,N46932,2025-02-21,2029-02-19,Reference Match / Active
+Galvus Met 50mg/500mg,Novartis India Ltd,H42768,2023-04-17,2027-04-15,Reference Match / Active
+Cepodem 200 50mg,Sun Pharmaceutical Industries Ltd,M47363,2023-06-21,2025-06-19,Expired
+Stugeron Drops,Janssen Pharmaceuticals,H67340,2023-07-07,2025-07-05,Expired
+Zyloric 100,GlaxoSmithKline Pharmaceuticals Ltd,E64381,2023-04-20,2026-04-18,Expired
+Soframycin MD,Sanofi India Ltd,DX59140,2024-04-04,2026-04-03,Expired
+Cetzine,Dr Reddy's Laboratories Ltd,R29142,2023-10-09,2025-10-07,Expired
+Encorate Chrono 300,Sun Pharmaceutical Industries Ltd,V28191,2025-08-18,2028-08-16,Reference Match / Active
+Pantocid DSR 500mg,Sun Pharmaceutical Industries Ltd,H81932,2026-05-31,2030-05-29,Reference Match / Active
+Sunthi DS,Himalaya Wellness Company,M16258,2024-05-03,2027-05-02,Reference Match / Active
+Autrin 50mg,Pfizer Ltd,V88215,2026-01-02,2028-01-01,Reference Match / Active
+Albendazole 400 100mg,Cipla Ltd,P66261,2023-01-04,2027-01-02,Reference Match / Active
+Zentel 20mg,GlaxoSmithKline Pharmaceuticals Ltd,S18870,2025-12-13,2029-12-11,Reference Match / Active
+T-Bact MD,GlaxoSmithKline Pharmaceuticals Ltd,V15706,2026-07-25,2029-07-23,Reference Match / Active
+Buscogast,Sanofi India Ltd,S18855,2024-12-07,2026-12-06,Reference Match / Active
+Folvite 5mg SR,Pfizer Ltd,H15811,2024-12-22,2028-12-20,Reference Match / Active
+Septilin Syrup,Himalaya Wellness Company,V92802,2024-01-09,2026-01-07,Expired
+Taxim-O 200,Alkem Laboratories Ltd,N14847,2024-08-23,2026-08-22,Expired
+Rantac 150,J B Chemicals and Pharmaceuticals Ltd,B51365,2024-09-27,2028-09-25,Reference Match / Active
+Zocon 150 10mg,FDC Ltd,T47501,2025-01-01,2026-12-31,Reference Match / Active
+Ascoril LS XR,Glenmark Pharmaceuticals Ltd,L62431,2025-06-19,2028-06-17,Reference Match / Active
+Glimestar-M2 Gel,Mankind Pharma Ltd,S78062,2024-06-30,2026-06-29,Expired
+Meshashringi Kid,Himalaya Wellness Company,K81496,2024-08-24,2027-08-23,Reference Match / Active
+Levocet M,Hetero Drugs Ltd,P68447,2026-05-19,2030-05-17,Reference Match / Active
+Ashvagandha Syrup,Himalaya Wellness Company,B56210,2026-06-13,2029-06-11,Reference Match / Active
+Becosules MD,Pfizer Ltd,S77251,2026-10-23,2028-10-21,Reference Match / Active
+Lipitor 10,Pfizer Ltd,N14561,2023-09-16,2025-09-14,Expired
+Voveran SR 100,Novartis India Ltd,S57467,2025-02-23,2029-02-21,Recalled / Flagged
+Clopitab-A 75,Lupin Ltd,S58760,2025-06-28,2027-06-27,Reference Match / Active
+Ring Guard SR,Reckitt Benckiser,A42717,2023-08-21,2025-08-19,Expired
+Shigru Drops,Himalaya Wellness Company,G83619,2023-08-30,2026-08-28,Expired
+Sunthi Syrup,Himalaya Wellness Company,T90199,2024-08-07,2028-08-05,Reference Match / Active
+Quadriderm RF 100mg,Fulford India Ltd,DX69250,2023-12-20,2027-12-18,Reference Match / Active
+Omez,Dr Reddy's Laboratories Ltd,R97535,2024-12-12,2028-12-10,Reference Match / Active
+Candiforce 200 DS,Mankind Pharma Ltd,K93584,2023-12-23,2026-12-21,Reference Match / Active
+Metolar XR 50,Cipla Ltd,V13445,2025-01-09,2029-01-07,Reference Match / Active
+Silodal 8,Sun Pharmaceutical Industries Ltd,H90209,2023-06-26,2025-06-24,Expired
+Atarax 25mg Gel,Dr Reddy's Laboratories Ltd,L63665,2026-03-23,2028-03-21,Reference Match / Active
+Cetzine Syrup,Dr Reddy's Laboratories Ltd,N99143,2025-11-25,2028-11-23,Reference Match / Active
+Vasaka 250mg,Himalaya Wellness Company,H66704,2025-10-26,2027-10-25,Reference Match / Active
+Omnigel 250mg,Cipla Ltd,K52291,2024-04-06,2027-04-05,Reference Match / Active
+Omnigel,Cipla Ltd,DX42847,2024-02-07,2028-02-05,Reference Match / Active
+Vertin 16 DS,Abbott,DX75873,2026-08-05,2028-08-03,Reference Match / Active
+Limcee SR,Abbott,B13718,2023-06-16,2025-06-14,Expired
+Septilin,Himalaya Wellness Company,A95344,2024-03-07,2028-03-05,Reference Match / Active
+Cystone DS,Himalaya Wellness Company,P73300,2024-05-16,2028-05-14,Reference Match / Active
+Febustat 40 10mg,Abbott,K67619,2025-05-01,2028-04-29,Reference Match / Active
+Alex SR,Glenmark Pharmaceuticals Ltd,R55268,2025-03-27,2027-03-26,Reference Match / Active
+Volini Gel SR,Sun Pharmaceutical Industries Ltd,Z71141,2023-09-08,2026-09-06,Expired
+Zyloric 100 50mg,GlaxoSmithKline Pharmaceuticals Ltd,B48038,2025-02-25,2029-02-23,Reference Match / Active
+Deplatt-A 75,Torrent Pharmaceuticals Ltd,R34881,2023-11-23,2026-11-21,Expired
+Volini Gel DS,Sun Pharmaceutical Industries Ltd,V13037,2023-07-04,2026-07-02,Expired
+T-Bact Forte,GlaxoSmithKline Pharmaceuticals Ltd,T86460,2024-12-23,2026-12-22,Reference Match / Active
+Panderm ++ Gel,Macleods Pharmaceuticals Pvt Ltd,P80345,2023-01-17,2025-01-15,Expired
+Telvas 40 Plus,Aristo Pharmaceuticals Pvt Ltd,S62855,2025-01-19,2027-01-18,Reference Match / Active
+Bandystar XR,Mankind Pharma Ltd,P19637,2025-03-02,2029-02-28,Reference Match / Active
+Forcan 150 50mg,Cipla Ltd,H22672,2025-03-17,2028-03-15,Reference Match / Active
+Benadryl XR,Johnson & Johnson Ltd,H36090,2026-05-18,2030-05-16,Reference Match / Active
+Calpol 500 100mg,GlaxoSmithKline Pharmaceuticals Ltd,R72094,2025-11-29,2028-11-27,Reference Match / Active
+Volini Gel SR,Sun Pharmaceutical Industries Ltd,K61505,2026-06-16,2030-06-14,Reference Match / Active
+Supradyn Drops,Bayer Zydus Pharma Pvt Ltd,V83783,2024-09-05,2027-09-04,Reference Match / Active
+Azee 500 50mg,Cipla Ltd,L86507,2024-09-22,2028-09-20,Reference Match / Active
+Dexorange Gel,Franco-Indian Pharmaceuticals Pvt Ltd,A95929,2026-03-30,2030-03-28,Reference Match / Active
+Neurobion Forte 250mg,Procter & Gamble Health Ltd,G29369,2026-10-26,2028-10-24,Recalled / Flagged
+Tulsi,Himalaya Wellness Company,N51116,2025-05-07,2027-05-06,Reference Match / Active
+Omnacortil 10 Gel,Macleods Pharmaceuticals Pvt Ltd,B28098,2025-11-28,2027-11-27,Reference Match / Active
+Lukol MD,Himalaya Wellness Company,R32699,2025-07-30,2029-07-28,Reference Match / Active
+Budecort 200,Cipla Ltd,A89963,2025-09-18,2027-09-17,Reference Match / Active
+Betavert 16 Forte,Sun Pharmaceutical Industries Ltd,P47880,2024-02-29,2028-02-27,Reference Match / Active
+Cetzine Plus,Dr Reddy's Laboratories Ltd,P25974,2026-03-20,2030-03-18,Reference Match / Active
+Metrogyl 400,J B Chemicals and Pharmaceuticals Ltd,H48070,2023-03-28,2026-03-26,Expired
+Guduchi Syrup,Himalaya Wellness Company,A72793,2024-03-14,2026-03-13,Expired
+Itracap 100 Plus,Glenmark Pharmaceuticals Ltd,H24316,2026-06-14,2030-06-12,Reference Match / Active
+Cyclopam Drops,Indoco Remedies Ltd,Z93616,2024-04-21,2026-04-20,Expired
+Digene Gel,Abbott,M99285,2023-10-09,2025-10-07,Expired
+Forcan 150,Cipla Ltd,K63334,2026-08-30,2029-08-28,Reference Match / Active
+Oflox 200,Cipla Ltd,P52096,2024-08-07,2028-08-05,Reference Match / Active
+Haridra Forte,Himalaya Wellness Company,B32946,2025-05-05,2027-05-04,Reference Match / Active
+Allegra 120mg,Sanofi India Ltd,G74930,2024-01-17,2028-01-15,Reference Match / Active
+Gabapin NT,Intas Pharmaceuticals Ltd,E49110,2026-03-09,2030-03-07,Reference Match / Active
+Grilinctus Drops,Franco-Indian Pharmaceuticals Pvt Ltd,V27589,2025-10-29,2028-10-27,Reference Match / Active
+Udapa 10 Syrup,Abbott,A34405,2023-01-29,2027-01-27,Reference Match / Active
+Pregabalin M 75 500mg,Torrent Pharmaceuticals Ltd,K90079,2026-08-01,2029-07-30,Reference Match / Active
+Volini Gel MD,Sun Pharmaceutical Industries Ltd,M34219,2023-10-15,2026-10-13,Expired
+Okacet,Cipla Ltd,E44181,2025-02-24,2027-02-23,Reference Match / Active
+Perinorm,Ipca Laboratories Ltd,P86344,2026-03-19,2028-03-17,Reference Match / Active
+Deriphyllin Retard 150,Zydus Cadila,B97528,2023-08-31,2026-08-29,Expired
+Restyl 0.25 Drops,Cipla Ltd,P25389,2026-08-01,2029-07-30,Reference Match / Active
+Zerodol-P 100mg,Ipca Laboratories Ltd,V30078,2025-07-20,2029-07-18,Reference Match / Active
+Cepodem 200 Gel,Sun Pharmaceutical Industries Ltd,T42435,2026-10-25,2030-10-23,Reference Match / Active
+Pantocid DSR Drops,Sun Pharmaceutical Industries Ltd,S20237,2026-03-01,2028-02-28,Reference Match / Active
+Forcan 150,Cipla Ltd,T85065,2026-01-04,2028-01-03,Reference Match / Active
+Moov 500mg,Reckitt Benckiser,V21919,2025-11-11,2028-11-09,Reference Match / Active
+Febustat 40 Kid,Abbott,N83912,2023-04-29,2027-04-27,Reference Match / Active
+Restyl 0.25,Cipla Ltd,G43352,2023-01-07,2027-01-05,Reference Match / Active
+Clavam 625 XR,Alkem Laboratories Ltd,DX80931,2023-05-04,2025-05-02,Expired
+Dutagen Kid,Dr Reddy's Laboratories Ltd,K27750,2026-08-06,2030-08-04,Reference Match / Active
+Sorbitrate 5 MD,Abbott,N59479,2025-02-08,2027-02-07,Reference Match / Active
+Lukol,Himalaya Wellness Company,H95660,2024-12-13,2026-12-12,Reference Match / Active
+Itracap 100 100mg,Glenmark Pharmaceuticals Ltd,Z10455,2023-02-16,2026-02-14,Expired
+Veltam 0.4,Intas Pharmaceuticals Ltd,L79721,2025-02-15,2027-02-14,Reference Match / Active
+Asthalin 500mg,Cipla Ltd,M14222,2026-09-14,2029-09-12,Reference Match / Active
+Azithral 500 20mg,Alembic Pharmaceuticals Ltd,M87849,2023-03-10,2026-03-08,Expired
+Revital H,Sun Pharmaceutical Industries Ltd,B42077,2023-04-01,2026-03-30,Expired
+Losar 50 500mg,Unichem Laboratories Ltd,B28367,2025-10-28,2028-10-26,Reference Match / Active
+Karela SR,Himalaya Wellness Company,Z49552,2023-10-21,2027-10-19,Reference Match / Active
+Arkamin 10mg,Unichem Laboratories Ltd,K92050,2026-10-22,2029-10-20,Reference Match / Active
+Shelcal 500,Torrent Pharmaceuticals Ltd,G78742,2024-10-14,2028-10-12,Reference Match / Active
+Rozavel 10 250mg,Sun Pharmaceutical Industries Ltd,V41584,2024-04-06,2027-04-05,Reference Match / Active
+Lipitor 10,Pfizer Ltd,B83713,2025-04-25,2028-04-23,Reference Match / Active
+Telmikind 40 Plus,Mankind Pharma Ltd,T53288,2026-08-17,2028-08-15,Reference Match / Active
+Azee 500 500mg,Cipla Ltd,B45187,2025-02-11,2029-02-09,Reference Match / Active
+Calpol 500,GlaxoSmithKline Pharmaceuticals Ltd,T87015,2026-10-07,2030-10-05,Reference Match / Active
+Wysolone 10,Pfizer Ltd,R49739,2023-02-01,2025-01-30,Expired
+Amaryl 2mg,Sanofi India Ltd,M72773,2024-05-11,2028-05-09,Reference Match / Active
+Omnacortil 10 Forte,Macleods Pharmaceuticals Pvt Ltd,R47101,2025-02-18,2028-02-17,Reference Match / Active
+Seroflo 250 XR,Cipla Ltd,V71080,2023-07-21,2027-07-19,Reference Match / Active
+Cetzine,Dr Reddy's Laboratories Ltd,S51015,2025-04-27,2027-04-26,Reference Match / Active
+Zerodol-P,Ipca Laboratories Ltd,E44180,2026-02-07,2030-02-05,Reference Match / Active
+Nikoran 5 500mg,Torrent Pharmaceuticals Ltd,R40149,2025-02-16,2029-02-14,Reference Match / Active
+Fourderm SR,Cipla Ltd,A74044,2026-08-07,2030-08-05,Reference Match / Active
+Istamet 50mg/500mg,Sun Pharmaceutical Industries Ltd,S32185,2023-10-14,2027-10-12,Reference Match / Active
+Glimestar-M2,Mankind Pharma Ltd,B78674,2023-03-11,2025-03-09,Expired
+Bresol,Himalaya Wellness Company,L28021,2026-07-15,2028-07-13,Reference Match / Active
+Rozavel 10 Drops,Sun Pharmaceutical Industries Ltd,N58916,2023-05-04,2027-05-02,Reference Match / Active
+D-Rise 60K,USV Ltd,V12061,2023-01-14,2027-01-12,Reference Match / Active
+Pan-D Plus,Alkem Laboratories Ltd,P12246,2025-10-25,2029-10-23,Reference Match / Active
+Lantus 50mg,Sanofi India Ltd,H41584,2024-01-29,2028-01-27,Reference Match / Active
+Budecort 200 MD,Cipla Ltd,DX58896,2025-04-11,2028-04-09,Reference Match / Active
+Neem 20mg,Himalaya Wellness Company,B22255,2025-04-10,2028-04-08,Reference Match / Active
+Finpecia,Cipla Ltd,K20837,2025-10-20,2028-10-18,Reference Match / Active
+Ascoril LS 50mg,Glenmark Pharmaceuticals Ltd,B40115,2024-03-08,2028-03-06,Reference Match / Active
+Finpecia 20mg,Cipla Ltd,A81176,2026-02-28,2030-02-26,Recalled / Flagged
+Avil 25 500mg,Sanofi India Ltd,H62205,2023-06-07,2026-06-05,Expired
+Galvus Met 50mg/500mg MD,Novartis India Ltd,R60311,2023-10-14,2027-10-12,Reference Match / Active
+Soframycin,Sanofi India Ltd,S17038,2023-07-20,2026-07-18,Expired
+Brufen 400,Abbott,R89320,2026-06-11,2030-06-09,Reference Match / Active
+Sunthi Plus,Himalaya Wellness Company,N74304,2024-04-12,2027-04-11,Reference Match / Active
+Mahacef 200 MD,Mankind Pharma Ltd,DX91083,2024-08-27,2026-08-26,Expired
+Guduchi Plus,Himalaya Wellness Company,H59807,2026-07-22,2028-07-20,Reference Match / Active
+Cetzine 20mg,Dr Reddy's Laboratories Ltd,E50405,2025-06-29,2028-06-27,Reference Match / Active
+Cremaffin Plus 250mg,Abbott,L68830,2026-02-14,2030-02-12,Reference Match / Active
+Cremaffin Plus XR,Abbott,DX88240,2026-05-09,2029-05-07,Reference Match / Active
+Pan-D MD,Alkem Laboratories Ltd,DX83339,2024-05-12,2028-05-10,Reference Match / Active
+Shallaki 100mg,Himalaya Wellness Company,A49469,2024-07-03,2027-07-02,Reference Match / Active
+Janumet 50mg/500mg Kid,MSD Pharmaceuticals Pvt Ltd,P73469,2023-06-07,2026-06-05,Expired
+Buscogast,Sanofi India Ltd,V87831,2026-06-16,2028-06-14,Reference Match / Active
+Telmikind 40 MD,Mankind Pharma Ltd,R91289,2025-02-17,2028-02-16,Reference Match / Active
+Telvas 40,Aristo Pharmaceuticals Pvt Ltd,H49378,2024-10-18,2028-10-16,Reference Match / Active
+Oflox 200 250mg,Cipla Ltd,G51830,2024-08-19,2028-08-17,Reference Match / Active
+Quadriderm RF,Fulford India Ltd,Z52714,2025-02-09,2028-02-08,Reference Match / Active
+Flagyl 400 500mg,Abbott,K99353,2026-01-31,2028-01-30,Reference Match / Active
+Veltam 0.4,Intas Pharmaceuticals Ltd,T67469,2024-08-19,2028-08-17,Reference Match / Active
+Dytor 10,Cipla Ltd,H93012,2024-09-12,2026-09-11,Expired
+Buscogast,Sanofi India Ltd,L59412,2023-06-01,2026-05-30,Expired
+Revital H MD,Sun Pharmaceutical Industries Ltd,L81256,2023-03-17,2026-03-15,Expired
+Tulsi,Himalaya Wellness Company,DX24335,2024-05-23,2028-05-21,Reference Match / Active
+Janumet 50mg/500mg 10mg,MSD Pharmaceuticals Pvt Ltd,G53463,2025-05-31,2027-05-30,Recalled / Flagged
+Emeset 4 Drops,Cipla Ltd,Z68429,2025-02-05,2028-02-04,Reference Match / Active
+Himcolin Drops,Himalaya Wellness Company,H55215,2023-02-20,2026-02-18,Expired
+Cremaffin Plus 20mg,Abbott,M28569,2024-12-14,2027-12-13,Reference Match / Active
+Pippali Gel,Himalaya Wellness Company,S72411,2023-07-19,2026-07-17,Expired
+Arjuna,Himalaya Wellness Company,R18804,2024-09-06,2026-09-05,Expired
+Amalaki SR,Himalaya Wellness Company,M98754,2023-12-03,2027-12-01,Reference Match / Active
+Human Mixtard 30/70 SR,Novo Nordisk India Pvt Ltd,L70562,2024-04-19,2027-04-18,Reference Match / Active
+Glimestar-M2 Kid,Mankind Pharma Ltd,G13826,2026-06-11,2028-06-09,Reference Match / Active
+Nebicard 5 500mg,Torrent Pharmaceuticals Ltd,T46483,2023-05-09,2027-05-07,Reference Match / Active
+Itracap 100 SR,Glenmark Pharmaceuticals Ltd,T69972,2023-08-22,2026-08-20,Expired
+Bresol,Himalaya Wellness Company,R88246,2025-03-06,2029-03-04,Reference Match / Active
+Thyronorm 50mcg Syrup,Abbott,K98288,2024-09-01,2028-08-30,Reference Match / Active
+Koflet 50mg,Himalaya Wellness Company,Z50026,2023-08-28,2025-08-26,Expired
+Cepodem 200,Sun Pharmaceutical Industries Ltd,G64819,2026-05-06,2028-05-04,Reference Match / Active
+Concor 5 250mg,Merck Ltd,K74178,2024-08-14,2026-08-13,Expired
+Glimestar-M2 Syrup,Mankind Pharma Ltd,B57059,2023-01-20,2026-01-18,Expired
+Telmikind 40 MD,Mankind Pharma Ltd,V63626,2025-10-04,2028-10-02,Reference Match / Active
+Repace 50 20mg,Sun Pharmaceutical Industries Ltd,E38905,2024-08-21,2026-08-20,Expired
+Vertin 16 DS,Abbott,K69942,2026-03-04,2030-03-02,Reference Match / Active
+Panderm ++ 50mg,Macleods Pharmaceuticals Pvt Ltd,M45112,2026-01-17,2029-01-15,Reference Match / Active
+Punarnava Syrup,Himalaya Wellness Company,T65725,2023-07-29,2027-07-27,Reference Match / Active
+Kapikachhu 10mg,Himalaya Wellness Company,N44447,2024-12-14,2026-12-13,Reference Match / Active
+Eltroxin 50mcg,GlaxoSmithKline Pharmaceuticals Ltd,Z37509,2026-04-19,2030-04-17,Reference Match / Active
+Amalaki Kid,Himalaya Wellness Company,K90760,2023-10-13,2025-10-11,Expired
+Omnacortil 10,Macleods Pharmaceuticals Pvt Ltd,S79767,2024-07-29,2028-07-27,Reference Match / Active
+Okacet,Cipla Ltd,P47923,2026-03-18,2029-03-16,Reference Match / Active
+Volini Gel,Sun Pharmaceutical Industries Ltd,M27771,2025-04-22,2027-04-21,Reference Match / Active
+Confido 100mg,Himalaya Wellness Company,Z29168,2024-10-21,2026-10-20,Expired
+Manjishtha,Himalaya Wellness Company,G74154,2023-10-19,2027-10-17,Reference Match / Active
+Folvite 5mg Syrup,Pfizer Ltd,DX93050,2023-07-10,2026-07-08,Expired
+Volini Gel,Sun Pharmaceutical Industries Ltd,S69597,2025-09-26,2028-09-24,Reference Match / Active
+Sunthi,Himalaya Wellness Company,DX70089,2026-07-24,2030-07-22,Reference Match / Active
+Taxim-O 200,Alkem Laboratories Ltd,G38551,2025-05-29,2027-05-28,Reference Match / Active
+Okacet,Cipla Ltd,R81737,2026-03-29,2028-03-27,Reference Match / Active
+Candid-B,Glenmark Pharmaceuticals Ltd,B16021,2023-07-23,2027-07-21,Reference Match / Active
+Urimax 0.4 250mg,Cipla Ltd,N69836,2023-01-02,2025-12-31,Expired
+Oflox 200,Cipla Ltd,H95196,2024-09-10,2026-09-09,Expired
+Vertin 16 XR,Abbott,A20803,2025-01-31,2029-01-29,Reference Match / Active
+Janumet 50mg/500mg DS,MSD Pharmaceuticals Pvt Ltd,Z66260,2026-09-04,2028-09-02,Reference Match / Active
+O2 20mg,Medley Pharmaceuticals Ltd,H87814,2024-04-08,2028-04-06,Reference Match / Active
+Augmentin 625 Duo SR,GlaxoSmithKline Pharmaceuticals Ltd,M65353,2023-09-28,2026-09-26,Expired
+Clavam 625 20mg,Alkem Laboratories Ltd,M23526,2024-10-03,2027-10-02,Reference Match / Active
+Atorva 10 100mg,Zydus Cadila,H18966,2025-12-22,2029-12-20,Recalled / Flagged
+Pilex XR,Himalaya Wellness Company,T92323,2023-11-07,2026-11-05,Expired
+D-Rise 60K,USV Ltd,T21362,2023-07-25,2025-07-23,Expired
+Kapikachhu MD,Himalaya Wellness Company,S66280,2024-10-06,2026-10-05,Expired
+Drotin-M 20mg,Walter Bushnell,Z82534,2026-05-15,2030-05-13,Reference Match / Active
+Levipil 500,Sun Pharmaceutical Industries Ltd,E96298,2024-09-09,2026-09-08,Expired
+Omnigel 500mg,Cipla Ltd,G48737,2026-08-16,2028-08-14,Reference Match / Active
+Meftal-Spas 50mg,Blue Cross Laboratories Ltd,Z75481,2026-07-30,2030-07-28,Reference Match / Active
+Pan-D,Alkem Laboratories Ltd,R27299,2025-03-03,2029-03-01,Reference Match / Active
+Zocon 150,FDC Ltd,V19567,2023-02-04,2027-02-02,Reference Match / Active
+Ondem 4 10mg,Alkem Laboratories Ltd,G76402,2024-08-09,2028-08-07,Reference Match / Active
+Haridra MD,Himalaya Wellness Company,DX93956,2026-01-03,2030-01-01,Reference Match / Active
+Betavert 16 20mg,Sun Pharmaceutical Industries Ltd,T30365,2026-01-03,2029-01-01,Reference Match / Active
+Liv.52,Himalaya Wellness Company,DX50654,2025-06-14,2029-06-12,Reference Match / Active
+Meftal-Spas 20mg,Blue Cross Laboratories Ltd,L25202,2025-07-17,2029-07-15,Reference Match / Active
+Atarax 25mg,Dr Reddy's Laboratories Ltd,K25655,2023-01-26,2027-01-24,Reference Match / Active
+Augmentin 625 Duo XR,GlaxoSmithKline Pharmaceuticals Ltd,A31884,2025-01-31,2027-01-30,Reference Match / Active
+Perinorm,Ipca Laboratories Ltd,M13847,2024-11-17,2027-11-16,Reference Match / Active
+Taxim-O 200 20mg,Alkem Laboratories Ltd,V69663,2025-11-12,2028-11-10,Reference Match / Active
+Bandystar 250mg,Mankind Pharma Ltd,A23487,2026-03-21,2030-03-19,Reference Match / Active
+Combiflam,Sanofi India Ltd,E15772,2023-01-26,2025-01-24,Expired
+Rantac 150 MD,J B Chemicals and Pharmaceuticals Ltd,H33456,2023-03-14,2027-03-12,Reference Match / Active
+Guduchi,Himalaya Wellness Company,L39427,2024-10-21,2026-10-20,Expired
+Nikoran 5,Torrent Pharmaceuticals Ltd,R45554,2023-06-09,2027-06-07,Reference Match / Active
+Soframycin,Sanofi India Ltd,B33507,2024-04-02,2028-03-31,Reference Match / Active
+Aldactone 25 Syrup,RPG Life Sciences Ltd,P50723,2024-11-01,2026-10-31,Expired
+Terbinaforce XR,Mankind Pharma Ltd,T48219,2026-02-28,2029-02-26,Reference Match / Active
+Cyclopam Gel,Indoco Remedies Ltd,T81638,2024-05-17,2026-05-16,Expired
+Dolo 650,Micro Labs Ltd,E40539,2026-01-14,2029-01-12,Reference Match / Active
+Brahmi,Himalaya Wellness Company,R10191,2026-09-08,2029-09-06,Reference Match / Active
+Meshashringi 500mg,Himalaya Wellness Company,Z65026,2025-10-04,2027-10-03,Reference Match / Active
+Lipitor 10,Pfizer Ltd,DX15754,2024-04-19,2028-04-17,Reference Match / Active
+Cepodem 200 20mg,Sun Pharmaceutical Industries Ltd,M76247,2023-10-01,2027-09-29,Reference Match / Active
+Pan 40 10mg,Alkem Laboratories Ltd,L96827,2023-09-25,2025-09-23,Expired
+Gabapin NT SR,Intas Pharmaceuticals Ltd,G52762,2024-10-13,2027-10-12,Reference Match / Active
+Pan 40,Alkem Laboratories Ltd,H86638,2023-08-12,2025-08-10,Expired
+Duphalac Syrup,Abbott,R63282,2023-09-05,2027-09-03,Reference Match / Active
+Bael DS,Himalaya Wellness Company,N44735,2023-09-03,2025-09-01,Expired
+Deplatt-A 75,Torrent Pharmaceuticals Ltd,P89076,2023-03-24,2025-03-22,Expired
+Levocet M Forte,Hetero Drugs Ltd,S61936,2025-11-17,2027-11-16,Reference Match / Active
+Emeset 4,Cipla Ltd,K14073,2025-04-08,2028-04-06,Reference Match / Active
+Forcan 150 Syrup,Cipla Ltd,M28322,2023-09-06,2025-09-04,Expired
+Zifi 200,FDC Ltd,Z27133,2024-02-10,2027-02-08,Reference Match / Active
+Dexorange,Franco-Indian Pharmaceuticals Pvt Ltd,DX86326,2026-04-15,2029-04-13,Reference Match / Active
+Pan 40 20mg,Alkem Laboratories Ltd,T94670,2025-06-27,2027-06-26,Reference Match / Active
+Ascoril LS Syrup,Glenmark Pharmaceuticals Ltd,B32018,2026-03-21,2029-03-19,Reference Match / Active
+Metrogyl 400 MD,J B Chemicals and Pharmaceuticals Ltd,L32650,2024-12-25,2026-12-24,Reference Match / Active
+Vertin 16 100mg,Abbott,B90492,2026-06-22,2030-06-20,Reference Match / Active
+Pregabalin M 75 Gel,Torrent Pharmaceuticals Ltd,B21497,2024-07-26,2027-07-25,Reference Match / Active
+Oflox 200 Drops,Cipla Ltd,Z92674,2026-01-18,2028-01-17,Reference Match / Active
+Pippali,Himalaya Wellness Company,V81371,2025-09-19,2028-09-17,Reference Match / Active
+Soframycin Plus,Sanofi India Ltd,K13416,2024-10-15,2028-10-13,Reference Match / Active
+Vasaka Gel,Himalaya Wellness Company,S86544,2024-04-21,2026-04-20,Expired
+Digene Forte,Abbott,A79951,2023-04-25,2025-04-23,Expired
+Albendazole 400,Cipla Ltd,G56504,2023-12-22,2025-12-20,Expired
+Voveran SR 100 XR,Novartis India Ltd,E56095,2026-03-08,2030-03-06,Reference Match / Active
+Amaryl 2mg,Sanofi India Ltd,V81057,2024-09-24,2026-09-23,Expired
+Quadriderm RF 10mg,Fulford India Ltd,Z88861,2024-03-24,2026-03-23,Expired
+Itch Guard SR,Reckitt Benckiser,T27103,2024-11-28,2028-11-26,Reference Match / Active
+Okacet 100mg,Cipla Ltd,H24538,2025-12-13,2028-12-11,Reference Match / Active
+Cepodem 200,Sun Pharmaceutical Industries Ltd,G86810,2023-07-26,2026-07-24,Expired
+Zapiz 0.5 250mg,Intas Pharmaceuticals Ltd,L93789,2025-09-24,2029-09-22,Reference Match / Active
+Amalaki,Himalaya Wellness Company,S39260,2026-09-25,2030-09-23,Reference Match / Active
+Mahacef 200 DS,Mankind Pharma Ltd,H33292,2023-01-04,2027-01-02,Reference Match / Active
+Flagyl 400,Abbott,B33865,2026-05-18,2029-05-16,Reference Match / Active
+Calcirol Sachet 50mg,Cadila Pharmaceuticals Ltd,V28434,2024-11-09,2028-11-07,Reference Match / Active
+Asthalin,Cipla Ltd,K93386,2023-07-01,2027-06-29,Reference Match / Active
+Meshashringi,Himalaya Wellness Company,N11493,2024-06-27,2026-06-26,Expired
+Drotin-M,Walter Bushnell,S43640,2023-08-10,2027-08-08,Recalled / Flagged
+Ceftum 500 Kid,GlaxoSmithKline Pharmaceuticals Ltd,K64266,2025-10-06,2028-10-04,Reference Match / Active
+Mahacef 200 Gel,Mankind Pharma Ltd,Z31319,2025-07-13,2027-07-12,Reference Match / Active
+Montair LC SR,Cipla Ltd,A23726,2023-06-01,2026-05-30,Expired
+Istamet 50mg/500mg,Sun Pharmaceutical Industries Ltd,K19830,2026-01-25,2028-01-24,Reference Match / Active
+D-Rise 60K,USV Ltd,E66534,2026-08-31,2028-08-29,Reference Match / Active
+Olmezest 20 50mg,Sun Pharmaceutical Industries Ltd,R36941,2024-01-25,2027-01-23,Reference Match / Active
+Arjuna,Himalaya Wellness Company,A96585,2024-07-30,2027-07-29,Reference Match / Active
+Shelcal 500 Gel,Torrent Pharmaceuticals Ltd,H17144,2025-01-08,2027-01-07,Reference Match / Active
+Pregabalin M 75,Torrent Pharmaceuticals Ltd,V36171,2023-07-18,2025-07-16,Expired
+Omnacortil 10 DS,Macleods Pharmaceuticals Pvt Ltd,DX72071,2023-08-25,2026-08-23,Expired
+Pippali Gel,Himalaya Wellness Company,A21945,2026-08-07,2030-08-05,Reference Match / Active
+Azee 500,Cipla Ltd,S34455,2025-07-01,2027-06-30,Reference Match / Active
+Silodal 8 Plus,Sun Pharmaceutical Industries Ltd,B29808,2026-09-28,2028-09-26,Reference Match / Active
+Asthalin,Cipla Ltd,L87296,2024-04-10,2028-04-08,Reference Match / Active
+Dalacin C 300,Pfizer Ltd,L80190,2025-08-30,2029-08-28,Reference Match / Active
+Finpecia MD,Cipla Ltd,B75811,2026-03-15,2030-03-13,Reference Match / Active
+Himcolin,Himalaya Wellness Company,H25765,2025-07-08,2027-07-07,Reference Match / Active
+Janumet 50mg/500mg,MSD Pharmaceuticals Pvt Ltd,T26539,2023-03-29,2026-03-27,Expired
+Pantocid DSR,Sun Pharmaceutical Industries Ltd,L36465,2026-07-08,2028-07-06,Reference Match / Active
+Emeset 4 20mg,Cipla Ltd,DX60868,2026-02-13,2029-02-11,Reference Match / Active
+Vertin 16,Abbott,L24748,2025-04-28,2027-04-27,Reference Match / Active
+Zincovit 50mg,Apex Laboratories Pvt Ltd,M83752,2023-07-26,2026-07-24,Expired
+Itracap 100,Glenmark Pharmaceuticals Ltd,L44620,2025-02-23,2029-02-21,Reference Match / Active
+Uprise-D3 60K 250mg,Alkem Laboratories Ltd,A62818,2023-10-22,2027-10-20,Reference Match / Active
+Brahmi MD,Himalaya Wellness Company,R41139,2023-04-11,2027-04-09,Reference Match / Active
+Perinorm,Ipca Laboratories Ltd,E54284,2024-09-12,2027-09-11,Reference Match / Active
+Quadriderm RF,Fulford India Ltd,M39878,2023-10-03,2026-10-01,Expired
+Vrikshamla SR,Himalaya Wellness Company,A64627,2026-05-23,2030-05-21,Reference Match / Active
+Repace 50 Kid,Sun Pharmaceutical Industries Ltd,V77698,2025-02-04,2027-02-03,Reference Match / Active
+Deplatt-A 75 Drops,Torrent Pharmaceuticals Ltd,G27779,2025-12-09,2029-12-07,Recalled / Flagged
+Ciplox 500,Cipla Ltd,T17553,2024-05-25,2026-05-24,Expired
+Febustat 40 XR,Abbott,T45910,2025-01-24,2028-01-23,Reference Match / Active
+Liv.52,Himalaya Wellness Company,E41711,2025-02-01,2028-01-31,Reference Match / Active
+Lantus,Sanofi India Ltd,V86923,2026-02-03,2029-02-01,Reference Match / Active
+Emeset 4,Cipla Ltd,DX47364,2023-02-26,2026-02-24,Expired
+Shelcal 500 500mg,Torrent Pharmaceuticals Ltd,Z94853,2024-04-06,2028-04-04,Reference Match / Active
+Pilex,Himalaya Wellness Company,E72140,2023-09-28,2027-09-26,Reference Match / Active
+Augmentin 625 Duo DS,GlaxoSmithKline Pharmaceuticals Ltd,A65549,2025-02-10,2028-02-09,Reference Match / Active
+Zerodol-SP Drops,Ipca Laboratories Ltd,G86609,2023-07-29,2025-07-27,Expired
+Mupimet,Sun Pharmaceutical Industries Ltd,S83591,2026-08-18,2030-08-16,Reference Match / Active
+Nexito Plus,Sun Pharmaceutical Industries Ltd,V18367,2024-11-19,2027-11-18,Reference Match / Active
+Vertin 16 DS,Abbott,T29651,2025-11-25,2027-11-24,Reference Match / Active
+Revital H SR,Sun Pharmaceutical Industries Ltd,H13336,2026-09-04,2029-09-02,Reference Match / Active
+Emeset 4,Cipla Ltd,G60891,2023-03-14,2027-03-12,Reference Match / Active
+Zentel,GlaxoSmithKline Pharmaceuticals Ltd,R39145,2025-12-30,2029-12-28,Reference Match / Active
+Bresol DS,Himalaya Wellness Company,K96194,2026-02-17,2028-02-16,Reference Match / Active
+Dutagen Plus,Dr Reddy's Laboratories Ltd,K99091,2024-11-18,2028-11-16,Reference Match / Active
+Budecort 200 DS,Cipla Ltd,L53426,2025-01-31,2028-01-30,Reference Match / Active
+Veltam 0.4,Intas Pharmaceuticals Ltd,V17035,2026-07-23,2030-07-21,Reference Match / Active
+Orofer XT 500mg,Emcure Pharmaceuticals Ltd,M99220,2025-02-20,2029-02-18,Reference Match / Active
+Neurobion Forte,Procter & Gamble Health Ltd,H28004,2024-02-15,2027-02-13,Reference Match / Active
+Bandystar,Mankind Pharma Ltd,N28772,2024-10-09,2028-10-07,Reference Match / Active
+Pantocid DSR 250mg,Sun Pharmaceutical Industries Ltd,R93165,2023-04-29,2025-04-27,Expired
+Zyloric 100 250mg,GlaxoSmithKline Pharmaceuticals Ltd,K74169,2023-06-30,2025-06-28,Expired
+D-Rise 60K Kid,USV Ltd,G66233,2025-09-04,2028-09-02,Recalled / Flagged
+Luliconazole XR,Sun Pharmaceutical Industries Ltd,E52233,2025-12-23,2027-12-22,Recalled / Flagged
+Dolo 650 Forte,Micro Labs Ltd,Z55134,2024-10-01,2026-09-30,Expired
+Cremaffin Plus DS,Abbott,K18557,2023-04-04,2026-04-02,Expired
+Gabapin NT Drops,Intas Pharmaceuticals Ltd,R66841,2023-10-02,2026-09-30,Expired
+Quadriderm RF 500mg,Fulford India Ltd,K62873,2023-02-09,2025-02-07,Expired
+Hifenac-P,Intas Pharmaceuticals Ltd,H37681,2023-02-14,2027-02-12,Reference Match / Active
+Metolar XR 50 10mg,Cipla Ltd,G93928,2024-06-07,2028-06-05,Reference Match / Active
+A to Z NS,Alkem Laboratories Ltd,M95664,2023-02-10,2025-02-08,Expired
+Ashvagandha Syrup,Himalaya Wellness Company,G26199,2026-01-25,2029-01-23,Reference Match / Active
+Clopitab-A 75,Lupin Ltd,P65164,2026-09-17,2028-09-15,Reference Match / Active
+Stugeron 100mg,Janssen Pharmaceuticals,L23751,2025-11-13,2029-11-11,Reference Match / Active
+Levipil 500 50mg,Sun Pharmaceutical Industries Ltd,V36037,2026-06-01,2028-05-30,Reference Match / Active
+Moov,Reckitt Benckiser,S63707,2024-08-27,2026-08-26,Expired
+Calpol 500 500mg,GlaxoSmithKline Pharmaceuticals Ltd,V53332,2024-04-25,2026-04-24,Expired
+Pan-D,Alkem Laboratories Ltd,M85255,2026-10-02,2029-09-30,Reference Match / Active
+Aciloc 150,Cadila Pharmaceuticals Ltd,DX23276,2024-06-08,2028-06-06,Reference Match / Active
+Pregabalin M 75 10mg,Torrent Pharmaceuticals Ltd,M32898,2023-03-22,2026-03-20,Expired
+Deriphyllin Retard 150,Zydus Cadila,R65836,2023-08-26,2025-08-24,Expired
+Manjishtha,Himalaya Wellness Company,E28139,2026-09-20,2030-09-18,Reference Match / Active
+Seroflo 250,Cipla Ltd,A22183,2025-02-02,2028-02-01,Reference Match / Active
+Aldactone 25 Syrup,RPG Life Sciences Ltd,A60556,2025-09-06,2028-09-04,Reference Match / Active
+Janumet 50mg/500mg 10mg,MSD Pharmaceuticals Pvt Ltd,K23593,2025-05-02,2029-04-30,Reference Match / Active
+Bandystar,Mankind Pharma Ltd,K90127,2025-02-16,2028-02-15,Reference Match / Active
+Shallaki,Himalaya Wellness Company,H73318,2025-09-26,2027-09-25,Reference Match / Active
+Losar 50 Plus,Unichem Laboratories Ltd,R11620,2026-10-20,2030-10-18,Reference Match / Active
+Albendazole 400,Cipla Ltd,Z97797,2024-11-23,2028-11-21,Reference Match / Active
+Tulsi Kid,Himalaya Wellness Company,Z73167,2024-12-09,2028-12-07,Reference Match / Active
+Ceftum 500 10mg,GlaxoSmithKline Pharmaceuticals Ltd,E94331,2023-11-18,2027-11-16,Reference Match / Active
+Panderm ++,Macleods Pharmaceuticals Pvt Ltd,DX74441,2024-10-18,2026-10-17,Expired
+Ascoril LS,Glenmark Pharmaceuticals Ltd,B76444,2024-04-01,2028-03-30,Reference Match / Active
+Lasix,Sanofi India Ltd,DX70174,2025-06-28,2029-06-26,Reference Match / Active
+Fourderm 50mg,Cipla Ltd,V95638,2023-02-06,2025-02-04,Expired
+Lasix,Sanofi India Ltd,DX89194,2026-06-21,2030-06-19,Reference Match / Active
+Mupimet Syrup,Sun Pharmaceutical Industries Ltd,R57624,2023-04-22,2025-04-20,Expired
+Febustat 40 Gel,Abbott,S69314,2023-08-22,2025-08-20,Expired
+Manjishtha,Himalaya Wellness Company,E54742,2024-12-28,2028-12-26,Reference Match / Active
+Gabapin NT XR,Intas Pharmaceuticals Ltd,M16000,2023-12-03,2026-12-01,Reference Match / Active
+Gokshura,Himalaya Wellness Company,L24019,2024-06-04,2028-06-02,Reference Match / Active
+Eltroxin 50mcg,GlaxoSmithKline Pharmaceuticals Ltd,G38257,2025-07-25,2027-07-24,Reference Match / Active
+Duphalac,Abbott,B93000,2026-10-08,2030-10-06,Reference Match / Active
+Zyloric 100 Drops,GlaxoSmithKline Pharmaceuticals Ltd,H75382,2023-01-09,2027-01-07,Reference Match / Active
+Terbinaforce,Mankind Pharma Ltd,V76628,2023-12-29,2027-12-27,Reference Match / Active
+Karela,Himalaya Wellness Company,M60778,2026-09-08,2030-09-06,Reference Match / Active
+Okacet MD,Cipla Ltd,L89822,2024-05-23,2027-05-22,Reference Match / Active
+Alex,Glenmark Pharmaceuticals Ltd,N27481,2023-10-10,2026-10-08,Expired
+Evion 400,Procter & Gamble Health Ltd,P81802,2024-10-04,2028-10-02,Reference Match / Active
+Terbinaforce 500mg,Mankind Pharma Ltd,T91810,2024-08-18,2028-08-16,Reference Match / Active
+Koflet 250mg,Himalaya Wellness Company,R25126,2024-12-22,2028-12-20,Reference Match / Active
+Zentel,GlaxoSmithKline Pharmaceuticals Ltd,L98374,2025-12-29,2028-12-27,Reference Match / Active
+Concor 5,Merck Ltd,M13312,2025-02-19,2027-02-18,Reference Match / Active
+Becosules 250mg,Pfizer Ltd,P99573,2024-05-28,2026-05-27,Expired
+Zifi 200,FDC Ltd,P36738,2026-01-13,2028-01-12,Reference Match / Active
+Zyloric 100 Forte,GlaxoSmithKline Pharmaceuticals Ltd,G41142,2025-11-12,2029-11-10,Reference Match / Active
+Menosan MD,Himalaya Wellness Company,G64600,2024-10-02,2028-09-30,Reference Match / Active
+Vrikshamla Syrup,Himalaya Wellness Company,Z93071,2026-08-19,2029-08-17,Reference Match / Active
+Zocon 150,FDC Ltd,T35362,2024-08-25,2027-08-24,Reference Match / Active
+Rumalaya Forte 250mg,Himalaya Wellness Company,M59440,2023-03-25,2026-03-23,Expired
+Betavert 16 100mg,Sun Pharmaceutical Industries Ltd,K86544,2024-06-06,2026-06-05,Expired
+Ascoril LS 100mg,Glenmark Pharmaceuticals Ltd,B30146,2024-10-22,2028-10-20,Reference Match / Active
+Folvite 5mg DS,Pfizer Ltd,V85061,2026-01-31,2029-01-29,Reference Match / Active
+Amalaki Forte,Himalaya Wellness Company,K78236,2023-05-20,2027-05-18,Reference Match / Active
+Zocon 150 20mg,FDC Ltd,S38992,2024-03-12,2028-03-10,Reference Match / Active
+Deriphyllin Retard 150 Drops,Zydus Cadila,V83575,2026-08-22,2028-08-20,Reference Match / Active
+Asthalin Forte,Cipla Ltd,B99463,2024-10-19,2027-10-18,Reference Match / Active
+Thyronorm 50mcg DS,Abbott,E77746,2025-02-06,2029-02-04,Reference Match / Active
+Cardace 5 DS,Sanofi India Ltd,T51984,2025-11-18,2027-11-17,Reference Match / Active
+Janumet 50mg/500mg,MSD Pharmaceuticals Pvt Ltd,E92173,2023-05-15,2025-05-13,Expired
+Bresol 500mg,Himalaya Wellness Company,L23621,2024-02-26,2028-02-24,Reference Match / Active
+Tagara,Himalaya Wellness Company,DX99921,2023-11-11,2025-11-09,Expired
+Urimax 0.4,Cipla Ltd,B21471,2023-05-31,2025-05-29,Expired
+Lantus,Sanofi India Ltd,DX85361,2024-04-11,2027-04-10,Reference Match / Active
+Zyloric 100 Kid,GlaxoSmithKline Pharmaceuticals Ltd,R12213,2025-03-08,2029-03-06,Reference Match / Active
+Dolo 650 20mg,Micro Labs Ltd,B19514,2025-01-02,2028-12-31,Reference Match / Active
+Shallaki 20mg,Himalaya Wellness Company,P67367,2025-02-20,2028-02-19,Reference Match / Active
+Ecosprin 75 Forte,USV Ltd,H61248,2026-01-22,2029-01-20,Reference Match / Active
+Lipitor 10 XR,Pfizer Ltd,E82551,2026-02-10,2028-02-09,Reference Match / Active
+Dolo 650 MD,Micro Labs Ltd,DX49936,2024-03-06,2028-03-04,Reference Match / Active
+Lasuna Kid,Himalaya Wellness Company,H31096,2024-01-12,2026-01-10,Expired
+D-Rise 60K,USV Ltd,T25023,2024-01-07,2028-01-05,Reference Match / Active
+Neurobion Forte,Procter & Gamble Health Ltd,N94498,2026-01-30,2028-01-29,Reference Match / Active
+Moxikind-CV 625 500mg,Mankind Pharma Ltd,V53365,2025-01-01,2026-12-31,Reference Match / Active
+Voveran SR 100 20mg,Novartis India Ltd,T51652,2025-09-22,2028-09-20,Reference Match / Active
+Tentex Forte 100mg,Himalaya Wellness Company,S51462,2025-05-27,2027-05-26,Recalled / Flagged
+Drotin-M,Walter Bushnell,L46264,2025-01-06,2027-01-05,Reference Match / Active
+Ascoril LS,Glenmark Pharmaceuticals Ltd,N68373,2025-01-04,2028-01-03,Reference Match / Active
+Duphalac 20mg,Abbott,A28350,2026-01-08,2028-01-07,Reference Match / Active
+Folvite 5mg 20mg,Pfizer Ltd,E76476,2026-07-17,2028-07-15,Reference Match / Active
+Limcee 500mg,Abbott,B82298,2024-06-17,2028-06-15,Reference Match / Active
+Candiforce 200 100mg,Mankind Pharma Ltd,S61445,2024-04-02,2028-03-31,Reference Match / Active
+Gabapin NT Drops,Intas Pharmaceuticals Ltd,DX62007,2025-01-15,2029-01-13,Recalled / Flagged
+Meftal-Spas,Blue Cross Laboratories Ltd,K77388,2023-10-15,2026-10-13,Expired
+Deplatt-A 75 100mg,Torrent Pharmaceuticals Ltd,V57028,2023-03-24,2025-03-22,Expired
+Manjishtha 20mg,Himalaya Wellness Company,A58422,2024-04-24,2026-04-23,Expired
+Bresol XR,Himalaya Wellness Company,G71561,2025-07-20,2027-07-19,Recalled / Flagged
+Pilex Drops,Himalaya Wellness Company,A44513,2026-03-31,2030-03-29,Reference Match / Active
+Mahacef 200,Mankind Pharma Ltd,S87028,2026-08-31,2028-08-29,Reference Match / Active
+Mahacef 200,Mankind Pharma Ltd,Z77681,2025-04-11,2028-04-09,Reference Match / Active
+Asthalin Gel,Cipla Ltd,E75776,2023-10-12,2026-10-10,Expired
+Janumet 50mg/500mg Drops,MSD Pharmaceuticals Pvt Ltd,A37723,2023-11-04,2025-11-02,Expired
+Deplatt-A 75 50mg,Torrent Pharmaceuticals Ltd,Z64344,2024-11-07,2028-11-05,Reference Match / Active
+Koflet 500mg,Himalaya Wellness Company,K94837,2025-04-21,2027-04-20,Reference Match / Active
+Stamlo 5 250mg,Dr Reddy's Laboratories Ltd,H92515,2025-11-15,2027-11-14,Reference Match / Active
+Rosuvas 10 Plus,Sun Pharmaceutical Industries Ltd,K77717,2025-04-10,2029-04-08,Reference Match / Active
+Cystone DS,Himalaya Wellness Company,DX38389,2025-07-08,2029-07-06,Reference Match / Active
+Betnovate-C Kid,GlaxoSmithKline Pharmaceuticals Ltd,H86368,2024-01-08,2028-01-06,Reference Match / Active
+Ondem 4 SR,Alkem Laboratories Ltd,N88188,2026-04-24,2028-04-22,Reference Match / Active
+Ceftum 500,GlaxoSmithKline Pharmaceuticals Ltd,T78512,2025-10-29,2029-10-27,Reference Match / Active
+Rozavel 10 250mg,Sun Pharmaceutical Industries Ltd,V90576,2026-05-13,2028-05-11,Reference Match / Active
+Luliconazole 50mg,Sun Pharmaceutical Industries Ltd,DX73208,2026-09-12,2028-09-10,Reference Match / Active
+Candiforce 200,Mankind Pharma Ltd,L78425,2025-05-11,2028-05-09,Reference Match / Active
+Neem Forte,Himalaya Wellness Company,V59969,2024-12-18,2028-12-16,Reference Match / Active
+Manjishtha,Himalaya Wellness Company,M65769,2023-10-02,2026-09-30,Expired
+Minoxidil 5%,Dr Reddy's Laboratories Ltd,DX47128,2026-05-10,2030-05-08,Reference Match / Active
+Amaryl 2mg,Sanofi India Ltd,M78126,2023-01-15,2026-01-13,Expired
+Confido SR,Himalaya Wellness Company,L57483,2023-08-07,2025-08-05,Expired
+Nebicard 5,Torrent Pharmaceuticals Ltd,A44249,2026-01-02,2028-12-31,Reference Match / Active
+Calcirol Sachet MD,Cadila Pharmaceuticals Ltd,T64162,2026-02-04,2030-02-02,Reference Match / Active
+Azee 500 Gel,Cipla Ltd,A50193,2026-03-29,2029-03-27,Reference Match / Active
+Metrogyl 400,J B Chemicals and Pharmaceuticals Ltd,M40116,2025-07-03,2029-07-01,Reference Match / Active
+Digene MD,Abbott,R82165,2026-06-11,2030-06-09,Reference Match / Active
+Neurobion Forte,Procter & Gamble Health Ltd,DX29048,2025-08-23,2029-08-21,Reference Match / Active
+Taxim-O 200 XR,Alkem Laboratories Ltd,DX89826,2023-03-19,2027-03-17,Reference Match / Active
+Aldactone 25 Drops,RPG Life Sciences Ltd,P88311,2023-04-28,2025-04-26,Expired
+Cystone,Himalaya Wellness Company,T96099,2025-11-27,2028-11-25,Reference Match / Active
+Pippali Drops,Himalaya Wellness Company,Z90634,2023-12-14,2027-12-12,Recalled / Flagged
+Meftal-Spas,Blue Cross Laboratories Ltd,K21382,2024-07-19,2027-07-18,Reference Match / Active
+Metrogyl 400 500mg,J B Chemicals and Pharmaceuticals Ltd,E18993,2023-07-04,2027-07-02,Reference Match / Active
+Valcivir 500,Cipla Ltd,S55544,2024-07-20,2026-07-19,Expired
+Uprise-D3 60K,Alkem Laboratories Ltd,N62947,2026-03-23,2028-03-21,Reference Match / Active
+Dytor 10 20mg,Cipla Ltd,P54560,2023-08-28,2027-08-26,Reference Match / Active
+Itracap 100,Glenmark Pharmaceuticals Ltd,A68034,2025-02-11,2029-02-09,Reference Match / Active
+Cyclopam,Indoco Remedies Ltd,N99337,2025-08-01,2029-07-30,Reference Match / Active
+Betnovate-C 20mg,GlaxoSmithKline Pharmaceuticals Ltd,G93055,2024-03-27,2028-03-25,Reference Match / Active
+Avil 25 XR,Sanofi India Ltd,E44517,2024-05-23,2027-05-22,Reference Match / Active
+Koflet,Himalaya Wellness Company,R19965,2026-02-09,2028-02-08,Reference Match / Active
+Budecort 200 Plus,Cipla Ltd,K99536,2024-01-25,2027-01-23,Reference Match / Active
+Voveran SR 100,Novartis India Ltd,A37102,2024-04-14,2026-04-13,Expired
+Drotin-M,Walter Bushnell,S30446,2023-08-07,2025-08-05,Expired
+Pantocid DSR,Sun Pharmaceutical Industries Ltd,V90455,2023-01-14,2027-01-12,Reference Match / Active
+Betnovate-C SR,GlaxoSmithKline Pharmaceuticals Ltd,V85303,2024-07-16,2027-07-15,Reference Match / Active
+Yashtimadhu,Himalaya Wellness Company,A62150,2024-03-30,2028-03-28,Reference Match / Active
+Itch Guard,Reckitt Benckiser,V80879,2023-03-08,2027-03-06,Reference Match / Active
+Shallaki,Himalaya Wellness Company,N25776,2025-11-27,2028-11-25,Reference Match / Active
+Augmentin 625 Duo 500mg,GlaxoSmithKline Pharmaceuticals Ltd,G86153,2023-07-26,2026-07-24,Expired
+Deriphyllin Retard 150 Plus,Zydus Cadila,K81901,2024-06-22,2026-06-21,Expired
+Perinorm SR,Ipca Laboratories Ltd,S34105,2025-10-18,2028-10-16,Reference Match / Active
+Tulsi,Himalaya Wellness Company,S62506,2024-07-26,2027-07-25,Reference Match / Active
+Amlokind-AT,Mankind Pharma Ltd,Z23090,2024-07-06,2026-07-05,Expired
+Acyclovir 400 MD,Cipla Ltd,T29116,2023-11-03,2026-11-01,Expired
+Augmentin 625 Duo Gel,GlaxoSmithKline Pharmaceuticals Ltd,H92660,2025-11-24,2029-11-22,Reference Match / Active
+Candid-B 10mg,Glenmark Pharmaceuticals Ltd,G22972,2023-12-01,2025-11-29,Expired
+Zerodol-SP,Ipca Laboratories Ltd,V92557,2023-07-17,2026-07-15,Expired
+Vrikshamla XR,Himalaya Wellness Company,S83446,2026-02-15,2029-02-13,Reference Match / Active
+Arkamin 500mg,Unichem Laboratories Ltd,K47304,2024-12-28,2027-12-27,Reference Match / Active
+Candid-B,Glenmark Pharmaceuticals Ltd,N20277,2025-02-19,2029-02-17,Reference Match / Active
+Dexorange,Franco-Indian Pharmaceuticals Pvt Ltd,K93962,2024-11-21,2027-11-20,Reference Match / Active
+Zentel 20mg,GlaxoSmithKline Pharmaceuticals Ltd,DX31233,2024-12-04,2026-12-03,Reference Match / Active
+Confido Plus,Himalaya Wellness Company,G45553,2025-06-30,2028-06-28,Reference Match / Active
+Moov,Reckitt Benckiser,L31930,2024-01-12,2026-01-10,Expired
+Stamlo 5,Dr Reddy's Laboratories Ltd,A20494,2024-03-07,2026-03-06,Expired
+Metrogyl 400 20mg,J B Chemicals and Pharmaceuticals Ltd,V81884,2023-04-21,2025-04-19,Expired
+Bael 20mg,Himalaya Wellness Company,M44400,2026-06-19,2028-06-17,Reference Match / Active
+Dalacin C 300 Forte,Pfizer Ltd,P68085,2026-07-07,2028-07-05,Reference Match / Active
+Istamet 50mg/500mg XR,Sun Pharmaceutical Industries Ltd,R72410,2025-08-14,2029-08-12,Reference Match / Active
+Forcan 150 250mg,Cipla Ltd,N92712,2026-07-26,2030-07-24,Reference Match / Active
+Cystone DS,Himalaya Wellness Company,S73131,2026-01-10,2028-01-09,Reference Match / Active
+Repace 50 Kid,Sun Pharmaceutical Industries Ltd,A30410,2024-09-13,2026-09-12,Expired
+O2 100mg,Medley Pharmaceuticals Ltd,S47586,2025-08-18,2029-08-16,Recalled / Flagged
+Quadriderm RF,Fulford India Ltd,V49270,2023-01-19,2026-01-17,Expired
+Gabapin NT,Intas Pharmaceuticals Ltd,S34716,2025-04-23,2029-04-21,Reference Match / Active
+Drotin-M MD,Walter Bushnell,G38913,2024-06-22,2026-06-21,Expired
+Concor 5 Drops,Merck Ltd,A47313,2026-08-21,2030-08-19,Reference Match / Active
+Perinorm 20mg,Ipca Laboratories Ltd,K27907,2024-08-16,2026-08-15,Expired
+Cystone Syrup,Himalaya Wellness Company,A91625,2025-10-04,2027-10-03,Reference Match / Active
+Rozavel 10,Sun Pharmaceutical Industries Ltd,K23405,2024-07-31,2027-07-30,Reference Match / Active
+Losar 50,Unichem Laboratories Ltd,Z21822,2023-11-05,2025-11-03,Expired
+Panderm ++ Kid,Macleods Pharmaceuticals Pvt Ltd,P75325,2025-01-30,2028-01-29,Reference Match / Active
+Montair LC 100mg,Cipla Ltd,B44931,2025-03-14,2027-03-13,Reference Match / Active
+Voglibose 0.3 Plus,Sun Pharmaceutical Industries Ltd,G11653,2023-09-07,2027-09-05,Reference Match / Active
+Bael,Himalaya Wellness Company,Z14392,2024-02-12,2027-02-10,Reference Match / Active
+Gelusil MPS 500mg,Pfizer Ltd,V61003,2026-10-27,2029-10-25,Reference Match / Active
+Deplatt-A 75 10mg,Torrent Pharmaceuticals Ltd,M43202,2025-09-12,2029-09-10,Reference Match / Active
+Deriphyllin Retard 150,Zydus Cadila,T24801,2024-04-28,2028-04-26,Reference Match / Active
+Pan-D Plus,Alkem Laboratories Ltd,M61879,2024-05-12,2026-05-11,Expired
+Calpol 500 Gel,GlaxoSmithKline Pharmaceuticals Ltd,H58679,2023-07-03,2025-07-01,Expired
+Deplatt-A 75 SR,Torrent Pharmaceuticals Ltd,B17834,2024-12-29,2028-12-27,Reference Match / Active
+Itracap 100,Glenmark Pharmaceuticals Ltd,H73942,2024-04-21,2027-04-20,Reference Match / Active
+Gasex,Himalaya Wellness Company,N35292,2023-02-13,2027-02-11,Reference Match / Active
+Lasuna 10mg,Himalaya Wellness Company,V67344,2026-02-18,2029-02-16,Reference Match / Active
+Quadriderm RF 250mg,Fulford India Ltd,S52425,2025-08-17,2028-08-15,Reference Match / Active
+Revital H,Sun Pharmaceutical Industries Ltd,K19027,2025-12-23,2027-12-22,Reference Match / Active
+Ondem 4 Syrup,Alkem Laboratories Ltd,E93627,2025-11-02,2028-10-31,Reference Match / Active
+Azithral 500 XR,Alembic Pharmaceuticals Ltd,Z52034,2023-05-10,2027-05-08,Reference Match / Active
+Dalacin C 300 Gel,Pfizer Ltd,H90352,2024-08-02,2027-08-01,Reference Match / Active
+Okacet Drops,Cipla Ltd,DX15737,2023-09-23,2025-09-21,Expired
+Montair LC Gel,Cipla Ltd,T22943,2023-03-07,2027-03-05,Reference Match / Active
+Dalacin C 300,Pfizer Ltd,A16433,2025-01-20,2027-01-19,Reference Match / Active
+Clavam 625 500mg,Alkem Laboratories Ltd,V20480,2025-08-16,2029-08-14,Reference Match / Active
+Acyclovir 400,Cipla Ltd,L58374,2023-04-30,2027-04-28,Reference Match / Active
+Calpol 500,GlaxoSmithKline Pharmaceuticals Ltd,P20215,2024-03-18,2028-03-16,Reference Match / Active
+Lasuna MD,Himalaya Wellness Company,T35312,2025-12-13,2029-12-11,Reference Match / Active
+Folvite 5mg,Pfizer Ltd,L23829,2026-07-31,2030-07-29,Reference Match / Active
+Urimax 0.4,Cipla Ltd,L23644,2023-12-08,2025-12-06,Expired
+Forcan 150 SR,Cipla Ltd,K79979,2026-05-13,2029-05-11,Reference Match / Active
+Avil 25 SR,Sanofi India Ltd,S64046,2026-07-20,2029-07-18,Reference Match / Active
+Okacet 500mg,Cipla Ltd,G82120,2024-06-04,2027-06-03,Reference Match / Active
+Cardace 5,Sanofi India Ltd,E14543,2024-08-05,2028-08-03,Recalled / Flagged
+Telmikind 40,Mankind Pharma Ltd,P10860,2024-09-07,2026-09-06,Expired
+Defcort 6,Macleods Pharmaceuticals Pvt Ltd,E46170,2026-02-07,2030-02-05,Reference Match / Active
+Zentel 10mg,GlaxoSmithKline Pharmaceuticals Ltd,N56616,2023-11-16,2025-11-14,Expired
+Ondem 4 Forte,Alkem Laboratories Ltd,Z43586,2024-09-07,2026-09-06,Expired
+Zentel 500mg,GlaxoSmithKline Pharmaceuticals Ltd,DX52558,2025-09-15,2027-09-14,Reference Match / Active
+Ashvagandha,Himalaya Wellness Company,M88018,2026-08-08,2029-08-06,Recalled / Flagged
+Albendazole 400 10mg,Cipla Ltd,R55603,2025-06-08,2028-06-06,Reference Match / Active
+Eltroxin 50mcg,GlaxoSmithKline Pharmaceuticals Ltd,Z95561,2026-05-18,2028-05-16,Reference Match / Active
+Dexorange DS,Franco-Indian Pharmaceuticals Pvt Ltd,B51853,2026-01-10,2030-01-08,Reference Match / Active
+Soframycin,Sanofi India Ltd,H16621,2026-10-11,2030-10-09,Reference Match / Active
+Cardace 5,Sanofi India Ltd,DX39109,2025-06-03,2028-06-01,Reference Match / Active
+Rosuvas 10 20mg,Sun Pharmaceutical Industries Ltd,V84899,2023-04-11,2027-04-09,Reference Match / Active
+Razo-D Kid,Dr Reddy's Laboratories Ltd,H27677,2025-09-11,2029-09-09,Reference Match / Active
+Metrogyl 400,J B Chemicals and Pharmaceuticals Ltd,T83553,2026-06-15,2030-06-13,Reference Match / Active
+Cyclopam Kid,Indoco Remedies Ltd,R99749,2026-03-25,2028-03-23,Reference Match / Active
+Arkamin XR,Unichem Laboratories Ltd,T52039,2024-12-06,2028-12-04,Reference Match / Active
+Bael XR,Himalaya Wellness Company,N91681,2023-10-26,2026-10-24,Expired
+Rantac 150,J B Chemicals and Pharmaceuticals Ltd,Z36173,2025-02-04,2027-02-03,Reference Match / Active
+Razo-D 10mg,Dr Reddy's Laboratories Ltd,Z91396,2023-10-30,2026-10-28,Expired
+Pan-D 50mg,Alkem Laboratories Ltd,P68990,2025-08-22,2027-08-21,Reference Match / Active
+Tagara 500mg,Himalaya Wellness Company,A81932,2025-09-16,2029-09-14,Reference Match / Active
+Lipitor 10,Pfizer Ltd,E59362,2026-04-08,2030-04-06,Reference Match / Active
+Vomikind-MD 4 DS,Mankind Pharma Ltd,T90997,2024-07-09,2026-07-08,Expired
+Silodal 8,Sun Pharmaceutical Industries Ltd,E18729,2025-03-06,2029-03-04,Reference Match / Active
+Tentex Forte 50mg,Himalaya Wellness Company,E48337,2026-08-22,2029-08-20,Reference Match / Active
+Cefakind 500 50mg,Mankind Pharma Ltd,R73525,2026-05-07,2030-05-05,Reference Match / Active
+Norflox TZ Syrup,Cipla Ltd,E15210,2024-05-21,2028-05-19,Reference Match / Active
+Quadriderm RF 250mg,Fulford India Ltd,E55453,2024-12-21,2027-12-20,Reference Match / Active
+Voveran SR 100,Novartis India Ltd,A18127,2026-07-05,2029-07-03,Reference Match / Active
+Ecosprin 75,USV Ltd,A39567,2023-11-07,2026-11-05,Expired
+Flagyl 400,Abbott,DX60096,2025-12-02,2029-11-30,Reference Match / Active
+Folvite 5mg,Pfizer Ltd,L41504,2026-03-19,2028-03-17,Reference Match / Active
+Atarax 25mg,Dr Reddy's Laboratories Ltd,R68873,2026-01-15,2028-01-14,Reference Match / Active
+Atorva 10 500mg,Zydus Cadila,H50501,2025-12-08,2027-12-07,Reference Match / Active
+Bael 250mg,Himalaya Wellness Company,R18888,2026-02-15,2030-02-13,Reference Match / Active
+Eltroxin 50mcg 100mg,GlaxoSmithKline Pharmaceuticals Ltd,E51771,2025-04-27,2028-04-25,Reference Match / Active
+Vrikshamla,Himalaya Wellness Company,A29917,2024-01-20,2026-01-18,Expired
+Amlokind-AT Plus,Mankind Pharma Ltd,Z88166,2024-04-20,2026-04-19,Expired
+Shallaki 20mg,Himalaya Wellness Company,V27575,2025-10-25,2029-10-23,Reference Match / Active
+Pilex MD,Himalaya Wellness Company,V72108,2023-10-09,2025-10-07,Expired
+Ciplox 500 Kid,Cipla Ltd,E45370,2025-04-25,2027-04-24,Reference Match / Active
+Oflox 200,Cipla Ltd,DX33209,2025-06-18,2029-06-16,Reference Match / Active
+Levocet M,Hetero Drugs Ltd,Z66040,2025-04-09,2027-04-08,Reference Match / Active
+Cefakind 500,Mankind Pharma Ltd,G90151,2026-03-17,2030-03-15,Reference Match / Active
+Septilin,Himalaya Wellness Company,B78242,2023-08-12,2026-08-10,Expired
+Febustat 40,Abbott,B42207,2025-11-28,2029-11-26,Reference Match / Active
+Shigru MD,Himalaya Wellness Company,B34884,2024-08-19,2027-08-18,Reference Match / Active
+Zapiz 0.5,Intas Pharmaceuticals Ltd,P70469,2023-12-07,2026-12-05,Reference Match / Active
+Neurobion Forte,Procter & Gamble Health Ltd,H70762,2026-08-16,2029-08-14,Reference Match / Active
+Soframycin 100mg,Sanofi India Ltd,G64206,2024-10-24,2027-10-23,Recalled / Flagged
+Febustat 40 500mg,Abbott,N21820,2024-05-27,2027-05-26,Reference Match / Active
+Guduchi,Himalaya Wellness Company,M21952,2023-08-22,2027-08-20,Reference Match / Active
+Deriphyllin Retard 150 MD,Zydus Cadila,K59634,2026-02-01,2029-01-30,Reference Match / Active
+Istamet 50mg/500mg,Sun Pharmaceutical Industries Ltd,H31249,2023-10-24,2025-10-22,Expired
+Haridra,Himalaya Wellness Company,L50378,2024-09-25,2028-09-23,Reference Match / Active
+Cardace 5 250mg,Sanofi India Ltd,M27245,2024-02-20,2026-02-18,Expired
+Autrin,Pfizer Ltd,E70115,2025-10-16,2028-10-14,Reference Match / Active
+Dolo 650 Gel,Micro Labs Ltd,Z38426,2026-04-20,2030-04-18,Reference Match / Active
+Dytor 10,Cipla Ltd,Z81741,2024-07-23,2028-07-21,Reference Match / Active
+Wysolone 10 100mg,Pfizer Ltd,B95626,2024-12-15,2026-12-14,Reference Match / Active
+Montair LC,Cipla Ltd,P53399,2023-06-29,2025-06-27,Expired
+Duphalac 250mg,Abbott,K98092,2024-08-05,2028-08-03,Reference Match / Active
+Tulsi 250mg,Himalaya Wellness Company,N85886,2025-01-07,2027-01-06,Reference Match / Active
+Nexito Plus MD,Sun Pharmaceutical Industries Ltd,DX66010,2026-02-01,2028-01-31,Reference Match / Active
+Telmikind 40 Plus,Mankind Pharma Ltd,R79081,2025-04-27,2029-04-25,Reference Match / Active
+Wysolone 10 50mg,Pfizer Ltd,DX73394,2026-05-23,2030-05-21,Reference Match / Active
+Uprise-D3 60K,Alkem Laboratories Ltd,A78864,2026-03-23,2030-03-21,Reference Match / Active
+Amlokind-AT Gel,Mankind Pharma Ltd,V74553,2024-01-04,2028-01-02,Reference Match / Active
+Gabapin NT,Intas Pharmaceuticals Ltd,E25493,2023-02-19,2026-02-17,Expired
+Folvite 5mg,Pfizer Ltd,T90649,2025-04-29,2028-04-27,Reference Match / Active
+Foracort 200 500mg,Cipla Ltd,E93967,2024-02-17,2028-02-15,Reference Match / Active
+Moxikind-CV 625 Drops,Mankind Pharma Ltd,R10803,2023-08-22,2027-08-20,Reference Match / Active
+Metrogyl 400,J B Chemicals and Pharmaceuticals Ltd,E33020,2024-02-02,2027-01-31,Reference Match / Active
+Koflet Gel,Himalaya Wellness Company,B94626,2023-10-06,2026-10-04,Expired
+Clopitab-A 75 SR,Lupin Ltd,N64257,2023-04-25,2027-04-23,Reference Match / Active
+Lasuna,Himalaya Wellness Company,E37297,2026-03-28,2030-03-26,Reference Match / Active
+Budecort 200 100mg,Cipla Ltd,A14085,2024-11-25,2027-11-24,Reference Match / Active
+Janumet 50mg/500mg MD,MSD Pharmaceuticals Pvt Ltd,K88012,2023-08-28,2026-08-26,Expired
+Triphala,Himalaya Wellness Company,B45585,2025-04-27,2027-04-26,Reference Match / Active
+Voveran SR 100 DS,Novartis India Ltd,T78825,2024-09-11,2026-09-10,Expired
+Udapa 10 10mg,Abbott,T22137,2025-06-27,2029-06-25,Recalled / Flagged
+Betnovate-C,GlaxoSmithKline Pharmaceuticals Ltd,H34931,2024-11-27,2027-11-26,Reference Match / Active
+Itch Guard SR,Reckitt Benckiser,H22878,2025-11-23,2029-11-21,Reference Match / Active
+Omnacortil 10,Macleods Pharmaceuticals Pvt Ltd,N60801,2025-12-05,2027-12-04,Recalled / Flagged
+Rantac 150,J B Chemicals and Pharmaceuticals Ltd,DX53684,2025-08-14,2027-08-13,Reference Match / Active
+Haridra,Himalaya Wellness Company,P12946,2026-03-28,2029-03-26,Reference Match / Active
+Wysolone 10 500mg,Pfizer Ltd,P46261,2025-12-26,2028-12-24,Reference Match / Active
+Bresol 100mg,Himalaya Wellness Company,K45866,2023-08-23,2025-08-21,Expired
+Autrin 50mg,Pfizer Ltd,T81110,2024-12-18,2028-12-16,Reference Match / Active
+Lipitor 10,Pfizer Ltd,P85246,2024-05-16,2026-05-15,Expired
+Clavam 625 SR,Alkem Laboratories Ltd,N16648,2023-09-24,2025-09-22,Expired
+Dutagen,Dr Reddy's Laboratories Ltd,B23884,2025-02-24,2027-02-23,Reference Match / Active
+Flagyl 400 Syrup,Abbott,S50952,2024-11-11,2026-11-10,Expired
+Guduchi,Himalaya Wellness Company,DX71039,2026-03-08,2028-03-06,Reference Match / Active
+Neem Syrup,Himalaya Wellness Company,P99715,2026-08-12,2030-08-10,Reference Match / Active
+Dutagen Forte,Dr Reddy's Laboratories Ltd,H90863,2024-06-12,2027-06-11,Reference Match / Active
+Tulsi,Himalaya Wellness Company,R52567,2025-07-17,2028-07-15,Recalled / Flagged
+Finpecia Gel,Cipla Ltd,N32387,2024-08-01,2027-07-31,Reference Match / Active
+Stamlo 5 MD,Dr Reddy's Laboratories Ltd,M52712,2026-02-12,2030-02-10,Reference Match / Active
+Zapiz 0.5 MD,Intas Pharmaceuticals Ltd,L41270,2026-06-25,2028-06-23,Reference Match / Active
+Betnovate-C SR,GlaxoSmithKline Pharmaceuticals Ltd,T87459,2025-06-01,2028-05-30,Reference Match / Active
+Alex Forte,Glenmark Pharmaceuticals Ltd,K96849,2026-10-03,2028-10-01,Reference Match / Active
+Guduchi Gel,Himalaya Wellness Company,M87616,2026-05-05,2029-05-03,Reference Match / Active
+Gelusil MPS,Pfizer Ltd,K50374,2025-04-11,2027-04-10,Reference Match / Active
+Shallaki,Himalaya Wellness Company,G52914,2025-10-09,2029-10-07,Reference Match / Active
+Aciloc 150 100mg,Cadila Pharmaceuticals Ltd,E29231,2026-09-15,2028-09-13,Reference Match / Active
+Gabapin NT Syrup,Intas Pharmaceuticals Ltd,T36956,2026-10-27,2029-10-25,Reference Match / Active
+Himcolin Kid,Himalaya Wellness Company,S21703,2026-04-08,2028-04-06,Reference Match / Active
+Mupimet 100mg,Sun Pharmaceutical Industries Ltd,P18180,2025-01-26,2029-01-24,Reference Match / Active
+O2,Medley Pharmaceuticals Ltd,S24378,2024-07-31,2026-07-30,Expired
+Voveran SR 100 MD,Novartis India Ltd,R60173,2025-04-11,2028-04-09,Reference Match / Active
+Defcort 6,Macleods Pharmaceuticals Pvt Ltd,V28228,2024-01-21,2028-01-19,Reference Match / Active
+Deriphyllin Retard 150,Zydus Cadila,H47810,2026-10-04,2028-10-02,Reference Match / Active
+Clavam 625 100mg,Alkem Laboratories Ltd,V96235,2025-06-13,2027-06-12,Reference Match / Active
+Septilin,Himalaya Wellness Company,N89223,2025-05-21,2029-05-19,Reference Match / Active
+Mupimet Syrup,Sun Pharmaceutical Industries Ltd,G56570,2024-04-07,2026-04-06,Expired
+Concor 5 Gel,Merck Ltd,Z75762,2024-07-05,2027-07-04,Reference Match / Active
+Albendazole 400 10mg,Cipla Ltd,V58310,2023-08-20,2027-08-18,Reference Match / Active
+Ashvagandha Drops,Himalaya Wellness Company,A70940,2025-11-24,2027-11-23,Reference Match / Active
+Calcirol Sachet Gel,Cadila Pharmaceuticals Ltd,DX99662,2026-07-21,2030-07-19,Reference Match / Active
+Atarax 25mg SR,Dr Reddy's Laboratories Ltd,E71455,2025-07-18,2029-07-16,Reference Match / Active
+Zentel,GlaxoSmithKline Pharmaceuticals Ltd,L56257,2024-08-26,2027-08-25,Reference Match / Active
+Brahmi,Himalaya Wellness Company,P83886,2024-06-17,2026-06-16,Expired
+Dexorange 250mg,Franco-Indian Pharmaceuticals Pvt Ltd,B96025,2024-08-20,2028-08-18,Reference Match / Active
+Encorate Chrono 300 100mg,Sun Pharmaceutical Industries Ltd,DX46418,2024-05-31,2026-05-30,Expired
+D-Rise 60K Plus,USV Ltd,E24621,2026-05-21,2028-05-19,Reference Match / Active
+Tagara Syrup,Himalaya Wellness Company,S32989,2024-06-19,2028-06-17,Reference Match / Active
+Voglibose 0.3,Sun Pharmaceutical Industries Ltd,B54937,2023-06-22,2025-06-20,Expired
+A to Z NS,Alkem Laboratories Ltd,H75004,2025-04-25,2028-04-23,Reference Match / Active
+Losar 50,Unichem Laboratories Ltd,K37637,2026-03-29,2030-03-27,Reference Match / Active
+Neurobion Forte 50mg,Procter & Gamble Health Ltd,B31967,2025-08-08,2028-08-06,Reference Match / Active
+Finpecia,Cipla Ltd,Z59781,2026-10-31,2030-10-29,Reference Match / Active
+Ondem 4 Kid,Alkem Laboratories Ltd,E47852,2025-07-08,2028-07-06,Reference Match / Active
+Ring Guard,Reckitt Benckiser,B22761,2025-12-24,2029-12-22,Reference Match / Active
+Telvas 40 Plus,Aristo Pharmaceuticals Pvt Ltd,R45432,2024-06-30,2026-06-29,Expired
+Vomikind-MD 4,Mankind Pharma Ltd,G70438,2026-10-14,2030-10-12,Reference Match / Active
+Koflet 500mg,Himalaya Wellness Company,R98829,2024-01-04,2027-01-02,Reference Match / Active
+Koflet 20mg,Himalaya Wellness Company,E63903,2023-07-20,2027-07-18,Reference Match / Active
+Cardace 5 DS,Sanofi India Ltd,A35307,2023-03-11,2025-03-09,Expired
+Orofer XT 500mg,Emcure Pharmaceuticals Ltd,M25725,2023-06-26,2027-06-24,Reference Match / Active
+Tentex Forte,Himalaya Wellness Company,K24528,2024-01-13,2027-01-11,Reference Match / Active
+Lukol,Himalaya Wellness Company,N46226,2025-05-24,2029-05-22,Reference Match / Active
+Bael,Himalaya Wellness Company,A31229,2023-06-01,2026-05-30,Expired
+Sunthi MD,Himalaya Wellness Company,R17872,2024-06-12,2027-06-11,Reference Match / Active
+Moxikind-CV 625 500mg,Mankind Pharma Ltd,G33388,2026-08-14,2029-08-12,Reference Match / Active
+Candiforce 200,Mankind Pharma Ltd,T90473,2026-08-10,2028-08-08,Reference Match / Active
+Gokshura 10mg,Himalaya Wellness Company,DX19229,2026-03-16,2030-03-14,Reference Match / Active
+Cardace 5 Gel,Sanofi India Ltd,H95572,2026-08-04,2028-08-02,Reference Match / Active
+Menosan 100mg,Himalaya Wellness Company,R61292,2026-03-22,2028-03-20,Reference Match / Active
+Bael Kid,Himalaya Wellness Company,G19188,2026-01-11,2028-01-10,Recalled / Flagged
+Ashvagandha,Himalaya Wellness Company,V25886,2026-03-07,2030-03-05,Reference Match / Active
+Seroflo 250 DS,Cipla Ltd,G17234,2026-07-18,2030-07-16,Reference Match / Active
+Luliconazole,Sun Pharmaceutical Industries Ltd,R20545,2025-07-30,2028-07-28,Reference Match / Active
+Lantus MD,Sanofi India Ltd,T49173,2025-03-09,2027-03-08,Reference Match / Active
+Seroflo 250 Syrup,Cipla Ltd,T28342,2023-03-15,2025-03-13,Expired
+Glycomet-GP 2,USV Ltd,Z74124,2025-03-07,2027-03-06,Reference Match / Active
+Septilin Syrup,Himalaya Wellness Company,E14855,2024-11-25,2026-11-24,Expired
+Benadryl,Johnson & Johnson Ltd,B63150,2023-08-31,2025-08-29,Expired
+Confido,Himalaya Wellness Company,N98877,2026-01-03,2028-01-02,Reference Match / Active
+Brufen 400,Abbott,B28558,2025-09-28,2029-09-26,Recalled / Flagged
+Orofer XT 100mg,Emcure Pharmaceuticals Ltd,E32577,2026-07-19,2028-07-17,Reference Match / Active
+Gelusil MPS 250mg,Pfizer Ltd,DX23937,2023-08-22,2026-08-20,Expired
+A to Z NS,Alkem Laboratories Ltd,Z18271,2024-02-20,2027-02-18,Reference Match / Active
+Shigru,Himalaya Wellness Company,R25833,2026-03-25,2030-03-23,Reference Match / Active
+Defcort 6,Macleods Pharmaceuticals Pvt Ltd,K53975,2023-05-10,2025-05-08,Expired
+Vertin 16 Kid,Abbott,K58487,2026-02-07,2028-02-06,Reference Match / Active
+Limcee 50mg,Abbott,G30677,2023-02-02,2026-01-31,Expired
+Pantocid DSR 250mg,Sun Pharmaceutical Industries Ltd,DX95426,2026-04-30,2029-04-28,Reference Match / Active
+Bael 100mg,Himalaya Wellness Company,T28754,2026-08-03,2029-08-01,Reference Match / Active
+Arkamin 250mg,Unichem Laboratories Ltd,B88154,2024-01-04,2028-01-02,Reference Match / Active
+Omez DS,Dr Reddy's Laboratories Ltd,S64891,2023-01-10,2027-01-08,Reference Match / Active
+Eltroxin 50mcg,GlaxoSmithKline Pharmaceuticals Ltd,M91123,2025-01-11,2029-01-09,Reference Match / Active
+Veltam 0.4,Intas Pharmaceuticals Ltd,T46231,2023-04-19,2025-04-17,Expired
+Udapa 10,Abbott,V75210,2023-12-28,2025-12-26,Expired
+Bresol,Himalaya Wellness Company,B94523,2025-01-15,2028-01-14,Reference Match / Active
+Buscogast Syrup,Sanofi India Ltd,B23686,2023-04-18,2027-04-16,Reference Match / Active
+Ecosprin 75 50mg,USV Ltd,DX40841,2025-06-29,2029-06-27,Reference Match / Active
+Sorbitrate 5 SR,Abbott,Z24435,2024-10-29,2026-10-28,Expired
+Digene Kid,Abbott,T59221,2024-03-27,2026-03-26,Expired
+Dutagen 10mg,Dr Reddy's Laboratories Ltd,L28997,2024-03-18,2028-03-16,Reference Match / Active
+Dalacin C 300 Syrup,Pfizer Ltd,T92840,2025-01-04,2028-01-03,Reference Match / Active
+Stamlo 5 10mg,Dr Reddy's Laboratories Ltd,A27891,2023-08-16,2026-08-14,Expired
+Urimax 0.4 SR,Cipla Ltd,Z48687,2026-05-21,2028-05-19,Reference Match / Active
+Cystone,Himalaya Wellness Company,K85775,2026-02-06,2028-02-05,Reference Match / Active
+Moov 500mg,Reckitt Benckiser,V70655,2024-07-25,2026-07-24,Expired
+Meshashringi Forte,Himalaya Wellness Company,Z52899,2025-06-08,2029-06-06,Reference Match / Active
+Supradyn,Bayer Zydus Pharma Pvt Ltd,E64758,2023-04-01,2025-03-30,Expired
+Dutagen,Dr Reddy's Laboratories Ltd,B65797,2025-12-23,2028-12-21,Reference Match / Active
+Neem,Himalaya Wellness Company,N74918,2024-05-07,2026-05-06,Expired
+Acyclovir 400,Cipla Ltd,L38574,2023-09-29,2026-09-27,Expired
+Pregabalin M 75 20mg,Torrent Pharmaceuticals Ltd,E72886,2026-10-02,2029-09-30,Reference Match / Active
+Urimax 0.4,Cipla Ltd,E69616,2025-08-07,2027-08-06,Reference Match / Active
+Lasix XR,Sanofi India Ltd,N93021,2023-01-03,2027-01-01,Reference Match / Active
+Ashvagandha 10mg,Himalaya Wellness Company,P65823,2024-07-06,2028-07-04,Reference Match / Active
+Candiforce 200 500mg,Mankind Pharma Ltd,DX91324,2024-11-18,2028-11-16,Reference Match / Active
+Volini Gel,Sun Pharmaceutical Industries Ltd,S16758,2023-08-16,2026-08-14,Expired
+Doxy-1 L-DR Forte 10mg,USV Ltd,S58029,2023-12-25,2027-12-23,Reference Match / Active
+Moxikind-CV 625 500mg,Mankind Pharma Ltd,H53899,2024-05-03,2028-05-01,Reference Match / Active
+Minoxidil 5%,Dr Reddy's Laboratories Ltd,T39548,2024-10-18,2027-10-17,Reference Match / Active
+Soframycin,Sanofi India Ltd,A17138,2023-05-10,2026-05-08,Expired
+Asthalin Drops,Cipla Ltd,M71625,2025-12-25,2029-12-23,Reference Match / Active
+Gabapin NT XR,Intas Pharmaceuticals Ltd,DX34687,2025-07-26,2027-07-25,Reference Match / Active
+Lantus 20mg,Sanofi India Ltd,M31596,2024-07-19,2026-07-18,Expired
+Neem 100mg,Himalaya Wellness Company,T78247,2026-07-08,2028-07-06,Reference Match / Active
+Rumalaya Forte 100mg,Himalaya Wellness Company,V55442,2025-05-10,2028-05-08,Reference Match / Active
+Telma 40 20mg,Glenmark Pharmaceuticals Ltd,E40451,2025-11-30,2029-11-28,Reference Match / Active
+Limcee SR,Abbott,V87772,2026-09-25,2030-09-23,Reference Match / Active
+Forcan 150 DS,Cipla Ltd,H50172,2023-12-18,2026-12-16,Reference Match / Active
+Cepodem 200,Sun Pharmaceutical Industries Ltd,B29443,2024-12-24,2027-12-23,Reference Match / Active
+Janumet 50mg/500mg 250mg,MSD Pharmaceuticals Pvt Ltd,P33891,2023-12-26,2027-12-24,Reference Match / Active
+Menosan,Himalaya Wellness Company,K41182,2023-08-28,2025-08-26,Expired
+Cetzine Syrup,Dr Reddy's Laboratories Ltd,A58453,2024-01-13,2026-01-11,Expired
+Valcivir 500,Cipla Ltd,R55068,2023-10-30,2026-10-28,Expired
+Cardace 5 250mg,Sanofi India Ltd,P25923,2023-02-21,2026-02-19,Expired
+Fourderm,Cipla Ltd,N51971,2023-11-16,2025-11-14,Expired
+Tagara Drops,Himalaya Wellness Company,R94835,2024-08-28,2027-08-27,Reference Match / Active
+Punarnava,Himalaya Wellness Company,H84086,2025-06-24,2028-06-22,Reference Match / Active
+Karela 10mg,Himalaya Wellness Company,H98867,2026-02-02,2028-02-01,Reference Match / Active
+Aldactone 25 Forte,RPG Life Sciences Ltd,N56844,2023-07-09,2026-07-07,Expired
+Becosules 500mg,Pfizer Ltd,Z46428,2024-02-05,2026-02-03,Expired
+Razo-D Syrup,Dr Reddy's Laboratories Ltd,DX77081,2025-03-18,2027-03-17,Reference Match / Active
+Evion 400 10mg,Procter & Gamble Health Ltd,S62108,2023-10-30,2027-10-28,Reference Match / Active
+Azee 500,Cipla Ltd,P55209,2024-12-20,2027-12-19,Reference Match / Active
+Valcivir 500 Syrup,Cipla Ltd,L67999,2024-08-14,2026-08-13,Expired
+Meshashringi,Himalaya Wellness Company,L64289,2023-10-13,2027-10-11,Reference Match / Active
+Lipitor 10 Gel,Pfizer Ltd,R18665,2026-04-24,2029-04-22,Reference Match / Active
+Dytor 10 Plus,Cipla Ltd,L32923,2026-02-12,2029-02-10,Reference Match / Active
+Punarnava,Himalaya Wellness Company,T34380,2025-02-20,2028-02-19,Reference Match / Active
+Calpol 500,GlaxoSmithKline Pharmaceuticals Ltd,P86704,2024-09-14,2027-09-13,Reference Match / Active
+Veltam 0.4,Intas Pharmaceuticals Ltd,H44429,2024-09-06,2028-09-04,Reference Match / Active
+Dutagen DS,Dr Reddy's Laboratories Ltd,L33510,2025-10-04,2029-10-02,Reference Match / Active
+Ecosprin 75 Plus,USV Ltd,V18745,2026-05-11,2030-05-09,Reference Match / Active
+Betnovate-C Plus,GlaxoSmithKline Pharmaceuticals Ltd,V25674,2025-02-03,2029-02-01,Reference Match / Active
+Azithral 500,Alembic Pharmaceuticals Ltd,K86238,2023-04-30,2025-04-28,Expired
+Cetzine 100mg,Dr Reddy's Laboratories Ltd,S31405,2023-04-19,2026-04-17,Expired
+Deriphyllin Retard 150 XR,Zydus Cadila,B47992,2024-08-20,2028-08-18,Reference Match / Active
+Pan 40 250mg,Alkem Laboratories Ltd,M88480,2023-12-09,2027-12-07,Reference Match / Active
+Avil 25,Sanofi India Ltd,P45580,2025-01-12,2027-01-11,Reference Match / Active
+Budecort 200,Cipla Ltd,E27950,2025-11-27,2028-11-25,Reference Match / Active
+Candid-B 250mg,Glenmark Pharmaceuticals Ltd,M38557,2023-11-13,2027-11-11,Reference Match / Active
+Amaryl 2mg,Sanofi India Ltd,M64702,2025-08-01,2027-07-31,Reference Match / Active
+Amlokind-AT,Mankind Pharma Ltd,V55640,2024-09-30,2028-09-28,Reference Match / Active
+Repace 50,Sun Pharmaceutical Industries Ltd,R32571,2024-09-15,2026-09-14,Expired
+Vrikshamla,Himalaya Wellness Company,Z26870,2023-10-19,2027-10-17,Reference Match / Active
+Stamlo 5 20mg,Dr Reddy's Laboratories Ltd,L24643,2023-06-09,2025-06-07,Expired
+Sunthi Kid,Himalaya Wellness Company,B35736,2023-08-09,2025-08-07,Expired
+Tentex Forte 10mg,Himalaya Wellness Company,V25587,2024-06-02,2026-06-01,Expired
+Taxim-O 200,Alkem Laboratories Ltd,M26225,2026-05-17,2028-05-15,Reference Match / Active
+Oflox 200 XR,Cipla Ltd,E21898,2023-10-26,2027-10-24,Reference Match / Active
+Limcee 250mg,Abbott,Z76179,2026-03-13,2028-03-11,Reference Match / Active
+Limcee,Abbott,T35106,2024-07-31,2026-07-30,Expired
+Punarnava 50mg,Himalaya Wellness Company,T76085,2025-08-30,2028-08-28,Reference Match / Active
+Glimestar-M2 50mg,Mankind Pharma Ltd,K56507,2025-02-16,2028-02-15,Reference Match / Active
+Combiflam SR,Sanofi India Ltd,M71066,2023-08-14,2027-08-12,Reference Match / Active
+Yashtimadhu DS,Himalaya Wellness Company,B20780,2024-11-02,2027-11-01,Reference Match / Active
+Levipil 500 DS,Sun Pharmaceutical Industries Ltd,N39605,2026-02-08,2029-02-06,Reference Match / Active
+Nebicard 5 20mg,Torrent Pharmaceuticals Ltd,V99015,2025-01-22,2027-01-21,Recalled / Flagged
+Koflet 50mg,Himalaya Wellness Company,G67417,2025-12-06,2029-12-04,Reference Match / Active
+Eltroxin 50mcg MD,GlaxoSmithKline Pharmaceuticals Ltd,M32114,2023-05-13,2026-05-11,Expired
+Norflox TZ MD,Cipla Ltd,M40522,2025-05-19,2029-05-17,Reference Match / Active
+Yashtimadhu,Himalaya Wellness Company,A94388,2025-03-30,2028-03-28,Reference Match / Active
+Evion 400,Procter & Gamble Health Ltd,V77032,2024-07-25,2026-07-24,Expired
+Haridra 50mg,Himalaya Wellness Company,A74138,2025-10-15,2027-10-14,Reference Match / Active
+Telmikind 40 10mg,Mankind Pharma Ltd,DX75291,2026-10-20,2028-10-18,Reference Match / Active
+Cefakind 500 SR,Mankind Pharma Ltd,H49682,2026-06-27,2030-06-25,Reference Match / Active
+Pan 40,Alkem Laboratories Ltd,V71082,2024-02-18,2027-02-16,Reference Match / Active
+Quadriderm RF SR,Fulford India Ltd,E14141,2025-05-31,2027-05-30,Reference Match / Active
+Avil 25,Sanofi India Ltd,N70248,2023-03-15,2025-03-13,Expired
+Lantus DS,Sanofi India Ltd,K74419,2025-06-01,2027-05-31,Reference Match / Active
+Dalacin C 300 50mg,Pfizer Ltd,V96517,2026-02-08,2030-02-06,Reference Match / Active
+Dutagen 250mg,Dr Reddy's Laboratories Ltd,B61299,2024-06-23,2027-06-22,Reference Match / Active
+Mahacef 200 XR,Mankind Pharma Ltd,P52006,2023-05-06,2025-05-04,Expired
+Supradyn XR,Bayer Zydus Pharma Pvt Ltd,S86541,2023-02-25,2027-02-23,Reference Match / Active
+Gelusil MPS XR,Pfizer Ltd,L56041,2023-04-26,2027-04-24,Reference Match / Active
+Voveran SR 100 20mg,Novartis India Ltd,DX49965,2023-08-23,2026-08-21,Expired
+Istamet 50mg/500mg SR,Sun Pharmaceutical Industries Ltd,B70412,2026-09-09,2029-09-07,Reference Match / Active
+Sorbitrate 5 Gel,Abbott,E51486,2025-02-12,2029-02-10,Reference Match / Active
+Zentel Gel,GlaxoSmithKline Pharmaceuticals Ltd,M98488,2024-02-26,2027-02-24,Reference Match / Active
+Yashtimadhu,Himalaya Wellness Company,K90586,2024-09-05,2027-09-04,Reference Match / Active
+Oflox 200 20mg,Cipla Ltd,T47664,2024-06-27,2026-06-26,Expired
+Nexito Plus,Sun Pharmaceutical Industries Ltd,G39607,2026-07-03,2030-07-01,Reference Match / Active
+Gokshura,Himalaya Wellness Company,M87576,2024-11-20,2027-11-19,Reference Match / Active
+Ring Guard 500mg,Reckitt Benckiser,S20048,2026-08-27,2029-08-25,Reference Match / Active
+Nexito Plus SR,Sun Pharmaceutical Industries Ltd,T64304,2025-04-03,2028-04-01,Reference Match / Active
+Febustat 40,Abbott,K12438,2026-07-09,2030-07-07,Reference Match / Active
+Glimestar-M2 500mg,Mankind Pharma Ltd,N45118,2026-07-30,2030-07-28,Reference Match / Active
+Haridra,Himalaya Wellness Company,B78454,2024-02-15,2027-02-13,Reference Match / Active
+Meftal-Spas DS,Blue Cross Laboratories Ltd,L63773,2024-10-14,2026-10-13,Expired
+Liv.52 Kid,Himalaya Wellness Company,A47623,2026-08-16,2028-08-14,Reference Match / Active
+Revital H Forte,Sun Pharmaceutical Industries Ltd,M29655,2024-01-29,2026-01-27,Expired
+Cyclopam,Indoco Remedies Ltd,P70838,2025-09-21,2029-09-19,Reference Match / Active
+Concor 5 10mg,Merck Ltd,T30887,2024-07-12,2026-07-11,Expired
+Ecosprin 75 Plus,USV Ltd,K94448,2023-03-28,2027-03-26,Reference Match / Active
+Telma 40 20mg,Glenmark Pharmaceuticals Ltd,R88852,2024-09-02,2026-09-01,Expired
+Dytor 10,Cipla Ltd,DX62021,2023-10-15,2025-10-13,Expired
+Udapa 10 Drops,Abbott,M78414,2026-09-22,2030-09-20,Reference Match / Active
+Itch Guard 20mg,Reckitt Benckiser,Z88619,2023-09-08,2026-09-06,Expired
+Ascoril LS,Glenmark Pharmaceuticals Ltd,G40924,2025-05-16,2027-05-15,Reference Match / Active
+Human Mixtard 30/70 Plus,Novo Nordisk India Pvt Ltd,N63526,2024-06-04,2028-06-02,Reference Match / Active
+Luliconazole 50mg,Sun Pharmaceutical Industries Ltd,R81531,2025-05-17,2028-05-15,Reference Match / Active
+Betavert 16,Sun Pharmaceutical Industries Ltd,H57578,2025-08-31,2029-08-29,Reference Match / Active
+Restyl 0.25 10mg,Cipla Ltd,B98027,2024-05-05,2027-05-04,Reference Match / Active
+Atarax 25mg XR,Dr Reddy's Laboratories Ltd,M80111,2024-04-29,2027-04-28,Reference Match / Active
+Flagyl 400,Abbott,A49438,2023-07-04,2025-07-02,Expired
+Nexito Plus 250mg,Sun Pharmaceutical Industries Ltd,N92752,2024-10-11,2028-10-09,Reference Match / Active
+Montair LC 20mg,Cipla Ltd,V71746,2025-04-25,2028-04-23,Reference Match / Active
+Digene,Abbott,A76366,2023-05-16,2026-05-14,Expired
+Sorbitrate 5 SR,Abbott,N13584,2023-04-17,2027-04-15,Reference Match / Active
+Dexorange 100mg,Franco-Indian Pharmaceuticals Pvt Ltd,E62515,2024-02-14,2028-02-12,Reference Match / Active
+Albendazole 400 250mg,Cipla Ltd,H87858,2025-04-20,2028-04-18,Reference Match / Active
+Shigru 250mg,Himalaya Wellness Company,R46935,2024-02-11,2026-02-09,Expired
+Nikoran 5 MD,Torrent Pharmaceuticals Ltd,G84762,2024-04-04,2026-04-03,Expired
+Telma 40,Glenmark Pharmaceuticals Ltd,Z21662,2025-08-05,2027-08-04,Reference Match / Active
+Istamet 50mg/500mg Kid,Sun Pharmaceutical Industries Ltd,A29562,2023-07-02,2026-06-30,Expired
+Istamet 50mg/500mg,Sun Pharmaceutical Industries Ltd,M11850,2025-12-12,2028-12-10,Reference Match / Active
+Febustat 40,Abbott,V25533,2024-04-04,2028-04-02,Reference Match / Active
+Pippali Gel,Himalaya Wellness Company,G27065,2025-06-02,2027-06-01,Reference Match / Active
+Levipil 500,Sun Pharmaceutical Industries Ltd,T64831,2024-01-05,2027-01-03,Reference Match / Active
+Ecosprin 75 Plus,USV Ltd,Z90960,2025-07-12,2027-07-11,Reference Match / Active
+Shallaki 20mg,Himalaya Wellness Company,E71457,2023-09-30,2026-09-28,Expired
+Brahmi 500mg,Himalaya Wellness Company,G65481,2026-05-08,2029-05-06,Reference Match / Active
+Acyclovir 400 SR,Cipla Ltd,Z71726,2024-12-26,2028-12-24,Reference Match / Active
+Revital H,Sun Pharmaceutical Industries Ltd,B10702,2024-06-03,2028-06-01,Reference Match / Active
+Zapiz 0.5,Intas Pharmaceuticals Ltd,S27332,2026-02-19,2028-02-18,Reference Match / Active
+Emeset 4 Gel,Cipla Ltd,R71352,2023-09-28,2025-09-26,Expired
+Cetzine,Dr Reddy's Laboratories Ltd,L28585,2024-06-17,2026-06-16,Expired
+Avil 25 100mg,Sanofi India Ltd,V46831,2025-01-08,2028-01-07,Reference Match / Active
+Ondem 4 Plus,Alkem Laboratories Ltd,R67117,2023-12-04,2026-12-02,Reference Match / Active
+Quadriderm RF,Fulford India Ltd,H82833,2026-09-08,2030-09-06,Reference Match / Active
+Neurobion Forte 10mg,Procter & Gamble Health Ltd,Z34004,2023-03-15,2026-03-13,Expired
+Emeset 4 Syrup,Cipla Ltd,L25207,2025-10-10,2027-10-09,Reference Match / Active
+Amalaki Syrup,Himalaya Wellness Company,V24744,2023-10-31,2025-10-29,Expired
+Foracort 200 DS,Cipla Ltd,K32058,2025-11-07,2028-11-05,Reference Match / Active
+Lukol,Himalaya Wellness Company,K64580,2023-06-07,2025-06-05,Expired
+Haridra 50mg,Himalaya Wellness Company,R13402,2024-08-05,2028-08-03,Reference Match / Active
+Metolar XR 50 50mg,Cipla Ltd,R30155,2023-03-01,2025-02-27,Expired
+Urimax 0.4,Cipla Ltd,V69513,2026-07-10,2029-07-08,Reference Match / Active
+Dolo 650 10mg,Micro Labs Ltd,N52587,2026-03-11,2028-03-09,Reference Match / Active
+Shelcal 500,Torrent Pharmaceuticals Ltd,P52358,2023-04-24,2027-04-22,Reference Match / Active
+Evion 400 MD,Procter & Gamble Health Ltd,A33332,2024-05-06,2027-05-05,Reference Match / Active
+Wysolone 10 MD,Pfizer Ltd,P94825,2026-09-01,2028-08-30,Reference Match / Active
+Quadriderm RF,Fulford India Ltd,P99779,2026-05-20,2028-05-18,Reference Match / Active
+Gelusil MPS,Pfizer Ltd,T74175,2025-07-01,2028-06-29,Reference Match / Active
+Ivermectin 12 20mg,Sun Pharmaceutical Industries Ltd,L58265,2026-06-11,2028-06-09,Reference Match / Active
+Nebicard 5 Drops,Torrent Pharmaceuticals Ltd,R70755,2026-10-17,2028-10-15,Reference Match / Active
+Guduchi Gel,Himalaya Wellness Company,DX48103,2025-08-16,2028-08-14,Reference Match / Active
+Minoxidil 5% 100mg,Dr Reddy's Laboratories Ltd,P42591,2025-12-07,2028-12-05,Reference Match / Active
+Shelcal 500 10mg,Torrent Pharmaceuticals Ltd,M76932,2025-05-20,2028-05-18,Reference Match / Active
+Lukol,Himalaya Wellness Company,A56590,2024-06-05,2028-06-03,Reference Match / Active
+Soframycin Syrup,Sanofi India Ltd,K33882,2025-03-15,2027-03-14,Reference Match / Active
+Triphala Syrup,Himalaya Wellness Company,N91764,2024-06-26,2027-06-25,Reference Match / Active
+Glimestar-M2 20mg,Mankind Pharma Ltd,A98265,2023-08-06,2026-08-04,Expired
+Luliconazole MD,Sun Pharmaceutical Industries Ltd,M11743,2023-12-18,2027-12-16,Reference Match / Active
+Brahmi Gel,Himalaya Wellness Company,P91067,2026-06-17,2029-06-15,Reference Match / Active
+Ashvagandha,Himalaya Wellness Company,P21486,2023-09-14,2025-09-12,Expired
+Pan-D,Alkem Laboratories Ltd,T13514,2024-03-04,2027-03-03,Reference Match / Active
+Pilex 500mg,Himalaya Wellness Company,DX49441,2025-08-07,2027-08-06,Reference Match / Active
+Telma 40 100mg,Glenmark Pharmaceuticals Ltd,N73576,2025-08-23,2027-08-22,Reference Match / Active
+Celin 500 DS,GlaxoSmithKline Pharmaceuticals Ltd,G16674,2024-11-14,2026-11-13,Expired
+Cremaffin Plus Kid,Abbott,L74972,2026-03-31,2030-03-29,Reference Match / Active
+Gabapin NT MD,Intas Pharmaceuticals Ltd,V77286,2026-04-25,2030-04-23,Reference Match / Active
+Himcolin,Himalaya Wellness Company,V40396,2023-05-05,2027-05-03,Recalled / Flagged
+Albendazole 400 20mg,Cipla Ltd,A94974,2025-05-04,2028-05-02,Reference Match / Active
+Autrin,Pfizer Ltd,S68762,2025-06-12,2027-06-11,Reference Match / Active
+Lasuna XR,Himalaya Wellness Company,N40422,2025-11-05,2027-11-04,Reference Match / Active
+Shallaki Syrup,Himalaya Wellness Company,H48455,2025-03-10,2028-03-08,Reference Match / Active
+Koflet,Himalaya Wellness Company,S71908,2023-11-28,2027-11-26,Reference Match / Active
+Ashvagandha,Himalaya Wellness Company,V26920,2023-12-21,2025-12-19,Expired
+Deplatt-A 75 50mg,Torrent Pharmaceuticals Ltd,L74713,2024-09-13,2026-09-12,Expired
+Wysolone 10,Pfizer Ltd,S44184,2025-01-01,2028-12-30,Reference Match / Active
+Soframycin 20mg,Sanofi India Ltd,R66442,2023-08-22,2027-08-20,Reference Match / Active
+Valcivir 500 Plus,Cipla Ltd,R56562,2023-04-06,2027-04-04,Reference Match / Active
+Rozavel 10,Sun Pharmaceutical Industries Ltd,M16608,2025-06-15,2028-06-13,Reference Match / Active
+Punarnava 50mg,Himalaya Wellness Company,M83724,2023-03-27,2027-03-25,Reference Match / Active
+Dexorange 500mg,Franco-Indian Pharmaceuticals Pvt Ltd,S30582,2024-08-21,2028-08-19,Reference Match / Active
+T-Bact 50mg,GlaxoSmithKline Pharmaceuticals Ltd,H94815,2025-01-14,2028-01-13,Reference Match / Active
+Metolar XR 50,Cipla Ltd,N64493,2023-01-14,2025-01-12,Expired
+Finpecia Drops,Cipla Ltd,K21171,2024-06-28,2027-06-27,Reference Match / Active
+Nikoran 5 Forte,Torrent Pharmaceuticals Ltd,H79422,2025-05-13,2027-05-12,Reference Match / Active
+Nebicard 5 Kid,Torrent Pharmaceuticals Ltd,N77653,2026-10-29,2029-10-27,Reference Match / Active
+Repace 50,Sun Pharmaceutical Industries Ltd,DX21112,2024-11-23,2027-11-22,Reference Match / Active
+Bael 10mg,Himalaya Wellness Company,G14861,2026-09-14,2030-09-12,Reference Match / Active
+Albendazole 400 Drops,Cipla Ltd,P64959,2025-04-03,2029-04-01,Reference Match / Active
+Zapiz 0.5,Intas Pharmaceuticals Ltd,R55109,2023-01-17,2026-01-15,Expired
+Ring Guard 100mg,Reckitt Benckiser,G68482,2026-08-11,2028-08-09,Reference Match / Active
+Autrin,Pfizer Ltd,N55252,2026-08-21,2029-08-19,Reference Match / Active
+Zapiz 0.5 SR,Intas Pharmaceuticals Ltd,G26515,2025-12-01,2029-11-29,Reference Match / Active
+Aciloc 150 DS,Cadila Pharmaceuticals Ltd,R93320,2023-11-24,2025-11-22,Expired
+Ecosprin 75,USV Ltd,A41632,2024-09-14,2028-09-12,Reference Match / Active
+T-Bact 10mg,GlaxoSmithKline Pharmaceuticals Ltd,S44046,2026-07-08,2030-07-06,Reference Match / Active
+Shelcal 500,Torrent Pharmaceuticals Ltd,M68816,2024-09-02,2028-08-31,Reference Match / Active
+Febustat 40 Forte,Abbott,Z55919,2024-09-04,2027-09-03,Reference Match / Active
+Gokshura 100mg,Himalaya Wellness Company,G78113,2024-05-22,2026-05-21,Expired
+Levocet M 500mg,Hetero Drugs Ltd,S69547,2023-07-20,2025-07-18,Expired
+Guduchi Kid,Himalaya Wellness Company,DX22091,2023-05-08,2026-05-06,Expired
+Amlokind-AT Syrup,Mankind Pharma Ltd,DX58404,2026-10-18,2030-10-16,Reference Match / Active
+Valcivir 500 MD,Cipla Ltd,A86585,2025-10-18,2029-10-16,Reference Match / Active
+Losar 50,Unichem Laboratories Ltd,V64646,2023-11-30,2025-11-28,Expired
+T-Bact Syrup,GlaxoSmithKline Pharmaceuticals Ltd,H77264,2025-12-19,2027-12-18,Reference Match / Active

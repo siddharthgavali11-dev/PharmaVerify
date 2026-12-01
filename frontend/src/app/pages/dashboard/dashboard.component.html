@@ -1,0 +1,476 @@
+<div class="dashboard-page">
+  <div class="dashboard-container">
+    
+    <!-- DASHBOARD TOP HEADER -->
+    <header class="dash-header">
+      <div class="welcome-box">
+        <h1>Welcome, {{ auth.currentUser()?.fullName }}</h1>
+        <p class="user-subtitle">
+          Logged in as 
+          <span class="role-pill" [class.admin-pill]="auth.isAdmin()">
+            {{ auth.currentUser()?.role === 'ROLE_ADMIN' ? 'Regulatory Administrator' : 'Verified Clinician / User' }}
+          </span>
+          &bull; {{ auth.currentUser()?.email }}
+        </p>
+      </div>
+      <div class="header-actions">
+        @if (auth.isAdmin()) {
+          <a routerLink="/admin" class="btn btn-secondary">
+            <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="3" y="3" width="7" height="7"></rect>
+              <rect x="14" y="3" width="7" height="7"></rect>
+              <rect x="14" y="14" width="7" height="7"></rect>
+              <rect x="3" y="14" width="7" height="7"></rect>
+            </svg>
+            Admin Management
+          </a>
+        }
+        <button class="btn btn-secondary" (click)="loadUserData()">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="23 4 23 10 17 10"></polyline>
+            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+          </svg>
+          Refresh Data
+        </button>
+      </div>
+    </header>
+
+    <!-- REAL DATABASE OVERVIEW METRICS CARDS -->
+    <section class="metrics-grid">
+      <div class="metric-card">
+        <div class="metric-icon-box navy-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="20" x2="18" y2="10"></line>
+            <line x1="12" y1="20" x2="12" y2="4"></line>
+            <line x1="6" y1="20" x2="6" y2="14"></line>
+          </svg>
+        </div>
+        <div class="metric-info">
+          <span class="metric-val">{{ stats()?.totalScans ?? 0 }}</span>
+          <span class="metric-lbl">Total Scans Run</span>
+        </div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-icon-box green-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+            <polyline points="22 4 12 14.01 9 11.01"></polyline>
+          </svg>
+        </div>
+        <div class="metric-info">
+          <span class="metric-val text-green">{{ stats()?.authenticCount ?? 0 }}</span>
+          <span class="metric-lbl">Verified Authentic</span>
+        </div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-icon-box orange-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <polyline points="12 6 12 12 16 14"></polyline>
+          </svg>
+        </div>
+        <div class="metric-info">
+          <span class="metric-val text-orange">{{ stats()?.expiredCount ?? 0 }}</span>
+          <span class="metric-lbl">Expired Batches</span>
+        </div>
+      </div>
+
+      <div class="metric-card">
+        <div class="metric-icon-box red-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="7.86 2 16.14 2 22 7.86 22 16.14 16.14 22 7.86 22 2 16.14 2 7.86 7.86 2"></polygon>
+            <line x1="12" y1="8" x2="12" y2="12"></line>
+            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+          </svg>
+        </div>
+        <div class="metric-info">
+          <span class="metric-val text-red">{{ (stats()?.recalledCount ?? 0) + (stats()?.mismatchCount ?? 0) }}</span>
+          <span class="metric-lbl">Recalled / Mismatched</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN INTERACTIVE WORKSPACE CARD -->
+    <main class="workspace-card">
+      <!-- Tabs Navigation -->
+      <nav class="dash-tabs">
+        <button [class.active]="activeTab() === 'manual'" (click)="setTab('manual')">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          Direct Batch Query
+        </button>
+        <button [class.active]="activeTab() === 'history'" (click)="setTab('history')">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+            <polyline points="14 2 14 8 20 8"></polyline>
+            <line x1="16" y1="13" x2="8" y2="13"></line>
+            <line x1="16" y1="17" x2="8" y2="17"></line>
+          </svg>
+          Scan History ({{ history().length }})
+        </button>
+        <button [class.active]="activeTab() === 'samples'" (click)="setTab('samples')">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+          </svg>
+          Demo Scenarios
+        </button>
+        <a routerLink="/verify" class="dash-tab-link">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+            <circle cx="12" cy="13" r="4"></circle>
+          </svg>
+          Verify Medicine Packaging &rarr;
+        </a>
+      </nav>
+
+      <!-- Error Alert -->
+      @if (errorMessage()) {
+        <div class="alert alert-error">
+          <svg class="alert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="12"></line>
+            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+          </svg>
+          <span>{{ errorMessage() }}</span>
+        </div>
+      }
+
+      <!-- NOTICE: OCR WORKFLOW MOVED TO DEDICATED VERIFY PAGE -->
+      <div class="ocr-notice-strip">
+        <div class="ocr-notice-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+            <circle cx="12" cy="13" r="4"></circle>
+          </svg>
+        </div>
+        <div class="ocr-notice-text">
+          <strong>Packaging OCR &amp; Vision Inspection Workspace</strong>
+          <span>Packaging photo uploads, OCR entity extraction, and 2D DataMatrix barcode scanning are hosted in the dedicated verification portal.</span>
+        </div>
+        <a routerLink="/verify" class="btn btn-primary btn-sm">
+          Open Verify Medicine &rarr;
+        </a>
+      </div>
+
+      <!-- TAB 2: MANUAL BATCH QUERY -->
+      @if (activeTab() === 'manual') {
+        <div class="tab-content">
+          <div class="panel-intro">
+            <h3>Direct Regulatory Batch Verification</h3>
+            <p>Query official pharmaceutical records directly using the batch/lot code stamped on the packaging.</p>
+          </div>
+
+          <div class="manual-query-form">
+            <div class="form-row">
+              <div class="form-group half">
+                <label for="mbatch">Batch / Lot Identifier <span class="required">*</span></label>
+                <input 
+                  id="mbatch" 
+                  type="text" 
+                  [ngModel]="manualBatch()" 
+                  (ngModelChange)="manualBatch.set($event)" 
+                  placeholder="e.g. PARA2026, AMX1099, VAL7782" 
+                  class="form-control font-mono"
+                  required
+                />
+              </div>
+
+              <div class="form-group half">
+                <label for="mname">Claimed Trade Name (For Mismatch Detection)</label>
+                <input 
+                  id="mname" 
+                  type="text" 
+                  [ngModel]="manualMedicine()" 
+                  (ngModelChange)="manualMedicine.set($event)" 
+                  placeholder="e.g. Paracetamol 500mg" 
+                  class="form-control"
+                />
+              </div>
+            </div>
+
+            <button class="btn btn-primary" [disabled]="verifying()" (click)="verifyManual()">
+              @if (verifying()) {
+                <span class="spinner"></span> Checking Registry...
+              } @else {
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <span>Verify Batch in Registry</span>
+              }
+            </button>
+          </div>
+        </div>
+      }
+
+      <!-- TAB 3: 1-CLICK DEMO SCENARIOS -->
+      @if (activeTab() === 'samples') {
+        <div class="tab-content">
+          <div class="panel-intro">
+            <h3>Demonstration Regulatory Scenarios</h3>
+            <p>Click any scenario to test each regulatory verification state against official batch records:</p>
+          </div>
+
+          <div class="samples-grid">
+            <div class="sample-card authentic-sample" (click)="runSample('PARA2026', 'Paracetamol 500mg')">
+              <div class="sample-badge badge-genuine">GENUINE ACTIVE</div>
+              <h4>Paracetamol 500mg</h4>
+              <p>Batch <strong>PARA2026</strong> &bull; Valid shelf life through 2028.</p>
+              <button class="btn btn-sm btn-secondary">Test Scenario</button>
+            </div>
+
+            <div class="sample-card expired-sample" (click)="runSample('AMX1099', 'Amoxicillin 250mg')">
+              <div class="sample-badge badge-expired">EXPIRED BATCH</div>
+              <h4>Amoxicillin 250mg</h4>
+              <p>Batch <strong>AMX1099</strong> &bull; Expired in May 2024.</p>
+              <button class="btn btn-sm btn-secondary">Test Scenario</button>
+            </div>
+
+            <div class="sample-card recalled-sample" (click)="runSample('VAL7782', 'Valsartan 80mg')">
+              <div class="sample-badge badge-recalled">RECALLED NOTICE</div>
+              <h4>Valsartan 80mg</h4>
+              <p>Batch <strong>VAL7782</strong> &bull; Recalled due to chemical impurity.</p>
+              <button class="btn btn-sm btn-secondary">Test Scenario</button>
+            </div>
+
+            <div class="sample-card mismatch-sample" (click)="runSample('PARA2026', 'Counterfeit Cough Syrup')">
+              <div class="sample-badge badge-mismatch">TAMPER / MISMATCH</div>
+              <h4>Swapped Packaging</h4>
+              <p>Batch <strong>PARA2026</strong> claimed as unauthorized liquid syrup.</p>
+              <button class="btn btn-sm btn-secondary">Test Scenario</button>
+            </div>
+
+            <div class="sample-card unknown-sample" (click)="runSample('UNKNOWN-9999', 'Fake Cold Cure')">
+              <div class="sample-badge badge-unknown">UNREGISTERED</div>
+              <h4>Unregistered Code</h4>
+              <p>Batch <strong>UNKNOWN-9999</strong> &bull; Non-existent in registry.</p>
+              <button class="btn btn-sm btn-secondary">Test Scenario</button>
+            </div>
+          </div>
+        </div>
+      }
+
+      <!-- TAB 4: SCAN HISTORY TABLE -->
+      @if (activeTab() === 'history') {
+        <div class="tab-content">
+          <div class="panel-intro">
+            <h3>Personal Verification Audit History</h3>
+            <p>Chronological verification log saved securely, accessible only by your user account:</p>
+          </div>
+
+          @if (history().length === 0) {
+            <div class="empty-state">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+              </svg>
+              <h4>No scans recorded yet</h4>
+              <p>Scan a medicine packaging image or query a batch above to generate persistent verification records.</p>
+            </div>
+          } @else {
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Scan ID</th>
+                    <th>Scanned At</th>
+                    <th>Medicine</th>
+                    <th>Batch</th>
+                    <th>Safety Status</th>
+                    <th>Engine</th>
+                    <th>Actions</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  @for (record of history(); track record.id) {
+                    <tr>
+                      <td class="font-mono">#{{ record.id }}</td>
+                      <td>{{ record.scannedAt | date:'medium' }}</td>
+                      <td><strong>{{ record.medicineName }}</strong></td>
+                      <td><span class="font-mono tag-batch">{{ record.batchNumber }}</span></td>
+                      <td>
+                        <span class="status-pill status-{{ record.status }}">
+                          {{ record.status }}
+                        </span>
+                      </td>
+                      <td class="text-muted text-sm">{{ record.ocrEngine || 'Manual Registry' }}</td>
+                      <td>
+                        <button class="btn btn-sm btn-secondary" (click)="viewScanDetail(record)">
+                          View Report
+                        </button>
+                      </td>
+                    </tr>
+                  }
+                </tbody>
+              </table>
+            </div>
+          }
+        </div>
+      }
+
+      <!-- AUTHORITATIVE VERIFICATION RESULT BANNER -->
+      @if (verificationResult(); as res) {
+        <section class="result-banner result-{{ res.status }}">
+          <div class="result-banner-header">
+            <div class="result-badge-large">
+              @if (res.status === 'GENUINE_VALID') {
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <polyline points="9 12 11 14 15 10"></polyline>
+                </svg>
+              } @else {
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <line x1="12" y1="8" x2="12" y2="12"></line>
+                  <line x1="12" y1="16" x2="12.01" y2="16"></line>
+                </svg>
+              }
+              <span>{{ res.status }}</span>
+            </div>
+            <h2 class="result-headline">{{ res.headline }}</h2>
+            <p class="result-details">{{ res.details }}</p>
+          </div>
+
+          @if (res.warning) {
+            <div class="result-warning-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                <line x1="12" y1="9" x2="12" y2="13"></line>
+                <line x1="12" y1="17" x2="12.01" y2="17"></line>
+              </svg>
+              <div>
+                <strong>Clinical Warning:</strong> {{ res.warning }}
+              </div>
+            </div>
+          }
+
+          <!-- Verified Medicine Record Details -->
+          <div class="result-record-grid">
+            <div class="record-item">
+              <span class="record-lbl">Medicine Trade Name</span>
+              <span class="record-val">{{ res.medicineName || 'N/A' }}</span>
+            </div>
+            <div class="record-item">
+              <span class="record-lbl">Authorized Manufacturer</span>
+              <span class="record-val">{{ res.manufacturer || 'Unregistered' }}</span>
+            </div>
+            <div class="record-item">
+              <span class="record-lbl">Batch / Lot Code</span>
+              <span class="record-val font-mono">{{ res.batchNumber }}</span>
+            </div>
+            <div class="record-item">
+              <span class="record-lbl">Shelf-Life Expiry</span>
+              <span class="record-val">{{ res.expiryDate ? (res.expiryDate | date:'mediumDate') : 'Unspecified' }}</span>
+            </div>
+          </div>
+
+          <div class="result-disclaimer">
+            <p>{{ res.disclaimer }}</p>
+          </div>
+
+          <div class="result-action-bar">
+            <button class="btn btn-secondary" (click)="clearScan()">
+              Scan Another Package
+            </button>
+            <button class="btn btn-danger" (click)="openReportModal(res.batchNumber, res.medicineName)">
+              Report Suspicious Medicine to Regulators
+            </button>
+          </div>
+        </section>
+      }
+    </main>
+
+    <!-- SUSPICIOUS REPORT MODAL -->
+    @if (showReportModal()) {
+      <div class="modal-backdrop" (click)="closeReportModal()">
+        <div class="modal-window" (click)="$event.stopPropagation()">
+          <div class="modal-header">
+            <h3>Report Suspicious / Counterfeit Medicine</h3>
+            <button class="btn-close" (click)="closeReportModal()">&times;</button>
+          </div>
+
+          <div class="modal-body">
+            @if (reportSuccessMessage()) {
+              <div class="alert alert-success">
+                {{ reportSuccessMessage() }}
+              </div>
+            } @else {
+              <div class="form-group">
+                <label>Batch / Lot Code</label>
+                <input type="text" [(ngModel)]="reportBatch" class="form-control font-mono" />
+              </div>
+              <div class="form-group">
+                <label>Medicine Name</label>
+                <input type="text" [(ngModel)]="reportMedicine" class="form-control" />
+              </div>
+              <div class="form-group">
+                <label>Pharmacy Name or Purchase Location</label>
+                <input type="text" [(ngModel)]="reportLocation" placeholder="e.g. City Care Pharmacy, 4th Avenue" class="form-control" />
+              </div>
+              <div class="form-group">
+                <label>Observation / Suspected Defect</label>
+                <textarea [(ngModel)]="reportDescription" rows="3" class="form-control" placeholder="Describe suspicious packaging, altered lot code, or discoloration..."></textarea>
+              </div>
+            }
+          </div>
+
+          <div class="modal-footer">
+            <button class="btn btn-secondary" (click)="closeReportModal()">Cancel</button>
+            <button class="btn btn-danger" [disabled]="submittingReport()" (click)="submitReport()">
+              @if (submittingReport()) {
+                <span class="spinner"></span> Transmitting...
+              } @else {
+                <span>Submit to Health Authorities</span>
+              }
+            </button>
+          </div>
+        </div>
+      </div>
+    }
+
+    <!-- DETAIL SCAN REPORT MODAL -->
+    @if (selectedScanDetail(); as rec) {
+      <div class="modal-backdrop" (click)="closeScanDetail()">
+        <div class="modal-window" (click)="$event.stopPropagation()">
+          <div class="modal-header">
+            <h3>Verification Audit Report #{{ rec.id }}</h3>
+            <button class="btn-close" (click)="closeScanDetail()">&times;</button>
+          </div>
+          <div class="modal-body">
+            <div class="audit-summary-pill status-{{ rec.status }}">
+              {{ rec.status }} &bull; {{ rec.authentic ? 'AUTHENTIC' : 'NON-AUTHENTIC' }}
+            </div>
+            <h4>{{ rec.headline }}</h4>
+            <p>{{ rec.details }}</p>
+
+            <div class="audit-detail-grid">
+              <div><strong>Medicine:</strong> {{ rec.medicineName }}</div>
+              <div><strong>Batch:</strong> <span class="font-mono">{{ rec.batchNumber }}</span></div>
+              <div><strong>Manufacturer:</strong> {{ rec.manufacturer || 'N/A' }}</div>
+              <div><strong>Expiry Date:</strong> {{ rec.expiryDate || 'N/A' }}</div>
+              <div><strong>OCR Engine:</strong> {{ rec.ocrEngine || 'Manual Registry Lookup' }}</div>
+              <div><strong>OCR Confidence:</strong> {{ rec.ocrConfidence ? ((rec.ocrConfidence * 100).toFixed(0) + '%') : 'N/A' }}</div>
+              <div><strong>Timestamp:</strong> {{ rec.scannedAt | date:'medium' }}</div>
+            </div>
+
+            @if (rec.rawOcrText) {
+              <div class="raw-text-box">
+                <label>Raw OCR Output Text:</label>
+                <pre>{{ rec.rawOcrText }}</pre>
+              </div>
+            }
+          </div>
+          <div class="modal-footer">
+            <button class="btn btn-secondary" (click)="closeScanDetail()">Close Report</button>
+          </div>
+        </div>
+      </div>
+    }
+
+  </div>
+</div>

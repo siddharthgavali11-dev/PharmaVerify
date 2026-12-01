@@ -1,0 +1,163 @@
+<div class="contact-page">
+  <header class="contact-hero text-center">
+    <div class="contact-container">
+      <div class="contact-badge">
+        <span>Support &amp; Pharmacovigilance Helpdesk</span>
+      </div>
+      <h1>Contact PharmaVerify Compliance Support</h1>
+      <p class="subtitle">
+        Have questions regarding batch registration, suspect counterfeit distribution, or pharmacy integration? Our clinical compliance team is available 24/7.
+      </p>
+    </div>
+  </header>
+
+  <div class="contact-container main-grid">
+    <!-- Contact Info Cards -->
+    <div class="info-sidebar">
+      <div class="info-card">
+        <div class="icon-circle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
+          </svg>
+        </div>
+        <h4>Emergency Counterfeit Hotline</h4>
+        <p>Immediate reporting of adulterated batches, packaging discrepancies, and suspected illegal drug shipments.</p>
+        <span class="contact-detail font-mono font-bold">+1 (800) 555-PHARMA</span>
+        <span class="hours">Toll-free &bull; 24 Hours / 7 Days</span>
+      </div>
+
+      <div class="info-card">
+        <div class="icon-circle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+            <polyline points="22,6 12,13 2,6"></polyline>
+          </svg>
+        </div>
+        <h4>Regulatory Compliance Office</h4>
+        <p>Manufacturer registry integration, authorized distribution queries, and batch certification validation.</p>
+        <span class="contact-detail font-mono">compliance&#64;pharmaverify.org</span>
+        <span class="hours">Mon - Fri &bull; 08:00 - 18:00 UTC</span>
+      </div>
+
+      <div class="info-card">
+        <div class="icon-circle">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+        </div>
+        <h4>Global Pharmacovigilance Centre</h4>
+        <p>450 Health Sciences Parkway, Suite 800<br>Life Sciences Technology Campus<br>Boston, MA 02115, USA</p>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <div class="form-card">
+      <h3>Submit an Inquiry or Compliance Notice</h3>
+      <p class="form-desc">
+        Complete the form below and an assigned regulatory officer will review your submission and respond within 24 hours.
+      </p>
+
+      @if (successMessage()) {
+        <div class="alert alert-success">
+          <svg class="alert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+          <span>{{ successMessage() }}</span>
+        </div>
+      }
+
+      @if (errorMessage()) {
+        <div class="alert alert-error">
+          <span>{{ errorMessage() }}</span>
+        </div>
+      }
+
+      <form (submit)="sendMessage(); $event.preventDefault()">
+        <div class="form-row">
+          <div class="form-group half">
+            <label for="cName">Full Name <span class="required">*</span></label>
+            <input 
+              id="cName" 
+              type="text" 
+              [ngModel]="fullName()" 
+              (ngModelChange)="fullName.set($event)" 
+              name="fullName" 
+              placeholder="e.g. Dr. Sarah Jenkins" 
+              class="form-control" 
+              required 
+            />
+          </div>
+
+          <div class="form-group half">
+            <label for="cEmail">Email Address <span class="required">*</span></label>
+            <input 
+              id="cEmail" 
+              type="email" 
+              [ngModel]="email()" 
+              (ngModelChange)="email.set($event)" 
+              name="email" 
+              placeholder="s.jenkins@hospital.org" 
+              class="form-control" 
+              required 
+            />
+          </div>
+        </div>
+
+        <div class="form-row">
+          <div class="form-group half">
+            <label for="cOrg">Hospital / Pharmacy / Organization</label>
+            <input 
+              id="cOrg" 
+              type="text" 
+              [ngModel]="organization()" 
+              (ngModelChange)="organization.set($event)" 
+              name="organization" 
+              placeholder="e.g. Memorial General Hospital" 
+              class="form-control" 
+            />
+          </div>
+
+          <div class="form-group half">
+            <label for="cSub">Inquiry Topic</label>
+            <select 
+              id="cSub" 
+              [ngModel]="subject()" 
+              (ngModelChange)="subject.set($event)" 
+              name="subject" 
+              class="form-control"
+            >
+              <option value="general">General Verification Support</option>
+              <option value="counterfeit">Report Counterfeit / Suspicious Packaging</option>
+              <option value="manufacturer">Pharmaceutical Manufacturer Registration</option>
+              <option value="api">Hospital Dispensing System Integration</option>
+              <option value="audit">Clinical Compliance &amp; Inspection Audit</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="cMsg">Message Inquiry Details <span class="required">*</span></label>
+          <textarea 
+            id="cMsg" 
+            rows="5" 
+            [ngModel]="message()" 
+            (ngModelChange)="message.set($event)" 
+            name="message" 
+            placeholder="Please detail your inquiry, including relevant medicine name, batch number, or regulatory filing if applicable..." 
+            class="form-control" 
+            required
+          ></textarea>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg" [disabled]="submitting()">
+          @if (submitting()) {
+            <span class="spinner"></span> Transmitting Inquiry...
+          } @else {
+            <span>Send Secure Inquiry</span>
+          }
+        </button>
+      </form>
+    </div>
+  </div>
+</div>

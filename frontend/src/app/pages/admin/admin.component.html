@@ -1,0 +1,397 @@
+<div class="admin-page">
+  <div class="admin-container">
+
+    <!-- ADMIN HEADER -->
+    <header class="admin-header">
+      <div>
+        <div class="admin-badge">
+          <svg class="badge-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+          </svg>
+          <span>Regulatory Control Console</span>
+        </div>
+        <h1>Medicine Catalogue &amp; Compliance Management</h1>
+        <p class="admin-subtitle">Maintain authoritative pharmaceutical reference data, manage recall orders, and investigate user counterfeit reports.</p>
+      </div>
+      <div class="header-actions">
+        <a routerLink="/dashboard" class="btn btn-secondary">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="19" y1="12" x2="5" y2="12"></line>
+            <polyline points="12 19 5 12 12 5"></polyline>
+          </svg>
+          Back to Dashboard
+        </a>
+        <button class="btn btn-primary" (click)="refreshAll()">
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="23 4 23 10 17 10"></polyline>
+            <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+          </svg>
+          Refresh Console
+        </button>
+      </div>
+    </header>
+
+    <!-- ADMIN OVERVIEW STATS -->
+    <section class="admin-stats-grid">
+      <div class="admin-stat-card">
+        <div class="stat-icon-box navy-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"></path>
+          </svg>
+        </div>
+        <div class="stat-info">
+          <span class="stat-val">{{ stats()?.totalMedicines ?? medicines().length }}</span>
+          <span class="stat-lbl">Catalogued Medicines</span>
+        </div>
+      </div>
+
+      <div class="admin-stat-card">
+        <div class="stat-icon-box green-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
+            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
+          </svg>
+        </div>
+        <div class="stat-info">
+          <span class="stat-val">{{ stats()?.totalBatches ?? getAllBatches().length }}</span>
+          <span class="stat-lbl">Registered Batch Lots</span>
+        </div>
+      </div>
+
+      <div class="admin-stat-card">
+        <div class="stat-icon-box primary-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <line x1="18" y1="20" x2="18" y2="10"></line>
+            <line x1="12" y1="20" x2="12" y2="4"></line>
+            <line x1="6" y1="20" x2="6" y2="14"></line>
+          </svg>
+        </div>
+        <div class="stat-info">
+          <span class="stat-val">{{ stats()?.totalScans ?? 0 }}</span>
+          <span class="stat-lbl">Global Audits Run</span>
+        </div>
+      </div>
+
+      <div class="admin-stat-card stat-alert">
+        <div class="stat-icon-box red-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="12" y1="8" x2="12" y2="12"></line>
+            <line x1="12" y1="16" x2="12.01" y2="16"></line>
+          </svg>
+        </div>
+        <div class="stat-info">
+          <span class="stat-val text-red">{{ stats()?.pendingReports ?? 0 }}</span>
+          <span class="stat-lbl">Pending User Reports</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ALERTS -->
+    @if (message()) {
+      <div class="alert alert-success">{{ message() }}</div>
+    }
+    @if (errorMessage()) {
+      <div class="alert alert-error">{{ errorMessage() }}</div>
+    }
+
+    <!-- MAIN ADMIN CARD -->
+    <main class="admin-card">
+      <nav class="admin-tabs">
+        <button [class.active]="activeTab() === 'medicines'" (click)="setTab('medicines')">
+          Medicine Catalogue ({{ medicines().length }})
+        </button>
+        <button [class.active]="activeTab() === 'batches'" (click)="setTab('batches')">
+          Batch Reference &amp; Recalls ({{ getAllBatches().length }})
+        </button>
+        <button [class.active]="activeTab() === 'reports'" (click)="setTab('reports')">
+          Suspicious User Reports ({{ reports().length }})
+        </button>
+      </nav>
+
+      <!-- TAB 1: MEDICINE CATALOGUE -->
+      @if (activeTab() === 'medicines') {
+        <div class="tab-pane">
+          <div class="pane-split">
+            <!-- Left: Catalogue Table -->
+            <div class="table-pane">
+              <h4>Authoritative Medicine Repository</h4>
+              <div class="table-responsive">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Medicine Name</th>
+                      <th>Generic Ingredient</th>
+                      <th>Manufacturer</th>
+                      <th>Dosage</th>
+                      <th>Data Source</th>
+                      <th>Last Updated</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    @for (med of medicines(); track med.id) {
+                      <tr>
+                        <td><strong>{{ med.name }}</strong></td>
+                        <td>{{ med.genericName || 'N/A' }}</td>
+                        <td>{{ med.manufacturer }}</td>
+                        <td>{{ med.dosageForm }} ({{ med.strength }})</td>
+                        <td><span class="source-tag">{{ med.dataSource }}</span></td>
+                        <td class="text-muted">{{ med.lastUpdated | date:'shortDate' }}</td>
+                      </tr>
+                    }
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Right: Add Medicine Form -->
+            <div class="form-pane">
+              <h4>Register New Medicine</h4>
+              <form (ngSubmit)="createMedicine()" class="admin-form">
+                <div class="form-group">
+                  <label>Brand / Title <span class="required">*</span></label>
+                  <input type="text" [ngModel]="newMedName()" (ngModelChange)="newMedName.set($event)" name="nmName" placeholder="e.g. Ciprofloxacin 500mg" class="form-control" required />
+                </div>
+
+                <div class="form-group">
+                  <label>Active Generic Ingredient</label>
+                  <input type="text" [ngModel]="newMedGeneric()" (ngModelChange)="newMedGeneric.set($event)" name="nmGen" placeholder="e.g. Ciprofloxacin Hydrochloride" class="form-control" />
+                </div>
+
+                <div class="form-group">
+                  <label>Authorized Manufacturer <span class="required">*</span></label>
+                  <input type="text" [ngModel]="newMedManufacturer()" (ngModelChange)="newMedManufacturer.set($event)" name="nmMan" placeholder="e.g. MediHealth Corp" class="form-control" required />
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group half">
+                    <label>Dosage Form</label>
+                    <input type="text" [ngModel]="newMedDosage()" (ngModelChange)="newMedDosage.set($event)" name="nmDos" class="form-control" />
+                  </div>
+                  <div class="form-group half">
+                    <label>Strength</label>
+                    <input type="text" [ngModel]="newMedStrength()" (ngModelChange)="newMedStrength.set($event)" name="nmStr" class="form-control" />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label>Registration Number</label>
+                  <input type="text" [ngModel]="newMedRegNum()" (ngModelChange)="newMedRegNum.set($event)" name="nmReg" placeholder="e.g. REG-IN-2026-8801" class="form-control font-mono" />
+                </div>
+
+                <div class="form-group">
+                  <label>Data Source Tag</label>
+                  <input type="text" [ngModel]="newMedSource()" (ngModelChange)="newMedSource.set($event)" name="nmSrc" class="form-control" />
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Add to Official Catalogue</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      }
+
+      <!-- TAB 2: BATCH REFERENCE & RECALLS -->
+      @if (activeTab() === 'batches') {
+        <div class="tab-pane">
+          <div class="pane-split">
+            <!-- Left: Batch Table -->
+            <div class="table-pane">
+              <h4>Active Batch Reference Records</h4>
+              <div class="table-responsive">
+                <table class="data-table">
+                  <thead>
+                    <tr>
+                      <th>Batch Code</th>
+                      <th>Medicine Title</th>
+                      <th>Mfg Date</th>
+                      <th>Expiry Date</th>
+                      <th>Recall Status</th>
+                      <th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    @for (item of getAllBatches(); track item.batch.id) {
+                      <tr>
+                        <td class="font-mono"><strong>{{ item.batch.batchNumber }}</strong></td>
+                        <td>{{ item.medName }}</td>
+                        <td>{{ item.batch.manufacturingDate }}</td>
+                        <td>{{ item.batch.expiryDate }}</td>
+                        <td>
+                          @if (item.batch.recalled) {
+                            <span class="badge badge-red">RECALLED</span>
+                          } @else {
+                            <span class="badge badge-green">ACTIVE</span>
+                          }
+                        </td>
+                        <td>
+                          @if (item.batch.recalled) {
+                            <button class="btn btn-sm btn-secondary" (click)="liftRecall(item.batch.id)">
+                              Lift Recall
+                            </button>
+                          } @else {
+                            <button class="btn btn-sm btn-danger" (click)="openRecallModal(item.batch.id)">
+                              Issue Recall
+                            </button>
+                          }
+                        </td>
+                      </tr>
+                    }
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Right: Add Batch Form -->
+            <div class="form-pane">
+              <h4>Register New Batch Lot</h4>
+              <form (ngSubmit)="createBatch()" class="admin-form">
+                <div class="form-group">
+                  <label>Target Medicine <span class="required">*</span></label>
+                  <select [ngModel]="selectedMedId()" (ngModelChange)="selectedMedId.set($event)" name="selMed" class="form-control" required>
+                    @for (med of medicines(); track med.id) {
+                      <option [value]="med.id">{{ med.name }} ({{ med.manufacturer }})</option>
+                    }
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label>Batch / Lot Code <span class="required">*</span></label>
+                  <input type="text" [ngModel]="newBatchNumber()" (ngModelChange)="newBatchNumber.set($event)" name="nbBatch" placeholder="e.g. CIPRO2026" class="form-control font-mono" required />
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group half">
+                    <label>Manufacturing Date</label>
+                    <input type="date" [ngModel]="newBatchMfg()" (ngModelChange)="newBatchMfg.set($event)" name="nbMfg" class="form-control" required />
+                  </div>
+                  <div class="form-group half">
+                    <label>Expiration Date</label>
+                    <input type="date" [ngModel]="newBatchExp()" (ngModelChange)="newBatchExp.set($event)" name="nbExp" class="form-control" required />
+                  </div>
+                </div>
+
+                <div class="form-group">
+                  <label>Data Source Tag</label>
+                  <input type="text" [ngModel]="newBatchSource()" (ngModelChange)="newBatchSource.set($event)" name="nbSrc" class="form-control" />
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">Register Batch in Registry</button>
+              </form>
+            </div>
+          </div>
+        </div>
+      }
+
+      <!-- TAB 3: SUSPICIOUS REPORTS REVIEW -->
+      @if (activeTab() === 'reports') {
+        <div class="tab-pane">
+          <h4>User-Submitted Suspicious Medicine Reports</h4>
+          <p class="tab-subtitle">Forensic reports submitted by clinicians and consumers regarding suspected counterfeit or tampered medicines.</p>
+
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th>Report Date</th>
+                  <th>Medicine</th>
+                  <th>Batch</th>
+                  <th>Purchase Location</th>
+                  <th>Reported Issue</th>
+                  <th>Current Status</th>
+                  <th>Inspector Notes</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody>
+                @for (report of reports(); track report.id) {
+                  <tr>
+                    <td class="text-muted">{{ report.reportedAt | date:'medium' }}</td>
+                    <td><strong>{{ report.medicineName }}</strong></td>
+                    <td class="font-mono">{{ report.batchNumber }}</td>
+                    <td>{{ report.purchaseLocation || 'N/A' }}</td>
+                    <td class="report-desc">{{ report.issueDescription }}</td>
+                    <td>
+                      <span class="report-status-badge" [attr.data-status]="report.status">
+                        {{ report.status }}
+                      </span>
+                    </td>
+                    <td class="text-muted notes-cell">{{ report.adminNotes || 'None' }}</td>
+                    <td>
+                      <button class="btn btn-sm btn-primary" (click)="openReportReview(report)">
+                        Review / Action
+                      </button>
+                    </td>
+                  </tr>
+                }
+              </tbody>
+            </table>
+          </div>
+        </div>
+      }
+    </main>
+  </div>
+
+  <!-- MODAL: ISSUE RECALL -->
+  @if (showRecallModal()) {
+    <div class="modal-backdrop" (click)="showRecallModal.set(false)">
+      <div class="modal-card" (click)="$event.stopPropagation()">
+        <div class="modal-header">
+          <h3>Issue Official Regulatory Recall</h3>
+          <button class="btn-close" (click)="showRecallModal.set(false)">&times;</button>
+        </div>
+        <p class="modal-intro">
+          Issuing a recall will immediately flag this batch on all scans and clinical verifications across the platform.
+        </p>
+
+        <div class="form-group">
+          <label>Official Reason for Recall</label>
+          <textarea [(ngModel)]="recallReasonInput" rows="3" class="form-control" placeholder="Specify contaminant, laboratory defect, or regulatory violation..."></textarea>
+        </div>
+
+        <div class="modal-actions">
+          <button class="btn btn-secondary" (click)="showRecallModal.set(false)">Cancel</button>
+          <button class="btn btn-danger" (click)="confirmRecall()">Confirm Regulatory Recall</button>
+        </div>
+      </div>
+    </div>
+  }
+
+  <!-- MODAL: REPORT REVIEW -->
+  @if (selectedReport()) {
+    <div class="modal-backdrop" (click)="selectedReport.set(null)">
+      <div class="modal-card" (click)="$event.stopPropagation()">
+        <div class="modal-header">
+          <h3>Review Report #{{ selectedReport()?.id }}</h3>
+          <button class="btn-close" (click)="selectedReport.set(null)">&times;</button>
+        </div>
+
+        <div class="report-summary-box">
+          <p><strong>Medicine:</strong> {{ selectedReport()?.medicineName }} &bull; <strong>Batch:</strong> {{ selectedReport()?.batchNumber }}</p>
+          <p><strong>Location:</strong> {{ selectedReport()?.purchaseLocation }}</p>
+          <p><strong>User Narrative:</strong> {{ selectedReport()?.issueDescription }}</p>
+        </div>
+
+        <div class="form-group">
+          <label>Update Investigation Status</label>
+          <select [(ngModel)]="reportStatusInput" class="form-control">
+            <option value="PENDING_REVIEW">PENDING_REVIEW</option>
+            <option value="INVESTIGATING">INVESTIGATING</option>
+            <option value="CONFIRMED_COUNTERFEIT">CONFIRMED_COUNTERFEIT</option>
+            <option value="DISMISSED">DISMISSED</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label>Inspector / Regulatory Notes</label>
+          <textarea [(ngModel)]="reportNotesInput" rows="3" class="form-control" placeholder="Add forensic findings or next steps..."></textarea>
+        </div>
+
+        <div class="modal-actions">
+          <button class="btn btn-secondary" (click)="selectedReport.set(null)">Cancel</button>
+          <button class="btn btn-primary" (click)="saveReportReview()">Save Status</button>
+        </div>
+      </div>
+    </div>
+  }
+</div>

@@ -1,0 +1,207 @@
+<div class="app-layout" [class.admin-mode]="isAdminRoute()">
+  <!-- TOP NAVIGATION BAR (Hidden in dedicated Admin Portal) -->
+  @if (!isAdminRoute()) {
+    <header class="app-navbar">
+      <div class="nav-container">
+        <a routerLink="/" class="nav-brand" (click)="mobileMenuOpen.set(false)">
+          <div class="brand-shield-icon">
+            <svg viewBox="0 0 24 24" class="brand-svg">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="url(#shieldGrad)" />
+              <path d="M12 8v8M8 12h8" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" />
+              <defs>
+                <linearGradient id="shieldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#0284c7" />
+                  <stop offset="100%" stop-color="#0f2d54" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">Pharma<span class="brand-accent">Verify</span></span>
+            <span class="brand-tagline">Medicine Authenticity Platform</span>
+          </div>
+        </a>
+
+        <!-- Desktop Nav Links -->
+        <nav class="nav-links">
+          <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}" class="nav-link">Home</a>
+          <a href="#how-it-works" (click)="navigateToHowItWorks($event)" class="nav-link">How It Works</a>
+          @if (auth.isAuthenticated()) {
+            <a routerLink="/history" routerLinkActive="active" class="nav-link">My Scan History</a>
+          }
+          <a routerLink="/about" routerLinkActive="active" class="nav-link">About Us</a>
+          <a routerLink="/contact" routerLinkActive="active" class="nav-link">Contact Us</a>
+        </nav>
+
+        <!-- Right Side: Auth Buttons or User Account Menu -->
+        <div class="nav-actions">
+          @if (auth.isAuthenticated()) {
+            <div class="user-menu-wrapper">
+              <button class="user-menu-trigger" (click)="toggleUserMenu()" [class.active]="userMenuOpen()">
+                <div class="user-avatar-circle">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                  </svg>
+                </div>
+                <span class="user-name">{{ auth.currentUser()?.fullName }}</span>
+                <svg class="dropdown-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <polyline points="6 9 12 15 18 9"></polyline>
+                </svg>
+              </button>
+
+              @if (userMenuOpen()) {
+                <div class="user-dropdown-menu">
+                  <div class="user-dropdown-header">
+                    <strong>{{ auth.currentUser()?.fullName }}</strong>
+                    <span class="user-dropdown-email">{{ auth.currentUser()?.email }}</span>
+                    <span class="user-role-badge">{{ auth.currentUser()?.role === 'ROLE_ADMIN' ? 'Administrator' : 'Verified User' }}</span>
+                  </div>
+                  <div class="dropdown-divider"></div>
+                  <a routerLink="/verify" (click)="closeUserMenu()" class="dropdown-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                      <polyline points="9 12 11 14 15 10"></polyline>
+                    </svg>
+                    Verify Medicine
+                  </a>
+                  <a routerLink="/history" (click)="closeUserMenu()" class="dropdown-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                      <polyline points="14 2 14 8 20 8"></polyline>
+                    </svg>
+                    My Scan History
+                  </a>
+                  @if (auth.isAdmin()) {
+                    <a routerLink="/admin" (click)="closeUserMenu()" class="dropdown-item admin-item">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                      </svg>
+                      Admin Portal
+                    </a>
+                  }
+                  <div class="dropdown-divider"></div>
+                  <button class="dropdown-item logout-item" (click)="logout()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                      <polyline points="16 17 21 12 16 7"></polyline>
+                      <line x1="21" y1="12" x2="9" y2="12"></line>
+                    </svg>
+                    Logout
+                  </button>
+                </div>
+              }
+            </div>
+          } @else {
+            <div class="auth-buttons">
+              <a routerLink="/login" class="btn btn-secondary btn-sm">Sign In</a>
+              <a routerLink="/register" class="btn btn-primary btn-sm">Register</a>
+            </div>
+          }
+
+          <!-- Mobile Menu Toggle -->
+          <button class="mobile-toggle" (click)="toggleMobileMenu()" aria-label="Toggle menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <line x1="3" y1="18" x2="21" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      @if (mobileMenuOpen()) {
+        <div class="mobile-menu">
+          <a routerLink="/" (click)="mobileMenuOpen.set(false)">Home</a>
+          <a href="#how-it-works" (click)="navigateToHowItWorks($event)">How It Works</a>
+          @if (auth.isAuthenticated()) {
+            <a routerLink="/history" (click)="mobileMenuOpen.set(false)">My Scan History</a>
+          }
+          <a routerLink="/about" (click)="mobileMenuOpen.set(false)">About Us</a>
+          <a routerLink="/contact" (click)="mobileMenuOpen.set(false)">Contact Us</a>
+          @if (auth.isAuthenticated()) {
+            <div class="mobile-user-section">
+              <span class="mobile-user-name">Signed in as {{ auth.currentUser()?.fullName }}</span>
+              <a routerLink="/verify" (click)="mobileMenuOpen.set(false)" class="dropdown-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 16px; height: 16px;">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <polyline points="9 12 11 14 15 10"></polyline>
+                </svg>
+                Verify Medicine
+              </a>
+              @if (auth.isAdmin()) {
+                <a routerLink="/admin" (click)="mobileMenuOpen.set(false)" class="dropdown-item admin-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 16px; height: 16px;">
+                    <rect x="3" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="3" width="7" height="7"></rect>
+                    <rect x="14" y="14" width="7" height="7"></rect>
+                    <rect x="3" y="14" width="7" height="7"></rect>
+                  </svg>
+                  Admin Portal
+                </a>
+              }
+              <button class="btn-mobile-logout" (click)="logout()">Logout</button>
+            </div>
+          } @else {
+            <div class="mobile-auth-row">
+              <a routerLink="/login" (click)="mobileMenuOpen.set(false)" class="btn btn-secondary btn-sm">Sign In</a>
+              <a routerLink="/register" (click)="mobileMenuOpen.set(false)" class="btn btn-primary btn-sm">Register</a>
+            </div>
+          }
+        </div>
+      }
+    </header>
+  }
+
+  <!-- MAIN BODY -->
+  <main class="main-body" [class.main-admin]="isAdminRoute()">
+    <router-outlet></router-outlet>
+  </main>
+
+  <!-- FOOTER (Hidden in dedicated Admin Portal) -->
+  @if (!isAdminRoute()) {
+    <footer class="app-footer">
+      <div class="footer-container">
+        <div class="footer-brand">
+          <div class="brand-row">
+            <div class="brand-shield-icon-sm">
+              <svg viewBox="0 0 24 24" class="brand-svg-sm">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" fill="#0284c7" />
+                <path d="M12 8v8M8 12h8" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" />
+              </svg>
+            </div>
+            <strong>PharmaVerify Healthcare Platform</strong>
+          </div>
+          <p class="footer-desc">
+            AI-powered preliminary medicine screening and verification-support platform assisting clinicians, retail pharmacies, and consumers in identifying potential batch discrepancies and expired packaging.
+          </p>
+        </div>
+
+        <div class="footer-links-col">
+          <h5>Platform Navigation</h5>
+          <a routerLink="/">Home Overview</a>
+          <a href="#how-it-works" (click)="navigateToHowItWorks($event)">How It Works</a>
+          @if (auth.isAuthenticated()) {
+            <a routerLink="/history">My Scan History</a>
+          }
+          <a routerLink="/about">About Us</a>
+          <a routerLink="/contact">Contact &amp; Support</a>
+        </div>
+
+        <div class="footer-links-col">
+          <h5>Clinical &amp; Screening Advisory</h5>
+          <span class="footer-note">PharmaVerify provides preliminary screening assistance based on packaging OCR analysis and reference batch records.</span>
+          <span class="footer-note">It does not constitute official laboratory certification. Always visually inspect physical packaging, tamper-evident seals, and consult a licensed pharmacist before dispensing or consuming medication.</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 PharmaVerify Platform. AI-assisted preliminary pharmaceutical screening &amp; safety triage.</p>
+      </div>
+    </footer>
+  }
+</div>

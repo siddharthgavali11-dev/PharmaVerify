@@ -1,0 +1,550 @@
+<div class="verify-page">
+  <div class="verify-container">
+    <!-- Breadcrumb & Header -->
+    <header class="verify-header">
+      <div class="header-badge">
+        <span class="pulsing-dot"></span>
+        <span>Public Pharmaceutical Verification Portal</span>
+      </div>
+      <h1>Medicine Verification &amp; Safety Inspection</h1>
+      <p class="subtitle">
+        Authenticate medicine packaging in real time against reference database records.
+        Capture a clear photo of your medicine box, review the extracted details, or enter the batch code below.
+      </p>
+    </header>
+
+    <!-- Error Banner -->
+    @if (errorMessage()) {
+      <div class="alert alert-error">
+        <svg class="alert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="12" cy="12" r="10"></circle>
+          <line x1="12" y1="8" x2="12" y2="12"></line>
+          <line x1="12" y1="16" x2="12.01" y2="16"></line>
+        </svg>
+        <span>{{ errorMessage() }}</span>
+      </div>
+    }
+
+    <!-- WORKSPACE CARD -->
+    <main class="workspace-card">
+      <!-- Mode Tabs Navigation -->
+      <nav class="mode-tabs">
+        <button [class.active]="activeMode() === 'ocr'" (click)="setMode('ocr')">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+            <circle cx="12" cy="13" r="4"></circle>
+          </svg>
+          Packaging Photo OCR
+        </button>
+
+        <button [class.active]="activeMode() === 'manual'" (click)="setMode('manual')">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          Manual Batch Query
+        </button>
+
+        <button [class.active]="activeMode() === 'samples'" (click)="setMode('samples')">
+          <svg class="tab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polygon points="5 3 19 12 5 21 5 3"></polygon>
+          </svg>
+          Demo Reference Batches
+        </button>
+      </nav>
+
+      <!-- MODE 1: PACKAGING PHOTO OCR -->
+      @if (activeMode() === 'ocr') {
+        <div class="tab-body">
+          <div class="panel-intro">
+            <h3>Packaging Photo Inspection &amp; Field Confirmation</h3>
+            <p>Upload a clear photo of your medicine box, blister foil strip, or vial. The vision engine extracts key fields so you can confirm details before running registry verification.</p>
+          </div>
+
+          <div class="split-layout">
+            <!-- Left: Upload Zone -->
+            <div class="upload-column">
+              <div class="upload-dropzone" [class.has-preview]="previewUrl()" (click)="fileInput.click()">
+                <input #fileInput type="file" accept="image/*" (change)="onFileSelected($event)" style="display: none;" />
+
+                @if (!previewUrl()) {
+                  <div class="dropzone-empty">
+                    <div class="upload-icon-circle">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="17 8 12 3 7 8"></polyline>
+                        <line x1="12" y1="3" x2="12" y2="15"></line>
+                      </svg>
+                    </div>
+                    <h4>Click or drag medicine package photo here</h4>
+                    <p class="hint">Supports JPG, PNG, WEBP (carton sides, blister foil, or bottle labels)</p>
+                  </div>
+                } @else {
+                  <div class="dropzone-preview">
+                    <img [src]="previewUrl()" alt="Packaging preview" class="img-preview" />
+                    <p class="filename">{{ selectedFile()?.name }} ({{ ((selectedFile()?.size || 0) / 1024).toFixed(1) }} KB)</p>
+                    <span class="change-hint">Click image to select a different photo</span>
+                  </div>
+                }
+              </div>
+
+              <div class="upload-action-bar">
+                <button 
+                  class="btn btn-primary btn-compact" 
+                  [disabled]="!selectedFile() || ocrLoading()" 
+                  (click)="runOcrExtraction()"
+                >
+                  @if (ocrLoading()) {
+                    <span class="spinner"></span> Optical Processing...
+                  } @else {
+                    <svg class="btn-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon>
+                    </svg>
+                    <span>Extract Details</span>
+                  }
+                </button>
+              </div>
+            </div>
+
+            <!-- Right: Editable Review Card -->
+            <div class="review-column">
+              <h4>Review &amp; Edit Extracted Details</h4>
+              <p class="review-hint">Verify that the extracted text matches your physical medicine carton before confirming:</p>
+
+              <div class="fields-form">
+                <div class="form-group">
+                  <label for="vName">Medicine Name</label>
+                  <input 
+                    id="vName" 
+                    type="text" 
+                    [ngModel]="editableName()" 
+                    (ngModelChange)="editableName.set($event)" 
+                    placeholder="e.g. Paracetamol 500mg" 
+                    class="form-control"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="vMfg">Manufacturer Name</label>
+                  <input 
+                    id="vMfg" 
+                    type="text" 
+                    [ngModel]="editableManufacturer()" 
+                    (ngModelChange)="editableManufacturer.set($event)" 
+                    placeholder="e.g. Cipla Ltd / Sun Pharma" 
+                    class="form-control"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="vBatch">Batch / Lot Number <span class="required">*</span></label>
+                  <input 
+                    id="vBatch" 
+                    type="text" 
+                    [ngModel]="editableBatch()" 
+                    (ngModelChange)="editableBatch.set($event)" 
+                    placeholder="e.g. PARA2026" 
+                    class="form-control font-mono font-bold"
+                    required
+                  />
+                </div>
+
+                <div class="form-row">
+                  <div class="form-group half">
+                    <div class="label-with-badge">
+                      <label for="vMfgDate">Manufacturing Date</label>
+                      @if (ocrExtracted()) {
+                        @if (mfgStatus() === 'CONFIDENT') {
+                          <span class="badge-conf badge-conf-good">Detected ({{ ((mfgConfidence() || 0) * 100).toFixed(0) }}%)</span>
+                        } @else if (mfgStatus() === 'UNCLEAR') {
+                          <span class="badge-conf badge-conf-warn">Unclear</span>
+                        } @else {
+                          <span class="badge-conf badge-conf-missing">Not detected</span>
+                        }
+                      }
+                    </div>
+                    <input 
+                      id="vMfgDate" 
+                      type="text" 
+                      [ngModel]="editableMfg()" 
+                      (ngModelChange)="editableMfg.set($event)" 
+                      [placeholder]="ocrExtracted() && !editableMfg() ? 'Not detected – Please enter manually' : 'e.g. 01/2024'" 
+                      [class.input-missing]="ocrExtracted() && !editableMfg()"
+                      class="form-control"
+                    />
+                    @if (ocrExtracted() && !editableMfg()) {
+                      <small class="field-hint-missing">Not detected – Please enter manually</small>
+                    }
+                  </div>
+
+                  <div class="form-group half">
+                    <div class="label-with-badge">
+                      <label for="vExpDate">Expiry Date</label>
+                      @if (ocrExtracted()) {
+                        @if (expStatus() === 'CONFIDENT') {
+                          <span class="badge-conf badge-conf-good">Detected ({{ ((expConfidence() || 0) * 100).toFixed(0) }}%)</span>
+                        } @else if (expStatus() === 'UNCLEAR') {
+                          <span class="badge-conf badge-conf-warn">Unclear</span>
+                        } @else {
+                          <span class="badge-conf badge-conf-missing">Not detected</span>
+                        }
+                      }
+                    </div>
+                    <input 
+                      id="vExpDate" 
+                      type="text" 
+                      [ngModel]="editableExpiry()" 
+                      (ngModelChange)="editableExpiry.set($event)" 
+                      [placeholder]="ocrExtracted() && !editableExpiry() ? 'Not detected – Please enter manually' : 'e.g. 12/2028'" 
+                      [class.input-missing]="ocrExtracted() && !editableExpiry()"
+                      class="form-control"
+                    />
+                    @if (ocrExtracted() && !editableExpiry()) {
+                      <small class="field-hint-missing">Not detected – Please enter manually</small>
+                    }
+                  </div>
+                </div>
+
+                @if (dateValidationMsg()) {
+                  <div class="alert alert-warning date-alert">
+                    <svg class="alert-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                      <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                      <line x1="12" y1="9" x2="12" y2="13"></line>
+                      <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                    </svg>
+                    <span>{{ dateValidationMsg() }}</span>
+                  </div>
+                }
+
+                @if (ocrExtracted()) {
+                  <div class="meta-strip">
+                    <span><strong>Analysis Engine:</strong> {{ ocrEngine() }}</span>
+                    <span><strong>Overall Visual Match:</strong> {{ (ocrConfidence() * 100).toFixed(0) }}%</span>
+                  </div>
+                }
+
+                <div class="submit-action-row">
+                  <button 
+                    class="btn btn-success btn-compact" 
+                    [disabled]="!editableBatch() || verifying()" 
+                    (click)="verifyEditedFields()"
+                  >
+                    @if (verifying()) {
+                      <span class="spinner"></span> Verifying...
+                    } @else {
+                      <svg class="btn-icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                        <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                        <polyline points="9 12 11 14 15 10"></polyline>
+                      </svg>
+                      <span>Verify Medicine</span>
+                    }
+                  </button>
+
+                  <button class="btn btn-secondary btn-compact" (click)="clearAll()">
+                    Reset Form
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      }
+
+      <!-- MODE 2: MANUAL BATCH QUERY -->
+      @if (activeMode() === 'manual') {
+        <div class="tab-body">
+          <div class="panel-intro">
+            <h3>Direct Registry Batch Code Search</h3>
+            <p>If packaging is worn or text is faded, enter the alphanumeric lot code stamped on the carton flap or blister edge.</p>
+          </div>
+
+          <div class="manual-form-container">
+            <div class="form-row">
+              <div class="form-group half">
+                <label for="mBatch">Pharmaceutical Batch / Lot Number <span class="required">*</span></label>
+                <input 
+                  id="mBatch" 
+                  type="text" 
+                  [ngModel]="manualBatch()" 
+                  (ngModelChange)="manualBatch.set($event)" 
+                  placeholder="e.g. PARA2026" 
+                  class="form-control font-mono font-bold"
+                  required
+                />
+              </div>
+
+              <div class="form-group half">
+                <label for="mMedicine">Claimed Medicine Title (Optional)</label>
+                <input 
+                  id="mMedicine" 
+                  type="text" 
+                  [ngModel]="manualMedicine()" 
+                  (ngModelChange)="manualMedicine.set($event)" 
+                  placeholder="e.g. Paracetamol 500mg" 
+                  class="form-control"
+                />
+              </div>
+            </div>
+
+            <div class="action-btn-row">
+              <button 
+                class="btn btn-primary btn-lg" 
+                [disabled]="!manualBatch() || verifying()" 
+                (click)="verifyManual()"
+              >
+                @if (verifying()) {
+                  <span class="spinner"></span> Querying National Registry...
+                } @else {
+                  <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                  </svg>
+                  <span>Query Batch Registry</span>
+                }
+              </button>
+
+              <button class="btn btn-secondary" (click)="clearAll()">Clear</button>
+            </div>
+          </div>
+        </div>
+      }
+
+      <!-- MODE 4: DEMO REFERENCE SAMPLES -->
+      @if (activeMode() === 'samples') {
+        <div class="tab-body">
+          <div class="panel-intro">
+            <h3>Package Photograph Demonstration Scenarios</h3>
+            <p>1-Click demonstration scenarios corresponding to actual packaging photographs inspected for presentation mode:</p>
+          </div>
+
+          <div class="samples-grid">
+            <!-- 1. Pantosec (GREEN) -->
+            <div class="sample-card sample-genuine" (click)="runSample('PST260613', 'Pantosec')">
+              <div class="sample-top">
+                <span class="badge-status-pill genuine-pill">Reference Match &bull; Active</span>
+                <h4>Pantosec (Cipla)</h4>
+              </div>
+              <p class="sample-desc">Physical Package photo: Batch PST260613 matches authorized manufacturer records and active shelf-life.</p>
+              <div class="sample-footer">
+                <span class="font-mono font-bold">PST260613</span>
+                <span class="sample-btn-txt">Test Scenario &rarr;</span>
+              </div>
+            </div>
+
+            <!-- 2. O2 (GREEN) -->
+            <div class="sample-card sample-genuine" (click)="runSample('E41488', 'O2')">
+              <div class="sample-top">
+                <span class="badge-status-pill genuine-pill">Reference Match &bull; Active</span>
+                <h4>O2 Tablets (Medley)</h4>
+              </div>
+              <p class="sample-desc">Physical Package photo: Batch E41488 verified authentic, valid expiry through September 2028.</p>
+              <div class="sample-footer">
+                <span class="font-mono font-bold">E41488</span>
+                <span class="sample-btn-txt">Test Scenario &rarr;</span>
+              </div>
+            </div>
+
+            <!-- 3. LOX - 2% Jelly (ORANGE) -->
+            <div class="sample-card sample-recalled" (click)="runSample('S927', 'LOX - 2% Jelly')">
+              <div class="sample-top">
+                <span class="badge-status-pill recalled-pill">NSQ / Recall Alert</span>
+                <h4>LOX - 2% Jelly (Neon)</h4>
+              </div>
+              <p class="sample-desc">Physical Package photo: Batch S927 flagged for Not of Standard Quality (NSQ) viscosity defect.</p>
+              <div class="sample-footer">
+                <span class="font-mono font-bold">S927</span>
+                <span class="sample-btn-txt">Test Scenario &rarr;</span>
+              </div>
+            </div>
+
+            <!-- 4. Sobisis 500mg (RED) -->
+            <div class="sample-card sample-spurious" (click)="runSample('D2250985', 'Sobisis 500mg')">
+              <div class="sample-top">
+                <span class="badge-status-pill spurious-pill">Counterfeit Risk (Spurious)</span>
+                <h4>Sobisis 500mg (La Renon)</h4>
+              </div>
+              <p class="sample-desc">Physical Package photo: Batch D2250985 flagged for packaging anomaly / purported manufacturer disavowed.</p>
+              <div class="sample-footer">
+                <span class="font-mono font-bold">D2250985</span>
+                <span class="sample-btn-txt">Test Scenario &rarr;</span>
+              </div>
+            </div>
+
+            <!-- 5. Evion 200 (EXPIRED) -->
+            <div class="sample-card sample-expired" (click)="runSample('6017C599', 'Evion 200')">
+              <div class="sample-top">
+                <span class="badge-status-pill expired-pill">Expired Shelf-Life</span>
+                <h4>Evion 200 (P&amp;G Health)</h4>
+              </div>
+              <p class="sample-desc">Physical Package photo: Batch 6017C599 simulated presentation expiry demonstration.</p>
+              <div class="sample-footer">
+                <span class="font-mono font-bold">6017C599</span>
+                <span class="sample-btn-txt">Test Scenario &rarr;</span>
+              </div>
+            </div>
+
+            <!-- 6. NonExistent Medicine (BATCH NOT FOUND) -->
+            <div class="sample-card sample-fake" (click)="runSample('FAKE-BATCH-999', 'NonExistent Medicine')">
+              <div class="sample-top">
+                <span class="badge-status-pill unregistered-pill">Batch Not Found</span>
+                <h4>Unverified Medicine</h4>
+              </div>
+              <p class="sample-desc">Simulates unauthorized packaging where neither batch code nor formulation exists in registry.</p>
+              <div class="sample-footer">
+                <span class="font-mono font-bold">FAKE-BATCH-999</span>
+                <span class="sample-btn-txt">Test Scenario &rarr;</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      }
+    </main>
+
+    <!-- LIVE VERIFICATION RESULTS PRESENTATION -->
+    @if (verificationResult()) {
+      <section class="result-section">
+        <div class="result-card" [ngClass]="'status-' + verificationResult()?.status?.toLowerCase()">
+          <!-- Header Banner -->
+          <div class="result-banner">
+            <div class="result-icon-circle">
+              @if (verificationResult()?.authentic) {
+                <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                  <polyline points="9 12 11 14 15 10"></polyline>
+                </svg>
+              } @else {
+                <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.5">
+                  <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                  <line x1="12" y1="9" x2="12" y2="13"></line>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+              }
+            </div>
+            <div class="result-title-box">
+              <div class="result-tag">{{ formatStatusTag(verificationResult()?.status) }}</div>
+              <h2>{{ verificationResult()?.headline }}</h2>
+              <p class="result-details">{{ verificationResult()?.details }}</p>
+            </div>
+          </div>
+
+          <!-- Warning Bar (if issue detected) -->
+          @if (verificationResult()?.warning) {
+            <div class="result-warning-strip">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <line x1="12" y1="8" x2="12" y2="12"></line>
+                <line x1="12" y1="16" x2="12.01" y2="16"></line>
+              </svg>
+              <span>{{ verificationResult()?.warning }}</span>
+            </div>
+          }
+
+          <!-- Registered Details Grid -->
+          <div class="result-grid">
+            <div class="grid-item">
+              <span class="grid-lbl">MEDICINE TITLE</span>
+              <span class="grid-val">{{ verificationResult()?.medicineName || 'Unknown Title' }}</span>
+            </div>
+            <div class="grid-item">
+              <span class="grid-lbl">BATCH IDENTIFIER</span>
+              <span class="grid-val font-mono font-bold">{{ verificationResult()?.batchNumber || 'N/A' }}</span>
+            </div>
+            <div class="grid-item">
+              <span class="grid-lbl">MANUFACTURER</span>
+              <span class="grid-val">{{ verificationResult()?.manufacturer || 'Unspecified Manufacturer' }}</span>
+            </div>
+            <div class="grid-item">
+              <span class="grid-lbl">MANUFACTURING DATE</span>
+              <span class="grid-val">{{ verificationResult()?.manufacturingDate || 'N/A' }}</span>
+            </div>
+            <div class="grid-item">
+              <span class="grid-lbl">EXPIRATION DATE</span>
+              <span class="grid-val">{{ verificationResult()?.expiryDate || 'N/A' }}</span>
+            </div>
+            <div class="grid-item">
+              <span class="grid-lbl">VERIFICATION RECORD ID</span>
+              <span class="grid-val font-mono">#{{ verificationResult()?.scanId || 'GUEST' }}</span>
+            </div>
+          </div>
+
+          <!-- Bottom Action Buttons -->
+          <div class="result-actions">
+            @if (!verificationResult()?.authentic) {
+              <button class="btn btn-danger" (click)="openReportModal()">
+                <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"></path>
+                  <line x1="12" y1="9" x2="12" y2="13"></line>
+                  <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                </svg>
+                Report Suspicious Packaging
+              </button>
+            }
+
+            <a routerLink="/history" class="btn btn-secondary">
+              View All Scan Records &rarr;
+            </a>
+
+            <button class="btn btn-secondary" (click)="clearAll()">
+              Verify Another Medicine
+            </button>
+          </div>
+        </div>
+      </section>
+    }
+
+    <!-- SUSPICIOUS PACKAGING REPORT MODAL -->
+    @if (showReportModal()) {
+      <div class="modal-backdrop" (click)="closeReportModal()">
+        <div class="modal-card" (click)="$event.stopPropagation()">
+          <div class="modal-header">
+            <h3>Report Suspected Counterfeit Packaging</h3>
+            <button class="btn-close" (click)="closeReportModal()">&times;</button>
+          </div>
+
+          <div class="modal-body">
+            @if (reportSuccessMessage()) {
+              <div class="alert alert-success">
+                <span>{{ reportSuccessMessage() }}</span>
+              </div>
+            } @else {
+              <p class="modal-hint">
+                Your report is dispatched to national pharmacovigilance authorities to investigate unauthorized distribution.
+              </p>
+
+              <div class="form-group">
+                <label>Batch Code</label>
+                <input type="text" [ngModel]="reportBatch()" (ngModelChange)="reportBatch.set($event)" class="form-control" />
+              </div>
+
+              <div class="form-group">
+                <label>Medicine Name</label>
+                <input type="text" [ngModel]="reportMedicine()" (ngModelChange)="reportMedicine.set($event)" class="form-control" />
+              </div>
+
+              <div class="form-group">
+                <label>Purchase Location / Pharmacy Name</label>
+                <input type="text" [ngModel]="reportLocation()" (ngModelChange)="reportLocation.set($event)" placeholder="e.g. City Care Pharmacy, High St." class="form-control" />
+              </div>
+
+              <div class="form-group">
+                <label>Observed Anomaly / Description</label>
+                <textarea rows="3" [ngModel]="reportDescription()" (ngModelChange)="reportDescription.set($event)" placeholder="Describe packaging defects, strange taste, or label deviations..." class="form-control"></textarea>
+              </div>
+
+              <div class="modal-action-row">
+                <button class="btn btn-danger" [disabled]="submittingReport()" (click)="submitReport()">
+                  @if (submittingReport()) {
+                    <span class="spinner"></span> Submitting...
+                  } @else {
+                    Submit Regulatory Report
+                  }
+                </button>
+                <button class="btn btn-secondary" (click)="closeReportModal()">Cancel</button>
+              </div>
+            }
+          </div>
+        </div>
+      </div>
+    }
+  </div>
+</div>
